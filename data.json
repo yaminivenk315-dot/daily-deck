@@ -418,7 +418,11 @@
      "you": "Expect aqua tones in product launches, phone cases and festive campaigns soon. If you design, it's a safe on-trend accent.",
      "say": "Pantone's 2027 colour is Aqua Splash, so brace for blue-green everything.",
      "src": "Creative Boom",
-     "url": "https://www.creativeboom.com/"
+     "url": "https://www.creativeboom.com/",
+     "learn": {
+      "t": "Pantone Matching System",
+      "d": "Pantone gives every colour a number so a brand's exact shade can be reproduced anywhere. Its Colour of the Year is a trend forecast built on that library."
+     }
     },
     {
      "tag": "Rebrand",
@@ -430,19 +434,11 @@
      "you": "A good case study if you're interested in logos: one small rotation turns a Japanese character into a global letter.",
      "say": "TOMICA rotated the ト in its logo so it reads as a T. First change in 43 years.",
      "src": "Toy People",
-     "url": "https://toy-people.com/en/?p=117435"
-    },
-    {
-     "tag": "Fashion",
-     "h": "Prada Group renames itself 1913 Group, with a new logo",
-     "hook": "Named after the year it all began.",
-     "what": "The Italian luxury group unveiled a new name, website and logo on 1 December. The name points to its 1913 founding year and to a wider family of brands that now includes Versace. Prada the label keeps its own name.",
-     "why": "When a group owns many brands, a neutral parent name stops one label from overshadowing the rest.",
-     "impact": 1,
-     "you": "Nothing changes on the shop floor. Prada is still Prada; only the company above it has a new name.",
-     "say": "Prada's parent company is now called 1913 Group, after its founding year.",
-     "src": "WWD",
-     "url": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334"
+     "url": "https://toy-people.com/en/?p=117435",
+     "learn": {
+      "t": "Logo evolution vs revolution",
+      "d": "An evolution keeps what people already recognise (here, the red square) and fixes one problem. A revolution throws everything out. TOMICA chose evolution, which protects 43 years of recognition."
+     }
     },
     {
      "tag": "India",
@@ -454,7 +450,11 @@
      "you": "If you bank with RBL, expect the app, debit cards and branch signs to change look. Account details stay the same; watch out for fake messages using the new logo.",
      "say": "RBL Bank has a new logo as part of joining Emirates NBD.",
      "src": "Kalkine Media",
-     "url": "https://www.kalkine.co.in/article/announcements/rbl-bank-nserblbank-why-did-it-unveil-a-new-brand-identity-in-december-2026"
+     "url": "https://www.kalkine.co.in/article/announcements/rbl-bank-nserblbank-why-did-it-unveil-a-new-brand-identity-in-december-2026",
+     "learn": {
+      "t": "Brand transition",
+      "d": "When companies merge, the identity often changes in stages so customers can still recognise the old brand. Watch how RBL's new look nods to its new parent while keeping its own name."
+     }
     },
     {
      "tag": "Typography",
@@ -466,7 +466,36 @@
      "you": "Look up at shop signs on your next walk: the book's point is that great Indian lettering is all around you.",
      "say": "There's a new book on India's hand-painted shop lettering, by type designer Pooja Saxena.",
      "src": "Creative Boom",
-     "url": "https://creativeboom.com/resources/why-indias-disappearing-street-lettering-is-unmissable-inspiration-for-designers"
+     "url": "https://creativeboom.com/resources/why-indias-disappearing-street-lettering-is-unmissable-inspiration-for-designers",
+     "learn": {
+      "t": "Vernacular typography",
+      "d": "Lettering made by local craftspeople rather than type foundries. It's a rich source for new typefaces, and many Indian type designers study sign painting for exactly this."
+     }
+    },
+    {
+     "tag": "Graphic design",
+     "h": "It's Nice That's Nice List 2026 spotlights 73 makers",
+     "hook": "A gift guide that doubles as a who's who.",
+     "what": "Creative magazine It's Nice That published its annual Nice List gift guide, featuring products from 73 makers and brands across homeware, books, prints, clothing, accessories and stationery. It also rounded up its favourite photobooks of 2026.",
+     "why": "Lists like this show which independent studios and makers the design world is watching right now.",
+     "impact": 1,
+     "you": "A great way to discover small studios to follow, and a good place to find a gift for a designer friend.",
+     "say": "It's Nice That's Nice List is out: 73 makers and studios worth following.",
+     "src": "It's Nice That",
+     "url": "https://www.itsnicethat.com/",
+     "learn": {
+      "t": "Curation",
+      "d": "Choosing and framing what to show is a design skill in itself. Notice how a good list mixes categories, prices and makers so the whole set tells a story."
+     }
+    },
+    {
+     "tag": "Design 101",
+     "h": "Brand architecture",
+     "hook": "Today's design idea, in a minute.",
+     "what": "How a company organises its brands: one master brand for everything, or separate brands under a parent.",
+     "why": "Where to spot it: Tata puts its name on many companies; Unilever keeps most brands separate.",
+     "src": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brand_architecture"
     }
    ]
   }

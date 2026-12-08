@@ -148,6 +148,22 @@ details.tv td:last-child,details.tv th:last-child{text-align:right;font-variant-
 .ttip.on{opacity:1}
 [data-tip]:hover,[data-tip]:focus-visible{filter:brightness(1.12);outline:none}
 [data-tip]:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+
+.learn{border:1px solid color-mix(in srgb,var(--s) 35%,var(--line));background:color-mix(in srgb,var(--s) 7%,var(--card));border-radius:12px;padding:10px 12px;margin-top:8px}
+.learn h3{margin:0 0 2px!important;color:var(--s)!important}
+@media(min-width:600px) and (max-width:699px){.slot{flex-basis:min(62%,400px)}}
+@media(min-width:700px){.chips{flex-wrap:wrap;overflow:visible}
+.wrap{max-width:1180px;padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right))}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;overflow:visible;scroll-snap-type:none;padding:8px 0 18px;margin:0}
+.slot{flex:none}
+.card{height:540px;min-height:0}
+.nav{display:none}
+.sv{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.sv>.tiles{grid-column:1/-1}
+.panel{max-width:640px}
+.note{text-align:left}
+}
+@media(max-height:520px) and (orientation:landscape){.card{height:calc(100svh - 32px);min-height:320px}.pip{display:none}.body{padding-top:58px}.idx.br{display:none}}
 @media(prefers-reduced-motion:reduce){.card,.toast{transition:none}.done .panel{animation:none}}
 </style>
 </head>
@@ -256,6 +272,7 @@ function deck(s){
     ${c.what?`<h3>What happened</h3><p>${esc(c.what)}</p>`:`<h3>Headline</h3><p>${esc(c.h)}</p>`}
     ${c.also&&c.also.length?`<h3>Also in the news</h3>${c.also.map(x=>`<p style="font-size:15px">· ${esc(x)}</p>`).join('')}`:''}
     ${c.why?`<h3>Why it matters</h3><p>${esc(c.why)}</p>`:''}
+    ${c.learn&&c.learn.t?`<div class="learn"><h3>Design idea: ${esc(c.learn.t)}</h3><p>${esc(c.learn.d||'')}</p></div>`:''}
     ${c.you&&c.impact?`<div class="box"><div class="meter">${pips(im)} ${IMP[im]}</div><p>${esc(c.you)}</p></div>`:''}
     <div class="box"><h3 style="margin:0 0 2px">Tell a friend</h3><p class="say">“${esc(c.say||c.h)}”</p><button class="btn ghost sm" data-act="copy">Copy this line</button></div>
     <div class="row"><a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">Read more on ${esc(c.src)}</a><button class="btn ghost" data-act="back">Turn back</button></div>
@@ -348,7 +365,7 @@ function render(){
  if(cur===D.suits.length){stage.innerHTML=quiz();note.textContent='Questions come from today\'s cards.';return}
  if(cur===SV){stage.innerHTML=statsView();note.textContent='Your reading history is saved on this phone only.';return}
  stage.innerHTML=deck(D.suits[cur]);
- note.textContent='Tap a card to turn it over. Swipe for the next.';
+ note.textContent=matchMedia('(min-width:700px)').matches?'Click a card to turn it over.':'Tap a card to turn it over. Swipe for the next.';
  const dk=document.getElementById('deck');
  const at=()=>Math.round(dk.scrollLeft/(dk.firstElementChild.offsetWidth+16));
  const go=d=>{const i=Math.max(0,Math.min(dk.children.length-1,at()+d));dk.children[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};

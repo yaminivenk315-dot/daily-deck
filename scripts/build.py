@@ -44,15 +44,61 @@ SUITS = [
     ("sport", "Sports", "#2f7d3f", [("SPORTS", 5)]),
     ("ent", "Entertainment", "#6a47c2", [("ENTERTAINMENT", 5)]),
     ("design", "Design", "#a5711a", [
-        (("https://www.underconsideration.com/brandnew/feed/", "Rebrand", "Brand New"), 1),
-        ((search('rebrand OR "new logo" OR "brand identity"'), "Rebrand", ""), 1),
-        ((search('"new material" OR biomaterial OR "material innovation" design'), "Materials", ""), 1),
-        ((search('"graphic design" OR typography OR "graphic designer" OR "type designer"'), "Graphic design", ""), 1),
+        # Design magazines first: one story each, then the rest top up.
+        (("https://www.underconsideration.com/brandnew/feed/", "Identity", "Brand New"), 1),
+        (("https://www.itsnicethat.com/rss", "Graphic design", "It's Nice That"), 1),
+        (("https://the-brandidentity.com/feed", "Branding", "The Brand Identity"), 1),
         (("https://www.dezeen.com/feed/", "Design", "Dezeen"), 1),
-        (("https://www.creativeboom.com/feed/", "Graphic design", "Creative Boom"), 0),
-        ((search('designer OR "design studio" OR "product design" India'), "Design", ""), 0),
+        ((search('"new material" OR biomaterial OR "material innovation" OR "bio-based material"'), "Materials", ""), 1),
+        (("https://www.creativeboom.com/feed/", "Creative industry", "Creative Boom"), 0),
+        (("https://www.designweek.co.uk/feed/", "Industry", "Design Week"), 0),
+        (("https://eyeondesign.aiga.org/feed/", "Graphic design", "Eye on Design"), 0),
+        ((search('rebrand OR "new logo" OR "brand identity"'), "Rebrand", ""), 0),
+        ((search('"graphic design" OR typography OR "type designer"'), "Typography", ""), 0),
+        ((search('designer OR "design studio" OR "product design" India'), "Indian design", ""), 0),
     ]),
 ]
+
+# A design idea a day: (term, what it is, where to spot it, Wikipedia page)
+GLOSSARY = [
+    ("Kerning", "The space between two specific letters, adjusted by hand so a word looks evenly spaced.", "Look at big shop signs and logos: 'AV' and 'To' usually sit closer than other pairs.", "Kerning"),
+    ("Leading", "The vertical space between lines of text. Named after the strips of lead printers once slid between lines.", "Compare a dense newspaper column with an airy magazine page.", "Leading"),
+    ("Serif and sans-serif", "Serifs are the small strokes at the ends of letters. Sans-serif typefaces leave them off and feel cleaner and more modern.", "Most newspapers set headlines in serif; most apps use sans-serif.", "Serif"),
+    ("Typeface vs font", "A typeface is the design (Helvetica). A font is one specific style and size of it (Helvetica Bold 12pt).", "Open any font menu: one typeface lists many fonts.", "Typeface"),
+    ("Variable fonts", "A single font file that can shift smoothly between weights and widths, instead of one file per style.", "Watch websites where headings gently get bolder on hover.", "Variable_font"),
+    ("Ligature", "Two or more letters joined into one shape, like 'fi' or 'ff', so they don't bump into each other.", "Check a well-set book for the joined 'fi' in words like 'find'.", "Ligature_(writing)"),
+    ("Grid system", "An invisible framework of columns and margins that keeps a layout aligned and consistent.", "Magazine spreads and websites line up text and images to the same few columns.", "Grid_(graphic_design)"),
+    ("White space", "The empty space around and between elements. It isn't wasted; it gives the eye room and signals quality.", "Luxury brands use lots of it; discount flyers use very little.", "White_space_(visual_arts)"),
+    ("Visual hierarchy", "Arranging size, colour and placement so people notice the most important thing first.", "On a movie poster, notice what you read first, second and third.", "Visual_hierarchy"),
+    ("Gestalt principles", "Rules for how we see groups: things close together, similar or enclosed feel like they belong together.", "App icons in a folder or items in a card read as one group.", "Principles_of_grouping"),
+    ("Colour theory", "How colours relate and combine: complementary colours sit opposite on the colour wheel and make each other pop.", "Orange and blue in film posters is a classic complementary pairing.", "Color_theory"),
+    ("CMYK vs RGB", "Screens mix light in red, green and blue (RGB). Printers mix cyan, magenta, yellow and black inks (CMYK), so bright screen colours can print duller.", "Compare a brand's colours on its website and on its printed packaging.", "CMYK_color_model"),
+    ("Pantone Matching System", "A numbered library of exact ink colours so a brand's red is identical everywhere it's printed.", "Brand guidelines list a Pantone number next to each colour.", "Pantone"),
+    ("Wordmark", "A logo made only of the brand's name in a distinctive lettering, with no separate symbol.", "Google, FedEx and Amul use wordmarks.", "Wordmark"),
+    ("Brand architecture", "How a company organises its brands: one master brand for everything, or separate brands under a parent.", "Tata puts its name on many companies; Unilever keeps most brands separate.", "Brand_architecture"),
+    ("Brand identity system", "Everything that makes a brand recognisable together: logo, colours, type, imagery, tone and how they're used.", "Spot how a bank's app, cards and ads all share the same colours and type.", "Brand_identity"),
+    ("Style guide", "The rulebook that tells designers how to use a brand: logo spacing, colours, fonts and do's and don'ts.", "Many companies publish theirs online as 'brand guidelines'.", "Style_guide"),
+    ("Swiss Style", "A 1950s movement of clean grids, sans-serif type and asymmetric layouts that still shapes design today.", "Airport signs and transport maps owe a lot to it.", "International_Typographic_Style"),
+    ("Bauhaus", "The German school (1919-1933) that merged art, craft and industry into simple, functional design.", "Tubular steel chairs and geometric posters trace back to it.", "Bauhaus"),
+    ("Flat design vs skeuomorphism", "Skeuomorphism imitates real materials (leather, paper); flat design drops the textures for simple shapes and colour.", "Old phone apps had wood and leather; today's icons are flat.", "Skeuomorph"),
+    ("Affordance", "A design clue that shows how something is used, like a button that looks pressable or a handle that says 'pull'.", "Notice doors with a flat plate (push) versus a handle (pull).", "Affordance"),
+    ("Colour contrast for accessibility", "Text must stand out enough from its background for people with low vision. WCAG asks for a 4.5:1 ratio for body text.", "Pale grey text on white is the most common failure.", "Web_Content_Accessibility_Guidelines"),
+    ("Mood board", "A collage of images, colours and type that sets the feeling of a project before design begins.", "Designers share these with clients before showing a logo.", "Mood_board"),
+    ("Bioplastics", "Plastics made from renewable sources such as corn starch, sugarcane or algae instead of petroleum.", "Some cafes now use cups and cutlery labelled 'compostable' or 'PLA'.", "Bioplastic"),
+    ("Mycelium materials", "Mushroom root networks grown into moulds to make packaging, leather-like sheets and insulation.", "Some brands ship products in mushroom-based packaging instead of foam.", "Fungus#Industrial_uses"),
+    ("Devanagari type design", "Designing type for the script used for Hindi, Marathi and Sanskrit, with its headline bar (shirorekha) and conjuncts.", "Compare how brands handle the headline bar in Hindi logos and ads.", "Devanagari"),
+    ("Hand-painted signage", "Lettering painted by sign artists rather than printed, with regional styles and tricks of the trade.", "Look at truck art, shop shutters and old cinema boards.", "Sign_painting"),
+    ("Golden ratio", "A proportion of about 1:1.618, often claimed in logos and layouts. Designers debate how much it really matters.", "Some logo case studies overlay circles based on it.", "Golden_ratio"),
+    ("Rule of thirds", "Dividing an image into a 3x3 grid and placing the subject on the lines or crossings for a livelier balance.", "Most phone cameras can show this grid in settings.", "Rule_of_thirds"),
+    ("Motion branding", "Brand identities designed to move: logos that animate, type that shifts, transitions with a recognisable rhythm.", "Watch the logo animation at the start of streaming shows.", "Motion_graphic_design"),
+]
+
+
+def design_101(today: datetime) -> dict:
+    term, what, spot, page = GLOSSARY[today.timetuple().tm_yday % len(GLOSSARY)]
+    return {"tag": "Design 101", "h": term, "hook": "Today's design idea, in a minute.",
+            "what": what, "why": "Where to spot it: " + spot,
+            "src": "Wikipedia", "url": "https://en.wikipedia.org/wiki/" + page}
 TAG = {"india": "India", "world": "World", "biz": "Business", "tech": "Tech",
        "sport": "Sports", "ent": "Entertainment", "design": "Design", "SCIENCE": "Science", "HEALTH": "Health"}
 
@@ -215,6 +261,8 @@ def enrich(suits: list[dict], today: str) -> list[dict] | None:
         impact: int
         you: str
         say: str
+        learn_term: str
+        learn_text: str
 
     class Q(BaseModel):
         q: str
@@ -247,6 +295,7 @@ Rules:
 - impact: 1, 2 or 3 for how much it touches an ordinary young adult living in India (3 = changes money, safety, travel or daily life now; 2 = indirect effect on prices, tech or rights; 1 = good to know). Be honest; most stories are 1.
 - you: one or two sentences on what it means for the reader personally.
 - say: one casual sentence they could text a friend to explain it.
+- learn_term and learn_text: for Design cards only, one design concept the story illustrates (e.g. brand architecture, kerning, a material process, a design movement) and a 2-sentence plain explanation that builds the reader's design knowledge. For every other card, leave both empty.
 Then write a 5-question multiple-choice quiz from the cards: 4 options each, a = index of the correct option (vary it), why = one sentence.
 
 Stories:
@@ -286,6 +335,8 @@ Stories:
                 continue
             c.update(tag=w.tag, h=w.h, hook=w.hook, what=w.what, why=w.why,
                      impact=max(1, min(3, w.impact)), you=w.you, say=w.say)
+            if s["id"] == "design" and w.learn_term.strip():
+                c["learn"] = {"t": w.learn_term.strip(), "d": w.learn_text.strip()}
     quiz = [q.model_dump() for q in resp.parsed_output.quiz
             if len(q.o) == 4 and 0 <= q.a < 4][:5]
     print(f"Claude wrote {len(by_id)} cards and {len(quiz)} questions.")
@@ -299,9 +350,12 @@ def main() -> None:
     if total < 10:
         sys.exit(f"Only {total} stories found; keeping yesterday's deck.")
     quiz = enrich(suits, today) or recall_quiz(suits)
+    for s in suits:
+        if s["id"] == "design":
+            s["cards"].append(design_101(datetime.now(IST)))
     data = {"date": today, "suits": [s for s in suits if s["cards"]], "quiz": quiz}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT.name}: {total} cards, {len(quiz)} questions for {today}.")
+    print(f"Wrote {OUT.name}: {sum(len(s['cards']) for s in suits)} cards, {len(quiz)} questions for {today}.")
 
 
 if __name__ == "__main__":
