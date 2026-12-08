@@ -342,7 +342,7 @@ function deck(i){
  const s=D.suits[i],r=readSet(),col=pc(s,i);
  return `<div class="top"><button class="circ" data-act="home" aria-label="Back to today">${icon('back')}</button><div class="ttl"><b>${esc(s.name)}</b><span id="dhead">${suitN(s,r)} of ${s.cards.length} read</span></div><span class="circ solid" style="background:${col};color:#1b1915" aria-hidden="true">${icon(s.id)}</span></div>
  <div style="--s:${col}"><div class="deck" id="deck">${s.cards.map((c,j)=>{const im=Math.max(1,Math.min(3,+c.impact||1));const seen=r.has(s.id+j);return `
- <div class="slot"><div class="card" data-id="${s.id}${j}" data-j="${j}" tabindex="0" role="button" aria-label="${esc(c.h)}. Tap to turn over.">
+ <div class="slot"><div class="card" data-id="${s.id}${j}" data-j="${j}" tabindex="0" role="button" aria-label="${esc(c.h)}. Tap to turn over, tap again to turn back.">
   <div class="face front">
    <div class="blob"><span class="no">${j+1}</span>${icon(s.id,'pip')}<span class="tag">${esc(c.tag||s.name)}</span></div>
    <div class="body"><h3 class="hl">${esc(c.h)}</h3>${c.hook?`<p class="hook">${esc(c.hook)}</p>`:''}
@@ -495,7 +495,7 @@ stage.addEventListener('click',e=>{
  const opt=e.target.closest('.opt');
  if(opt&&picked===null){picked=+opt.dataset.k;const r=S.quiz[day]||(S.quiz[day]={score:0});if(picked===D.quiz[qi].a)r.score++;if(!S.days.includes(day))S.days.push(day);save();render();return}
  const card=e.target.closest('.card');
- if(card&&!card.classList.contains('flip'))flipOn(card);
+ if(card){if(card.classList.contains('flip')){if(!getSelection().toString())card.classList.remove('flip')}else flipOn(card)}
 });
 function flipOn(card){card.classList.add('flip');markRead(card.dataset.id);const f=card.querySelector('.front .rd');f.textContent='Read ✓';f.classList.add('seen')}
 stage.addEventListener('keydown',e=>{
