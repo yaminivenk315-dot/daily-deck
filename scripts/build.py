@@ -15,6 +15,7 @@ import os
 import random
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -27,8 +28,14 @@ PER_SUIT = 5
 
 FEED = "https://news.google.com/rss/headlines/section/topic/{}?hl=en-IN&gl=IN&ceid=IN:en"
 TOP = "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
+SEARCH = "https://news.google.com/rss/search?q={}&hl=en-IN&gl=IN&ceid=IN:en"
+
+
+def search(q: str) -> str:
+    return SEARCH.format(urllib.parse.quote(q + " when:3d"))
 
 # id, name, colour, [(feed, how many to take)]
+# A feed is a Google News topic name, or (url, tag, source name) for any RSS feed.
 SUITS = [
     ("india", "India", "#d9622b", [("NATION", 5)]),
     ("world", "World", "#2c5fc9", [("WORLD", 5)]),
@@ -36,9 +43,18 @@ SUITS = [
     ("tech", "Tech & Science", "#137f74", [("TECHNOLOGY", 3), ("SCIENCE", 2), ("HEALTH", 1)]),
     ("sport", "Sports", "#2f7d3f", [("SPORTS", 5)]),
     ("ent", "Entertainment", "#6a47c2", [("ENTERTAINMENT", 5)]),
+    ("design", "Design", "#a5711a", [
+        (("https://www.underconsideration.com/brandnew/feed/", "Rebrand", "Brand New"), 1),
+        ((search('rebrand OR "new logo" OR "brand identity"'), "Rebrand", ""), 1),
+        ((search('"new material" OR biomaterial OR "material innovation" design'), "Materials", ""), 1),
+        ((search('"graphic design" OR typography OR "graphic designer" OR "type designer"'), "Graphic design", ""), 1),
+        (("https://www.dezeen.com/feed/", "Design", "Dezeen"), 1),
+        (("https://www.creativeboom.com/feed/", "Graphic design", "Creative Boom"), 0),
+        ((search('designer OR "design studio" OR "product design" India'), "Design", ""), 0),
+    ]),
 ]
 TAG = {"india": "India", "world": "World", "biz": "Business", "tech": "Tech",
-       "sport": "Sports", "ent": "Entertainment", "SCIENCE": "Science", "HEALTH": "Health"}
+       "sport": "Sports", "ent": "Entertainment", "design": "Design", "SCIENCE": "Science", "HEALTH": "Health"}
 
 
 def fetch(url: str) -> bytes:
@@ -66,22 +82,39 @@ def related(desc: str, main: str, main_src: str) -> list[str]:
     return out
 
 
-def read_feed(topic: str) -> list[dict]:
-    root = ET.fromstring(fetch(FEED.format(topic) if topic != "TOP" else TOP))
+def strip_html(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", html.unescape(s or ""))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def read_feed(feed) -> list[dict]:
+    if isinstance(feed, tuple):
+        url, tag, default_src = feed
+    else:
+        url, tag, default_src = (FEED.format(feed) if feed != "TOP" else TOP), None, ""
+    root = ET.fromstring(fetch(url))
+    google = "news.google.com" in url
     items = []
     for it in root.iter("item"):
         src_el = it.find("source")
-        src = (src_el.text or "").strip() if src_el is not None else ""
-        title = split_title((it.findtext("title") or "").strip(), src)
+        src = (src_el.text or "").strip() if src_el is not None else default_src
+        title = (it.findtext("title") or "").strip()
+        title = split_title(title, src) if google else html.unescape(title)
         if not title:
             continue
-        items.append({
+        desc = it.findtext("description") or ""
+        item = {
             "h": title,
             "src": src or "Google News",
             "url": (it.findtext("link") or "").strip(),
-            "also": related(it.findtext("description") or "", title, src),
-            "topic": topic,
-        })
+            "also": related(desc, title, src) if google else [],
+            "topic": tag or feed,
+        }
+        if not google:
+            snip = strip_html(desc)
+            if len(snip) > 40:
+                item["what"] = snip[:260].rsplit(" ", 1)[0] + ("…" if len(snip) > 260 else "")
+        items.append(item)
     return items
 
 
@@ -90,27 +123,41 @@ def norm(s: str) -> str:
 
 
 def collect() -> list[dict]:
+    """Take each feed's share first, then top each suit up to PER_SUIT from whatever is left."""
     seen: set[str] = set()
     suits = []
     for sid, name, color, feeds in SUITS:
         cards: list[dict] = []
-        for topic, n in feeds:
+        pools = []
+        for feed, n in feeds:
             try:
-                items = read_feed(topic)
+                items = read_feed(feed)
             except Exception as e:  # one broken feed shouldn't stop the deck
-                print(f"warning: {topic} feed failed: {e}", file=sys.stderr)
+                label = feed if isinstance(feed, str) else feed[0]
+                print(f"warning: feed {label} failed: {e}", file=sys.stderr)
                 continue
+            for it in items:
+                t = it.pop("topic")
+                it["tag"] = feed[1] if isinstance(feed, tuple) else TAG.get(t, TAG[sid])
+            pools.append((items, n))
+
+        def take(items: list[dict], limit: int) -> None:
             took = 0
             for it in items:
+                if took >= limit or len(cards) >= PER_SUIT:
+                    return
                 key = norm(it["h"])[:60]
-                if key in seen or took >= n or len(cards) >= PER_SUIT:
+                if key in seen:
                     continue
                 seen.add(key)
-                it["tag"] = TAG.get(topic, TAG[sid])
                 cards.append(it)
                 took += 1
+
+        for items, n in pools:
+            take(items, n)
+        for items, _ in pools:
+            take(items, PER_SUIT)
         for c in cards:
-            c.pop("topic", None)
             if c["also"]:
                 c["hook"] = "Also covered by " + ", ".join(
                     sorted({a.rsplit("(", 1)[-1].rstrip(")") for a in c["also"] if "(" in a})
@@ -183,13 +230,14 @@ def enrich(suits: list[dict], today: str) -> list[dict] | None:
     for s in suits:
         for j, c in enumerate(s["cards"]):
             brief.append({"id": f"{s['id']}{j}", "suit": s["name"], "headline": c["h"],
-                          "source": c["src"], "related_coverage": c["also"]})
+                          "source": c["src"], "related_coverage": c["also"],
+                          "summary_from_source": c.get("what", "")})
 
-    prompt = f"""Today is {today}. These are today's top Google News India stories, grouped into suits.
+    prompt = f"""Today is {today}. These are today's top news stories for a reader in India, grouped into suits. The Design suit covers rebrands and new logos, new materials, graphic design and typography, and what designers and studios are doing or saying.
 For each story, write a playing card for a young adult in India who wants to keep up with the news in a calm, friendly way.
 
 Rules:
-- Use only facts stated in the headline and related coverage. You may add widely known background (what an institution is, why a topic matters), but never invent numbers, quotes, dates, names or outcomes. If the details are thin, say less.
+- Use only facts stated in the headline, the related coverage and the source summary. You may add widely known background (what an institution is, why a topic matters), but never invent numbers, quotes, dates, names or outcomes. If the details are thin, say less.
 - id: copy it exactly.
 - tag: 1-2 word topic label.
 - h: a clear headline, under 90 characters, no clickbait.

@@ -402,6 +402,73 @@
      "say": "Nayanthara's Rakkayie is out on 14 December."
     }
    ]
+  },
+  {
+   "id": "design",
+   "name": "Design",
+   "color": "#a5711a",
+   "cards": [
+    {
+     "tag": "Colour",
+     "h": "Pantone names Aqua Splash its Colour of the Year for 2027",
+     "hook": "Get ready to see this blue-green everywhere.",
+     "what": "Pantone has named Aqua Splash as its Colour of the Year for 2027, according to design site Creative Boom. Each year's pick shapes palettes in fashion, packaging, interiors and ads for months afterwards.",
+     "why": "The colour of the year quietly decides what shops, brands and apps look like next year.",
+     "impact": 1,
+     "you": "Expect aqua tones in product launches, phone cases and festive campaigns soon. If you design, it's a safe on-trend accent.",
+     "say": "Pantone's 2027 colour is Aqua Splash, so brace for blue-green everything.",
+     "src": "Creative Boom",
+     "url": "https://www.creativeboom.com/"
+    },
+    {
+     "tag": "Rebrand",
+     "h": "TOMICA changes its logo for the first time in 43 years",
+     "hook": "A clever 90-degree turn.",
+     "what": "The die-cast toy car brand from Takara Tomy revealed its new logo at a fan event on 4 December. The katakana character 'ト' is rotated 90 degrees so it reads as a 'T', and the red square stays. The global rollout starts in March 2027.",
+     "why": "It's a neat example of making a local mark readable worldwide without losing its roots.",
+     "impact": 1,
+     "you": "A good case study if you're interested in logos: one small rotation turns a Japanese character into a global letter.",
+     "say": "TOMICA rotated the ト in its logo so it reads as a T. First change in 43 years.",
+     "src": "Toy People",
+     "url": "https://toy-people.com/en/?p=117435"
+    },
+    {
+     "tag": "Fashion",
+     "h": "Prada Group renames itself 1913 Group, with a new logo",
+     "hook": "Named after the year it all began.",
+     "what": "The Italian luxury group unveiled a new name, website and logo on 1 December. The name points to its 1913 founding year and to a wider family of brands that now includes Versace. Prada the label keeps its own name.",
+     "why": "When a group owns many brands, a neutral parent name stops one label from overshadowing the rest.",
+     "impact": 1,
+     "you": "Nothing changes on the shop floor. Prada is still Prada; only the company above it has a new name.",
+     "say": "Prada's parent company is now called 1913 Group, after its founding year.",
+     "src": "WWD",
+     "url": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334"
+    },
+    {
+     "tag": "India",
+     "h": "RBL Bank unveils a new logo and brand identity",
+     "hook": "A new look as it joins Emirates NBD.",
+     "what": "RBL Bank adopted a redesigned logo and brand identity from 1 December, tied to its integration with the Emirates NBD Group.",
+     "why": "Bank rebrands roll out across apps, cards and branches, so you'll notice it if you bank there.",
+     "impact": 2,
+     "you": "If you bank with RBL, expect the app, debit cards and branch signs to change look. Account details stay the same; watch out for fake messages using the new logo.",
+     "say": "RBL Bank has a new logo as part of joining Emirates NBD.",
+     "src": "Kalkine Media",
+     "url": "https://www.kalkine.co.in/article/announcements/rbl-bank-nserblbank-why-did-it-unveil-a-new-brand-identity-in-december-2026"
+    },
+    {
+     "tag": "Typography",
+     "h": "A new book collects India's disappearing street lettering",
+     "hook": "Hand-painted signs as a type lesson.",
+     "what": "Type designer Pooja Saxena's India Street Lettering, a 200-page hardcover, is out this December. It documents hand-painted shop signs and argues they open fresh typographic possibilities beyond print traditions.",
+     "why": "Hand-painted signage is fading fast, and this records a uniquely Indian visual craft before it's gone.",
+     "impact": 1,
+     "you": "Look up at shop signs on your next walk: the book's point is that great Indian lettering is all around you.",
+     "say": "There's a new book on India's hand-painted shop lettering, by type designer Pooja Saxena.",
+     "src": "Creative Boom",
+     "url": "https://creativeboom.com/resources/why-indias-disappearing-street-lettering-is-unmissable-inspiration-for-designers"
+    }
+   ]
   }
  ],
  "quiz": [

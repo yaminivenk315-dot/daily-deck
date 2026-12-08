@@ -1,6 +1,6 @@
 # Daily Deck
 
-A calm, card-game way to keep up with the news. Every morning at about 8 AM India time, a GitHub Action deals 30 cards: the top 5 stories in India, World, Business, Tech & Science, Sports and Entertainment, plus a 5-question quiz. Tap a card to turn it over; read them all to get your "Well read." message.
+A calm, card-game way to keep up with the news. Every morning at about 8 AM India time, a GitHub Action deals 35 cards: the top 5 stories in India, World, Business, Tech & Science, Sports, Entertainment and Design (rebrands, new materials, graphic design and what designers are up to), plus a 5-question quiz. Tap a card to turn it over; read them all to get your "Well read." message.
 
 ## How it works
 
