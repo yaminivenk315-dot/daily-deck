@@ -1,0 +1,39 @@
+name: Deal today's deck
+
+on:
+  schedule:
+    - cron: "37 2 * * *"   # 08:07 India time, every day
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-deck
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build data.json from today's news
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DECK_MODEL: ${{ vars.DECK_MODEL }}
+        run: |
+          if [ -z "$DECK_MODEL" ]; then unset DECK_MODEL; fi
+          python scripts/build.py
+      - name: Commit the new deck
+        run: |
+          git config user.name "daily-deck-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Deal deck for $(TZ=Asia/Kolkata date +%F)"
+          git push
