@@ -2,7 +2,12 @@ name: Deal today's deck
 
 on:
   schedule:
-    - cron: "37 2 * * *"   # 08:07 India time, every day
+    # GitHub can run scheduled jobs late or skip one when it is busy,
+    # so there are three tries. Whichever runs first deals the deck;
+    # the later ones see today's deck is already there and stop.
+    - cron: "17 1 * * *"   # 06:47 India time
+    - cron: "37 2 * * *"   # 08:07 India time
+    - cron: "7 4 * * *"    # 09:37 India time, backup
   workflow_dispatch:         # "Run workflow" button for a manual refresh
 
 permissions:
@@ -18,11 +23,22 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Skip if today's deck is already dealt
+        id: check
+        run: |
+          today=$(TZ=Asia/Kolkata date +%F)
+          have=$(python3 -c "import json;print(json.load(open('data.json')).get('date',''))" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$have" = "$today" ]; then
+            echo "Deck for $today already dealt."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != '1'
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+        if: steps.check.outputs.skip != '1'
       - name: Build data.json from today's news
+        if: steps.check.outputs.skip != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DECK_MODEL: ${{ vars.DECK_MODEL }}
@@ -30,6 +46,7 @@ jobs:
           if [ -z "$DECK_MODEL" ]; then unset DECK_MODEL; fi
           python scripts/build.py
       - name: Commit the new deck
+        if: steps.check.outputs.skip != '1'
         run: |
           git config user.name "daily-deck-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
