@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "suits": [
   {
    "id": "india",
@@ -7,64 +7,64 @@
    "color": "#d9622b",
    "cards": [
     {
-     "h": "PM Modi four-nation tour LIVE updates: Canada calls India 'trusted partner' ahead of Modi's visit",
+     "h": "'Battle of ideologies': Rahul Gandhi sounds poll bugle in Mathura with an attack on BJP and a dig at alli",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRW9nY0lQVkE2cGFma3dGdmloZlZwRXc5OS15WG9rWTRNbHBCZVNBcHlHUW94eXh6SE90VzIyczNTeDNMbjhhOW9nNkhLaHk4RWlNUmd2MlBzWFU1RDhFNmR4M3JqZ2NNMkhMUnpXMHIxNGVWSGR3dHlsNnlBY3hXX2lWUHAtVmNnZVhkVmY2cjVMc1p5ZnV5bVcycHY4enpFNHB1a2xNTnBQMXc4dlNSR0ZZWUlaLXQ3bFhpUUkyMVlaRDlQNzc0dl9QbTN6VU1rbHBydl9weXJvNnE4X0tMQlNLcm1WS3pibkRfQ2J0cS1HSElBVGpYS2lWZ2htakdkQUE?oc=5",
+     "also": [
+      "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP (NDTV)",
+      "'Made PM by foreign forces, industrialists': Rahul Gandhi slams Modi during his Mathura rally (Telegraph India)",
+      "BJP people are ‘chors’, stole from Ram temple and now coming to loot Mathura: Rahul Gandhi (The Hindu)"
+     ],
+     "tag": "India",
+     "hook": "Also covered by NDTV, Telegraph India, The Hindu"
+    },
+    {
+     "h": "Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind 'T",
+     "src": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmZlamxoR29tQ2pWUWR2WmMwMnVUalR3MDNXWG1SREQzV0E5QUd4dDkxa1FCR1dka3otSXVTdDhPbnNjam8wZy15Y1NCTlNrN1h5ckpEUWwyT28xcVVmVW1BejFOa01ENTI5RlV3YVlKZkMxUDA2dHAzbG42OXJZQVNJNkRoME1qaV9zUTFrajZ3NzZQNE5iRjlfMTB5UjFJLW1MYjIxdkNfM25panJrTllXVFJId2xrZF8zUTdIN01CWmRZckhhSGx6d2NTQVhnRmRlalhzQU9vN041eUlsV3RpdmxJVVo20gHuAUFVX3lxTE9uR0dnMGxPeGtpWTJTWC0wMjVncURzcE9iWGgxVnQ0RU0ybWJ4WTBlZnIzVVdrOUZBYlNIOVczNDZWSmYtRmlGN1ptU1hVVzNUV3hldi1SaDNTRV9sckk2dEpHSTVibm5JU2VDWDlUVWRUcGplS1RBWlF5ajFlY2VIQko1RGlYcTdoMDloOC1IS0pkeTM0RUIyLXQza3hsQzdmdnBXV1dyUk0xT3Rza2FRX0tlZGd5em94QURXUkdVWVJJNVVQb09XSjRiT2lWRjFnQW90S3p4U2ZMOWlTcG50VU9FNjlXc3ZmZTE4MEE?oc=5",
+     "also": [
+      "BJP should show a ‘large heart’ and make Supriya Sule the CM, says NCP(SP) leader (The Hindu)",
+      "In Exchange For NCP (SP) Joining BJP-Led Alliance, Sharad Pawar Wants Daughter Supriya Sule as Maharashtra CM: Report (TheWire.in)",
+      "NCP(SP)-BJP realignment buzz unsettles Shinde Sena, Sunetra's NCP over shrinking political space in Mahayuti (The New Indian Express)"
+     ],
+     "tag": "India",
+     "hook": "Also covered by The Hindu, The New Indian Express, TheWire.in"
+    },
+    {
+     "h": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+     "also": [
+      "Drones and elephants join India’s chaotic hunt for escaped wild tiger (Al Jazeera)",
+      "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told (The Hindu)",
+      "Schools, Colleges Closed Due to Vandalur Tiger Escape Fear; Know Reopening Date Inside (Telegraph India)"
+     ],
+     "tag": "India",
+     "hook": "Also covered by Al Jazeera, Telegraph India, The Hindu"
+    },
+    {
+     "h": "Narendra Modi’s Canada visit dogged by allegations around Sikh dissident’s killing",
+     "src": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjdzLUpHazBBdDdHOERMbmMxa3Q4VHhQTVAxTExHQ05TdnVpZEx0QkpHQXdJbE9FQmtkSTIxUzdGcjNzWFdsQ3doM2lWMVVncFNKZWlWRzZjWnhELWhrZ0tRbjhrUDRsMXhxMDBzNy1lN2NNNldOS1E3eFhrM2JwdExOQzdmU1dwNGpZNVUweXI?oc=5",
+     "also": [
+      "PM Modi four-nation tour LIVE: India, Canada sign series of agreements ahead of PM Modi's visit (The Hindu)",
+      "Goyal heads to Canada as two countries set to finalise CEPA negotiations (ET Government)",
+      "Carney Calls Modis Toronto Rally a Personal Event, Says Foreign Interference Will Figure in Talks (TheWire.in)"
+     ],
+     "tag": "India",
+     "hook": "Also covered by ET Government, The Hindu, TheWire.in"
+    },
+    {
+     "h": "Legislature passes Karnataka Protection of Cow and Preservation of Cattle Bill, 2026",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWlPMWoxck1VNVlmR29OOE15dkV2VnVOUlRrV3NZZkh4eUlpUWh2cnF2VlV2ZHo3S05LZl9TY00yUlRhSzhwMXJxRlJBX2tLdlZRaDF6dDVsSlB6LVdLek1TLWVPNlpLcUpkQjV1VDJ3TVNnWXhmSnRDZEVGd0ZKeERPTC1BaUNsdEwwVXotcUZVZmpPR0dUWlJmT0hqcTJ5Z2tBMHo3R04zbGI1UG16bkVleFA3b0ZONWtYY0NwOUNXaUNoWVR3SzJLSW04VXVnbUJxbG00a0FyX3FLYVMtZEtYbVZaQ09abnJYTmVhV2lZZjZmOEJCVWwzWEvSAYMCQVVfeXFMTUhNWW83VUxJRWtPbkwwWGZzT0pXNzd6MERxaUpPUnZvUHpKaVhYTTFHTklBdi1vQ0VZRFY5Yk5fWndBbWIyeTl4cXlxLWU0Mzdnb1cxSEo4LW5uYi1qV2JpSWl3eDQ0V2tBcUQ0c2Vscjl4blBWLWRDQVNUVno2b19ycnVnSFJKM0EzdnpnNjRYbTNuMXprT3ZlcFhhSmljZFRWajJOS2JwQV9JVFY5ZHVYSnRST29ENU5BNWZDci1fM1k1T18xelNqcHhRZ3ZQZ2FyT1hxNTJDUzN0VURJbXBnYjMydU5STTZXTEFrRU5QLXZrRUwtbk9ENVlKdUZNX203WQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQU1pzWVRlblhfcVlPYUY4TFhzMzNoUkVzbjg1TFgzUkNSeng0UzhKbGtaamZla2h3SzRQb3VQTmRkdTlrX1JfejVyMC1MYXdXN18tVXdEVUNSRW9jc2NuX09YbFd0b2FmSlNuUWlnVHNNRzJIdVotU2VjZUozdlowQm5aamJ1ZVgzV1lsV3VYa1lUdnNlaDNOTF9nMGRuLUZhbDU1MzJMZXlIcFVkb3ljQkxpV2ZDTzc0aldmekw1Y0llbHlIRFIyamJtYWtvcFlzaUFxbzRWSVVCTmRwZTJrUWRwNHQza2pROTN6bk5HYnVZVXpoYjFPSGNlNV9hN1BYbnlXa0xzSUdCVjM2b3NpY0xEN05FMVN1RTU40gGiAkFVX3lxTFBaZkdpd3R4cEcyd25ESDdLNDJubERMdVA4OEVBUW5WZTFZZ3MzUTF3OVhtRE0wcEU0YWRFYTJtcnVsVlRCMmQtcW9VdFBKSlQ2SlNlUDdzSk40RDV1dWV5SDNFdm9CMW9zZmhvdURjZ0Nqb2VQUjl6emUxVFhpWmtRZFowNEFGRTJqS2hFWFpwaGUybVdiaHVTM1UzSHR1VlJtUXpfcTcxNEJDOWYwYlplTFFXNmN6djFQUkNyT0E3cEV6ai1VMGEyUVZCQ1NlM2hPZk9RN1Q4dEU2Y05aUERPN0dtQUVnOThVU3prb294c1paYVp0Um9sVkJzYVFJajdvdlMwazJaN2JGa3U2c2pCY1FkVWdOR3JaQ3lrSHY2Snh3?oc=5",
      "also": [
-      "PM Modi begins four-nation tour, set to attend G20 Summit and hold bilateral talks (Telegraph India)",
-      "\"Yeh Dosti In Prague\": PM Modi Receives Grand Welcome In Czech Republic (NDTV)",
-      "Precision meets PLI power: India Inc finds a backdoor to Europe (The Economic Times)"
+      "Cow Masks, Slogans In Assembly As BJP Protests Karnataka's New Cattle Bill (NDTV)",
+      "Karnataka’s new cow protection law retains slaughter ban, penalises vigilantism (Telegraph India)",
+      "Cow slaughter law will not be repealed: Karnataka CM DK Shivakumar (The New Indian Express)"
      ],
      "tag": "India",
-     "hook": "Also covered by NDTV, Telegraph India, The Economic Times"
-    },
-    {
-     "h": "Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival",
-     "src": "Live Law",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVRyYUt0NE9tVTFMeUlUWnU2MWR5WldFWG1yMGdfaEplaGhiZHhWY1pLb2xtZEJMTnpKa3doNnVVWnZxbXZEaG05ZUJoWXdOamRRd0NGLUJDT1p4Sk05NV9VQUQ2NEszRjJ5MjRJOVZ1TGgtWVdMMk1RLTQzNGpjYWNuWDk5eXhQSWZDMXNEZjR4VTIzdzRvLVpKZTdNSGJPX3lPN2F6SzFCbGRXMktmN1NCazREZlVTbWRoVnpqOUlpWXBjNGdzStIBzgFBVV95cUxPR0lDbXNaeURkeWRSenBTT19vQVVET3RNZE14VkRoY05XODAzZGlER3U2Wndjb2hhdjR4NDZkV3B6ZEJTYk9WbVRDU284RXFLSDJMcXk2elZJcjR6OHRsd2stLVZoMFBST19qTmdQSE9Ud1JfVk9xSVg2Z1lfVjYzQjE4bHVJcnc1VUdUdTlYMFFSTVFoeEZROF9La0NRWGNJTlU3ZGt0TTNvVnhCSmExRXhiTFlrWDA4S1VFQmdHRjRHTV9NQkF2SkJrNWtWUQ?oc=5",
-     "also": [
-      "Symbol of syncretism: on the Court interim order and Thiruppurankundram (The Hindu)",
-      "Supreme Court bars flag-hoisting at disputed Thirupparankundram site; permits ceremony inside Dargah (PGurus)",
-      "Supreme Court allows Thiruparankundram dargah urus, bars flag hoisting (The News Minute)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by PGurus, The Hindu, The News Minute"
-    },
-    {
-     "h": "Gauri Khan's Mumbai Restaurant Torii Shut In Food Safety Crackdown",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnRBQzIzZUtLOXhUdXluR0t4NENPYV94a2hWaXplSXhoR1hjb1FfLXdrVWQyNkFLWEJXQ3dvYVVuMmRDSEp1NVF5akZFOEM2YnUxbVJBc1p2cGJXd1pINERUWTdfUlBsdmZ2NGVVNEZUMGRseVkzMURnc2YxcmRreENGMnp0bTFqOThtbFNsZ1JZWVdSMkRNRFFnOWd6aXA3dHdQczBYc1ZhZw?oc=5",
-     "also": [
-      "Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket (The Hindu)",
-      "Gauri Khan-linked Mumbai restaurant among 25 eateries to face FDA licence suspension (Telegraph India)",
-      "Rat's head in mixed veg curry lands Pune hotel in trouble, Mundhe's FDA cancels registration (India Today)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by India Today, Telegraph India, The Hindu"
-    },
-    {
-     "h": "Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ...",
-     "src": "Live Law",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMVd1S3JLYXZUTUJleUloeGNsUGI5NFNRUExWT0RXMjEwdGZpV0ozRUpxcVZiemNyeFdNZmFSdF83Qmt3WW9iOVdfN3k0N1VFSDFlSUVQMUtCWnlfTEZ2QUJNaE42ZWhyOE9oWVI2RXRQLXdLLVRrZzJTak9abGhRanN5YURqck5rcXktSFExQkhlNG5jTUdXMHJWS3dRQUZGUEw3dFF3bmU4UEVNbUljemxQcmJodFZUZU1qMXBjbll3eEh1TkNzTWhHalVWdTVMN3U4cjEteEFNa1QxTWlNVmpBcm1kb3Nuc3FjNDFDRkVha3dLbzlLcGVWQzJ3LVVJNzlKMjdkWnlsZXJocHZqVWpmd9IBmAJBVV95cUxOWHp4S1dwZVktbkVVV3VZUmF1RndJQkQwVmJONnBRQS1EWmpnSmJsTnhYQWxNWkRzTzU1ZHExY1VodklsVzFKVHhrRzRnRHlPT0xYUlgxRS1CXy13d3JXVk0zZEQ4cXQzbU5Bbno3ODFOb2VKaWIzYXBMMXFBRXZwOGh1ZGlfMHVlR1Z0ZngtUFlPblB2NDk3cWxtV1hTVXcySlJ1RGY4Uk5HRGl5ZGhxd2VMWHluQ3ZUMldPT29wQXg0cTlHNHdPOXhEcXJITmpNemtLX05uLWZYZWg2RFEtdTVQYnp4a2N4M21EcTNwd3h4UVR2OXdRd2QxN1I5MW9ya28tUDkweTVMeWxvV2ZKLTllNV9hSGVB?oc=5",
-     "also": [
-      "How SIR could cost a Bengal woman lifesaving cancer treatment (Scroll.in)",
-      "Calcutta HC directs tribunal to decide Murshidabad resident's SIR appeal in four months (Telegraph India)",
-      "SC seeks Bengal govt’s reply on plea alleging denial of welfare schemes to deleted voters (ThePrint)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by Scroll.in, Telegraph India, ThePrint"
-    },
-    {
-     "h": "One Family, Two Parties: Punjab's Dynasties Divided On Campaign Trail For 2027 Assembly Polls",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON0lKR1BaU3FBZDZsbG90VmprYnNKNktFdm1HVVRWaG5tODBNaHFIXzViUGJ0Q21oTDN5Y2lPdnljZS1kUlRPRFBYd3J3VnBnSGtXMHBJWHdhdDF0cEdmWDVZLUhBQUJHc05INVVFazg2UnBBWmo5QmJIWGp2cGlTb3VHMDM4bnBDX0hvX0ZvVGR5emFMWTZwUklVS1lwQTUwOHYteUJ0a0kzN0t0SHFDQ19yLTJVY2FsdjVkMklKOGJxUGpWN1dKVERwUQ?oc=5",
-     "also": [
-      "SURVEY: NDA Takes Lead in Punjab Poll, Congress Emerges as Main Challenger (Whispers in the Corridors)",
-      "Who will win Punjab Assembly elections? Pre-poll surveys rate AAP, Congress, and SAD-BJP (THE WEEK)",
-      "Can Punjab's 39 bellwethers still lead the flock in 2027? (India Today)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by India Today, THE WEEK, Whispers in the Corridors"
+     "hook": "Also covered by NDTV, Telegraph India, The New Indian Express"
     }
    ]
   },
@@ -74,64 +74,64 @@
    "color": "#2c5fc9",
    "cards": [
     {
-     "h": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+     "h": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
      "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2l6bGNUSlhLeUpsQXE0bjFOVWV1ejNfckNkS2NvV1JqWS0tVE81aF9XaEJrekN0THVrYlRjNVFIM2lNMEszaWxMemdOR2Z1Zkp2Rmx1bldPeWVEVXVGekNzcFdTTUswWnZMSmkwU0JaYWpjbU12TkFESnhNenVpekhjRWFJeGhrZUsyaFVDSFZVc2lvT0pyVW5Nc1N0dENQQ2tQSXdfNDFVMXZGSkpUQtIBtgFBVV95cUxQaFZmSmNZOFBGeFM2WE93TzI5OWFHQWRZem5qMHZGR2U4TkwzUUU4YTB0cUE4VDNhREQyRnFXMkgtb2J1Ry1paXV4YXQ1bVBsZUFrbXRweUpkaFBIRFZjdEpaQVIwWWRidVZsaWhGQlcxSG9CSzFqdjRfN2swV2dDSXFiUWYxdXlMeHBhcUhPYlM2VzRfUmpMWE1OcV9oZjZlamRuMVBNa0lOM0Q3WWZSUFNMdXlZZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXhURkh5UV9Oa3ZkTVlVQS1hVjU2d093Z0ZfaVFCT2lWVVp5OHNWaTdKSFBCTkhnWXpLOFZkZ2tpQWZ1dGhkOGVXcWtJZnlwNGVKVDlvc0haaGdQenoyUmxnWUN1UUgzUzJILWdiZlZVRm9CZjNSS0JjNTliOHZKbnExeDFrcDN3dnJKR3FTUGlaYkZFczZ4YXlyc9IBoAFBVV95cUxPd0VWTklWMERHS2M1ZUhSSFpJZUMwcE44TnRsNUNKbGJRWDlMckdjMzJVdXdpZ1VrSXJWZ08wSWxadmZYM3JPU1N1Ti00dVExRnJZeGRDYVBQQk9heURISUlFSllSdkhIRk9HMm90NWFsN1dKaWllUHFoYmVsQUo1Wnljc18tNURqeHh4cGJlc0lOVjYyeVV4cWZsbVhRcE9H?oc=5",
      "also": [
-      "‘A new chapter… of repair, healing, and strengthening unity’: Eisenkot’s speech ahead of Knesset vote to approve his government (The Times of Israel)",
-      "'End of Jewish state': Netanyahu's dire warning for Israel as Eisenkot faces key floor test (The Times of India)",
-      "Israeli parliament to vote on new government that could replace Netanyahu (Euronews.com)"
+      "Who is Gadi Eisenkot, Israel’s new prime minister? (CNBC)",
+      "Trump on Netanyahu's departure: \"It was time\" (Axios)",
+      "Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting (NDTV)"
      ],
      "tag": "World",
-     "hook": "Also covered by Euronews.com, The Times of India, The Times of Israel"
+     "hook": "Also covered by Axios, CNBC, NDTV"
     },
     {
-     "h": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+     "h": "India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected",
+     "src": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFc1MDI3ZlFfSE4wM2RQc2U5eU1EWEQ1THVCT2U2S1hGUHVEeVZnbUJaa2JfdTMxblBsVnF2MGs0YmwwT1J5Y2NQYkotMHdmejNtRlZxQUJZbE0xd193TlYtWUJIak10MU94UVdzbUhSYnhIaGE2a3Z2bWJmNGdzSmlRbkdYbTVyZFVfT2ZBb244X3BERFJOQkRDbDNJMExzWDJJSko4S1Y?oc=5",
+     "also": [
+      "United States: DOL Prevailing Wage Increase to Take Effect in February 2027 (Fragomen)",
+      "US Firms Face Higher Costs as New Rules Raise H-1B Workers' Salaries (NDTV)",
+      "Trump administration overhauls H-1B visa wage rules to protect US workers (Fox Business)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by Fox Business, Fragomen, NDTV"
+    },
+    {
+     "h": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYlp4Q1gtcU1sOXQ4MnhCNWtlZVRBaUZBZzVaMVg2Z2U1N3ltOU1qZmFCRWtzaTVxRkRSUTRkT1diNzhfQU8xWEpaZ2N0cTJrYy1tTzRwUHZSVWl1dkN0aFVHWXNFaHFvUk1mVEtLUkZ4YUFVeTFJTG5QbjJNS2tLVUtrOWp4MmRPR3lfaF9ZTXV4MjZod3dwaU1fa3RrUW1RM2pQUVNmN2pKNGNoNDY1aEEwZ1pOZzBEM2RBUnkxb1VZTEg1Z1NmV1F2UmJJS2YycW1MYUFndEVtRWJtUGV1NnlwQlhmNWhJOVVwZi1uZFJ3MDNaYzgzX3VMaDR4azNLRmc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLThnc01uZHVhQlBsV0ZXLXBzMjZIaTBNTndVS3dQamlzN1hHQ2Y1R3lPTUFnaDJSS0ZXMi05czNzb3VxdVlNV1BzdHEwUkxzSmFTeWpTSzYtRHNjUUxTTUw4YTBHaWhzUEVteW1WeWNOXzdnRWFKSmpKSFdiSklZaDY5NTNwYTk3Z2J1Vmtna2lxN3VJTGZpa3ZmLXVsWHQ2Z1dQMFlMQW1Mb2F4TzFCS0pCVkxZQmxFam5WUzdSdENWWlXSAcoBQVVfeXFMTnA4WGhnWWNZZ2doeWhocW1PekhqYXRTWEZqM29qbUlZaE03d2NCNzJMTmcwNjhhLW4ycDNKd2tFVlNOUEdFcWlBZ1Z3cHl6VW1ISnRSZkdYQ3BGZ0VWN0VGRDQwdExDZTVXUjBobUVWNGc4bG9ESXZLcTlLbkpBWEZXNkFzODZZNkhwenJULWxVR1FneFppblhpbGhHcTRXbWQ0RGZWaFNqTUNuTTItWWlGZVNzTGRGMEZBdVJBRnlqY25oSXVLeHFHZw?oc=5",
      "also": [
-      "\"Disgraceful\": Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks (NDTV)",
-      "'Lullaby' at taxpayers' cost: AIADMK mocks Vijay as he attends Navi Pillay's Nobel Peace Prize award in Norway (Telegraph India)",
-      "Disgraceful: Nobel Laureate Navi Pillay Slams US, Russia Over Attacks on ICC (TheWire.in)"
+      "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection (The New York Times)",
+      "Punch the monkey dies at 16 months in Japan. Why did his keepers give him a stuffed orangutan? (Open Magazine)",
+      "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan (The Guardian)"
      ],
      "tag": "World",
-     "hook": "Also covered by NDTV, Telegraph India, TheWire.in"
+     "hook": "Also covered by Open Magazine, The Guardian, The New York Times"
     },
     {
-     "h": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
-     "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQlpFc2Z0bEpnUUt5dTNVTE53eFN3aTlHOUR1Nm42MGwxTG5JYlRpR3BOR09xR1BkR3NEU1VBak52N0s1N0FrbDVDUTVDVlZ6TFlzbnJwTzY4OV81Y1RsRHNlay0tOU9qVGJMRzdoYklNbHBBLXcxWUExVWdOYVNZRzhra0pkdmFvUGl0M0w3UXVFUE5nbGJOUzg2M3d4S3RjYklnSnduN050QUVWV2Vmb0lZcGNTQdIBuwFBVV95cUxQa25mZEk2WVNfc2lzLWQ1Z0xzaDZQZTRjWEgzU1FId0t1Vl9OcVRjckpIa1JPamVGVHgtUWRUTl9fUlRmcXdDREtKbFRINkNqZ0cwZW0tNG5QSWRwRGRfTDhMS1huZTRQRk1CYzRUa1VhT0NiT1Q2cmZRYXg5bEZIVkJSZHZlT0ZBT2NabVdQQlhsUkJ4bkp0M2FBdGxiSE5xd0ZXcFJzMURTWWlEQ1NSMmFYVTcwNDRpeFI4?oc=5",
+     "h": "Coalition destroys two Houthi drones targeting Riyadh, southern region",
+     "src": "Arab News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjdlSnR0emZyVHpHQ0dxa2U5ai1PV1V2MlNwdHJldERnNUFUay1TOU1peERPcjB6YkZFLTNOMzhKdGExbl9NdlRPNldZdGJvMFNrdzlvNERyQmF4dFk3c2NkdXRobFhLazFNWlF3d3dVUWMzN0JVYl92aUp2aXZ2YW52SWlpdUJrdUxHS0hZamw0Qm9WQ0hWRWNjRF85TVIwdjdTMjFMQ3lsMTllTWNqTERRZ19RZw?oc=5",
      "also": [
-      "For the first time, the UK has banned citizens of an entire country from visiting (CNN)",
-      "Eritrean nationals blocked from visiting UK after row over migrant returns (BBC)",
-      "Home Office bans all Eritreans from visiting UK in unprecedented move (The Guardian)"
+      "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port (The Hindu)",
+      "Kingdom Tower, Country, Height, Latest News (Vajiram & Ravi)",
+      "Mideast caught in uncertainties (China Daily Global Edition)"
      ],
      "tag": "World",
-     "hook": "Also covered by BBC, CNN, The Guardian"
+     "hook": "Also covered by China Daily Global Edition, The Hindu, Vajiram & Ravi"
     },
     {
-     "h": "Putin Invites Zelensky To Moscow For Peace Talks, Says Will \"Guarantee\" Safety",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXk2Tmw3T0tMcEVndWtNdjlVOW9sRS1POGJNLWc5ZERNWjNwbjRvQXYyazEtcWFpcDBVaFR5a2dHWXFKSVBUblZHaTlDTEljaVdBVGhZLTFqT0NpbW04SHBfdnJiWXl0NkMzcUlaUk5pdU8tdDFuaTBMdUdTcHhwcjFLbUNwQ0hWY3dmcm5qbnF3UkJxT3NvR00zX25Idk9taTVRbmt2TFBPVFgzWi12MXVLclBEejg?oc=5",
+     "h": "World News Live Updates: Donald Trump announces holiday ceasefire deal between Russia and Ukraine",
+     "src": "The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUo4NjEzdHFXV3BmTWZ6MWxwWVdQT3RadHp2a0dCdlpNVzFaWi1YYW5OUlh2WklYQ3JQSHVBMVVkZlBDTTZweTNseXcwOG41alh4NUNlX3FHVVRzUkRZdExmT19GZHlndkVjOHNjRnlTam9hM29SUGtUMTdNYlM2OVkyZnFub2sweVBNUlE3dWI2WjhIaWtNT1VBdzlIRV9tRWJrdTl4Njl4Nmc5Y05NYVZmZzRPYVk5eGgzTEFOcW8yVTRyT1pncWtn0gHQAUFVX3lxTE55djFYRFgwQlRDcjdZaUQ2MC0xWkV4VjkxaWxZZXl0bkpqMFR2eUQxeUtwY0t6OEM4aEFzTTVmYm9SOVEwUFpQSXpyeWxOWWVaNDJkalJobmVCWGN6T2JXRTZlR1BuTWozSFRLVHNMM2J0Y3NpMFNIb2hNX1JfczM3cjVZeFRJRmhrVEFXa3N2a2FwSTlXWEZ1V2RoUlNHbm11Q2l4WHJ5R2tJMWRrRkZ6N2xiekZkeEFia0ZiUGZwSlozT2V5Y0s2TldrTlozNGk?oc=5",
      "also": [
-      "'If you want to come': Putin invites Zelenskyy to Moscow for talks, guarantees safety (The Times of India)",
-      "Putin offers no timeline for ending Ukraine war, invites Zelenskyy to Moscow (TRT World)",
-      "Belarusian TV Reporter Asks Putin About Lukashenka and a “Suitcase Without a Handle”. He Does Not Understand the Reference (REFORM.news)"
+      "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine (CNBC)",
+      "Trump Says Putin Agreed To 2 Separate Holiday Ceasefires With Ukraine (NDTV)",
+      "Putin proposes New Year ceasefire in Ukraine in phone call with Trump, Kremlin says (Deccan Herald)"
      ],
      "tag": "World",
-     "hook": "Also covered by REFORM.news, TRT World, The Times of India"
-    },
-    {
-     "h": "North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYnpINEtjcmc3QV9ldW51ZWF0dG1XWk1kZjlrNDVpLXJEU3BTOXFGbEZZQW5jTWZKWklmMEl5T3NtYm1QYVVUZk1iVHVUOXFUT2REVzhILWxOZ2JrSk9aUmdHa28wcVdFeHZPc2tDanBiY1N6czQ1dFFDaThBLVdXT0trWk51Yk9KdDhJY1dQV1RveU4xR2NBSjRxUHIzd2J3MEpwdk5HYVZ0a2pTQ2RmaG1JcU56a2hGdVFCcWJJSjJjVFltTWhoQi1pOTgyc2FFZ25UeGNsQ215Y08wMWd6MS1HWnl6aUMzUUh5RHhtRkk0RTZQYW9GR25WbzA0bXpMY0w5SnRZUGtnSTBmWU1F?oc=5",
-     "also": [
-      "North Korea fires ballistic missiles into sea for second straight day (The Hindu)",
-      "North Korea resumes missile tests, days after leader Kim’s visit to China (AP News)",
-      "North Korea fires at least one unidentified projectile: Seoul military (Arab News)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by AP News, Arab News, The Hindu"
+     "hook": "Also covered by CNBC, Deccan Herald, NDTV"
     }
    ]
   },
@@ -141,63 +141,54 @@
    "color": "#b8336a",
    "cards": [
     {
-     "h": "India's SpiceJet seeks up to $195 million in relief, extends flight suspension",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFB6NDF4NElmd2NPQTczQkRoN1BNMUNJSnJJT1pmbGpuV1VHaFk2dlRvNWdVQXdjdzVvajdFR2FiUjhsbTRuQlV2b1NaNGFMOUFBX2dzTndjU3hyaHEwWFJSQmxkSFlIbE9UbzByczJ2ZTE3T0c0c2UzWm9sYTJGZUwzYW5nTEEzRl9NZ2dITW1tb2dXVGJpcGZHZXNjVG9DZ0xxazctNEkwMWlBeUdkYXJ5Y0RaTWllc2FoNjdocw?oc=5",
+     "h": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
+     "src": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmZuNGZIYUxjXzRjcXNCeW5QbXZhMmQ2UVFCZnBucmRHV2tUenVpMnAtb09xRXhrX2xNZHhYSDBiY0k0QVZWQjVrQ29lVmZkenhrMEpadFR0ZFZ4Z09VNmxySnFFRTU3bFJOMHpkU0tQYVZ2c2FxRnFRQ1RYMVNIajJlUGJUUHp0OWduZjA4NHpabnBhOTVrTkg3WWFvVXpUc082ZDV0WWpWYUlfYmhFeXBjME4tandYajhDWlc0UnEzUmk0S0J0XzRFSXZoSGdHMUHSAdcBQVVfeXFMUF9vS29BOFRzVWkyMl81YjR4bHRNQUFkSUFWOHJBTmFyelpNV1J0aHdiVTZDdUp4OHFNRmprMGREOFpSV1pFUGtDQ3F6LUl2Q0ZldS1kandIUmtIX2tTSFdtUGIybjZuUjdrcXhhVWJGWDVPdWNRUXVzYXhtdUVKdkEyNUU0N2s5RllmTUV3cUd2RTFyWjBOU1dBSm16RXNhWWhNRVUyQVdpdEk0VGlpUlRFeUc2TUhZMkZpVHoyQld6OXJFRS1FSHRwOGpENmdmeDlzSzg5LW8?oc=5",
      "also": [
-      "Turbulent skies: on the SpiceJet crisis (The Hindu)",
-      "India's aviation boom faces a brutal reality check after SpiceJet halts flights (ET HospitalityWorld)",
-      "SpiceJet keeps scheduled flights grounded till December 17 amid crisis (Telegraph India)"
+      "SAT reserves order in SpiceJet appeal against BSE suspending trading in company's shares (ET HospitalityWorld)",
+      "SEBI probes SpiceJet as airline fights for survival (The Hindu)",
+      "SpiceJet was rescued once. That's the problem (The Ken)"
      ],
      "tag": "Business",
-     "hook": "Also covered by ET HospitalityWorld, Telegraph India, The Hindu"
+     "hook": "Also covered by ET HospitalityWorld, The Hindu, The Ken"
     },
     {
-     "h": "Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-     "src": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVkNJcDVsTjNfLUxGMWxWckNxR25Oa25kRDJ4amxEV0dMY1ZtU2tYSnZBaklkVUd2cWhGQjRqLVRnTEEtY29SVy1XV0liQW04MHhFOXJxRTM1WThyN1NqNE5rQUVxMFpGdFhJd2RYbXUxb3J2NnpQZVhLUVhRNmNFZzk0dklHQkVncENSUkxlQUhzMXdUcG5tRmZ0RjREOXV0SF9rNlFrX2dqZXJnZFNRRE5EY2dPY3FCZGQzX2xSa2thSVhMekktUG9sNGlCSTM4SXNoNW9pRGYtaUJqOG5EbS1HQnY0eDVvVXd5d29SS1JjdHhFSjM1TXBHSktqUFFqQXVyUVNFTVo2cjdRWjJJRUFxVEpXQdIBnAJBVV95cUxOdENORXFSNERndVp1M1JaRzRES3hpVmlSSUppT3BFS1U2azFZdTcyWkxiRkNjamJOc01JSUd1TTNvTll5WVNrbTJlalhCVXR1XzQ4VkJ2YU51RF9Uak1OVVpDbE0yU0tWcVhDS3lGcVFWbW5lWGdoNlJacUF6TXY5ZE9laXYwTFJwZUlJdUIzd3hER1MyNjJpT1lXNlBLa3FkalYzd09xREg4b0lGLUVTeW1HTHN3bWVWX2Z4T3pXbDlvWkxjSi1xYzBCM01lN21XZlk3ei1qenU1eEN4RG5HWHdVWFBHN2p2bzdoQ25aSXFoMTA5SUNVczhLRmtfTWhJUGltc2x6RkF6bG5JT2V0ZlpTM3BwVWJPRVVydg?oc=5",
+     "h": "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation",
+     "src": "Live Law",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYU9nOTFYZVJFZmgzRFNyei01QmRnTWNEM0JwZVhmcWFLMF81WHZBSjd4VXpRQXc5Z0xKYm45YW9VY0RDdDBROFVNdnJzcmd3WnlZTVNvaUNlWHFCT05FYm1vdGFCM3U2eFRlS2VoUTQzNDdWV3JBRDhCeTZGWFVDS1RUcHd6V05yUWtvdW84UzYzdVp3RGJLRWt3bjdzSzJoR01tdlZCMEVwN0k0SUY1M285b1BVMXYwYnRsNGJYSnU5d05BTnBIc2V6b3NKTXfSAdQBQVVfeXFMTjJQOGdkT2xoSHBQb0FDa2V5bElZVm10VzlmRmhCbm16ZDNZX0xObWwtbUNrSjdzdUczYU9aYm83Y0djb013cW5lYU1NZlpZMVE5MEs3OXU0YjdnbWZuVC0xQkkwTFhtNFRpdWw4YVVkSzk2MTNJSWxYWkZnVFpxdURRa2NlN2tMSmppYzFGVXZUQ2htTTZuRkFkNEpjRk1ndXE4cWR3TnJHYXlSVmRocFVHTEMwWjRNUmg4WTh3M3E3T2lKTGlVSF9VLVEtX1VRbGxsVWU?oc=5",
      "also": [
-      "Gold And Silver Rates Live Updates On December 10: Silver Down 2%, Gold Slips; Check 18K, 24K, 22K Gold Prices In Metro Cities (NDTV Profit)",
-      "Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq (The Economic Times)",
-      "Gold Rate Today, December 9: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities (The Indian Express)"
+      "KG Basin gas migration case: SC informed RIL-Govt dispute settled amicably (The Hindu)",
+      "Of divided houses: How recent mediations failed to solve corporate logjams (Business Standard)",
+      "Supreme Court urges major corporations to set up mediation cells, lauds Reliance-Centre settlement in KG dispute (Bar and Bench)"
      ],
      "tag": "Business",
-     "hook": "Also covered by NDTV Profit, The Economic Times, The Indian Express"
+     "hook": "Also covered by Bar and Bench, Business Standard, The Hindu"
     },
     {
-     "h": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWk1LVJvSjQ2S1ZVcTRPTEExdnB1SS1MYWZPQm91bWlkVDVodzJlWG81TldoYjZ3bWRBcDA4a21SY2x0VV95SFRqaHdvMjdnYk5xaFVoUktiazMyZDZwTV81UzVlMGY5M1NDeXlpaWFBN25FbzdGY2k5ZnRlUGU5Q2pIaWtpYndIRHBXYTNIZVI5VnZUSmpoOVluNUp6MWx0RHVZaXI0Ty00b3VsM0hoZUw2SEZta0VXUTRjdW5zaWdxZGtGdVc4M2YtWDl4cVBFWUpj?oc=5",
-     "also": [
-      "11 Days As Nvidia CEO, Colette Kress Earned More Than Most Earn In A Lifetime (NDTV)",
-      "Nvidia CEO Jensen Huang's annual pay slashed to $1 as scandal rocks AI chip company (Telegraph India)",
-      "Jensen Huang to draw $1 salary, forgo bonuses after returning as Nvidia CEO (ThePrint)"
-     ],
-     "tag": "Business",
-     "hook": "Also covered by NDTV, Telegraph India, ThePrint"
+     "h": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity",
+     "src": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5",
+     "also": [],
+     "tag": "Business"
     },
     {
-     "h": "Tata Sons To Tell RBI It Can List Within 6 Months Of Shareholder Approval: Report",
+     "h": "RBI Cancels Registration Certificate For 36 NBFCs: Check Full List",
+     "src": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU25FZWY1c1ZsUG9lY2ViQTNUdktlYi1UNkx4SHdwRXZfbVVOWEltdzU3MWFvNWtJRkc5ZXR3V0x3STE1VWpVR2tEdVhxcmFBN0xNTnBnV0tEaEdQcEJncGVOcjRpUVNoVTVSZWo0MWlWZzlYV3NDLUx4aUNCUHNMdENKX2M0aFBDamd4MHdxaElqS2ZzTWs4QTVmWWo2WTdmY24xRlo0U0k0NS1NVlZV0gG3AUFVX3lxTE5rZG1zQ0toYW42UVNseEo2dFB6TzcwYnZNaFV3VVFIdVFvb0pSSWRzcTlJaVZ2UWtRQW1pZEdiMWFKcm43TW9OejQ2di1DUnd1bEtYdkRacVRTNjJKSEdoNkxfaDFUMmJEYUM3NEI2Vk9VV2hPSWw4S0FScHJZY0lxdmhkVjh2c0d2MzZIZm5OOE1GLV9ld2ZENjk3NEt3b2JtTTluemFVVTBJZTR3WFBCR1NmQWoyUQ?oc=5",
+     "also": [],
+     "tag": "Business"
+    },
+    {
+     "h": "'Retaining Only Essential Employees': Boeing Lays Off 500 Workers",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDJKZDZiVU16YkpiUV9oUkF3UlFQTnZIX0piVnlreEktclJvZmVjMUZmRlQzWEtpcW04a3pnbDJUYmtDU3d2RERDcHRpMUtkcDdGSkJra041V2wyaWVtUndvQk5RZ183TmNfYWt4VWRxdW5uazdOLTlZMElCQWJBdzB4NGNsWHgyUjJlWFFOMThYREhOa0hXTzVyOXlaMUxWTWU4aDNhX1hVanRHeFp6bUtHMTdVME1nbFdpWjd30gHGAUFVX3lxTFA4LVlkQWFUOG82WEFNNXhNZl8zekZfQ2dUNG56bzJLZF85R3ZwY2piM1JzcThXWGF6NGhjbWk1eVpYYXM3SmgxMWJUaU43Wmk4NEZickpXOUxzYjQxVXJ6VVBFSTh3WlVsMWdZRW1RcGlvejhQSkdOcmM5MkVFdWs3YzFxUkZKcm9UY0hieF9IMndKaXlqdXBvczV3TlJnNVcwQS12cG5hRy1YZDd2UE4waGhVaTZ2emdkRDZMZl9iNnN5dFFHUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVhad2hKZERFMlVXZVMzR0VnUUp6T2w2Z2dtQzJibTJyXzhpWGlVQzNoUWhfc1dqaW1oemwyeGRvR1BLWG8zY2hkMUxoM2h5VlRxeHNDcFNhMTBFSzJ0TkkxRTR4R2RFQ0JRbXNHUDVodkN5dXlHajF1M1E5eWlDc243UzFPSHE3VGVDUXl2dm1JNkVRRlZ5RW9FeU1pMnZ5dFYyaEg1MWxDUkRGXzBTMDIwSQ?oc=5",
      "also": [
-      "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod: Report (Moneycontrol.com)",
-      "India's Tata Sons formally tells central bank of plans to list, source says (marketscreener.com)"
+      "Boeing says layoffs will not affect 737 MAX production (Reuters)",
+      "Boeing prepares to issue layoff notices amid 737 production problems (ETHRWorld.com)",
+      "Boeing lays off hundreds of Washington workers as it struggles to ramp up 737 MAX production (KING5.com)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Moneycontrol.com, marketscreener.com"
-    },
-    {
-     "h": "Whisky on the rocks in landmark free-trade agreement between India and United Kingdom",
-     "src": "Telegraph India",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0Fuc2ktUkRZVHZlT3JGYnFtS3Z0MU5WQ2hmb2xIVkVIbVo1QW1Zd0gxQ1V1cFIzV1gtdTk5SWU4bHNQY2xacGswZGxzRVh2RFpNUjk1dk9QYnlvS0YwbVRsLTB2anpGZU5lbGxiR1BEZXlkdDd6X01yeU5KTzRMMmsyLVlmTVZhUVB1R01oUWtuaGpjNkRFbFNpMzhFNmNTTWx2NzhaZkliLWZaOVlzMy13UVVPYktyVl9YcVJzRldMTXFad0hfblB3a1dnUnB0Nzc0?oc=5",
-     "also": [
-      "Scotch whisky customs row: Liquor importers' sudden tariff switch sparked dispute, not rule change (ET HospitalityWorld)",
-      "FTA's intent must guide resolution of Scotch whisky tariff row: UKIBC (Business Standard)",
-      "UK says India’s Scotch tariff breaches trade pact (Inshorts)"
-     ],
-     "tag": "Business",
-     "hook": "Also covered by Business Standard, ET HospitalityWorld, Inshorts"
+     "hook": "Also covered by ETHRWorld.com, KING5.com, Reuters"
     }
    ]
   },
@@ -207,64 +198,64 @@
    "color": "#137f74",
    "cards": [
     {
-     "h": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news",
+     "h": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news",
      "src": "GSMArena.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDZlZjdLNEU4WDRTdG1PUnpnVzI1dGFmUDkyMzdpaUZHbUhFdVItTi1oY0labGltV2FUUjZZTUE3OWw3dVRKcC12S0poX0VITFBqT2lia01yYW9BZHJJdFViZmszbl9ZZXdxR3dzRDNwNG5SaEtJajhtSENTY3N5WUV6dTg0MzlqYnBJdENHS1pRbUJzVVMxM3FWZS0tMW0tTUxDRzF5LVNXZ3BkbUHSAaoBQVVfeXFMTXZ3bkI0MzRQTF96OWNqZ25LSmRTWHhaSDY1bFUtRWpoUFZFZ2JydWhxYXJqdzBEdVRKYjVOWFRnVWFnNzYwNDNuVEpIdE5vRjdhb29oaUpzeWpwT25nSDBsWE5pcFhuVkJXOXc4NnNNdXpWUWtaMTNNWlp0NTRiNFQ3MzB3QUIxWFlxNVVVWGhSeGJySDlkTEtPdEttNXZBX3RRTV90U2ZyZ1E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3ZZaGRER3hFbDVjT2ZLS3hFeTYzYXhCQjNxeVRNUjZLMmd4dXp5UVhPSTFBeXI1ZnNHQnBCeU9xdm1iR2puZFRvRl9USGNLNUM1WEpsWThYR01mbU14cXdOSVFYekYxX0ltZWJRbmdhY2VnczZYZDNyZVVhYnpmZ1kxQzdrcER5VEpIMUphQTRjcWlfVVl6WU9neWVNU3FJNU9pYkRoRzYyX1k2UDR4eC1adWh5MTTSAbMBQVVfeXFMUGlIb2ZwLWU2Z09oajBQQ1ZCRUZ5WUUyMlF4SWZydTVPaWNLLTFET3g4WVRhd1kyRWVOME05clprQnRHTkNYN3B0WjdQeGpaTUl1Tk1oY3NvOVJscTJkTFBFS2Z3Rm5TQ1RJQ2RjSXF4OVdQNjhWRzdwSTRTM0tlU3doWUN0TjZna2ItSEtuUjhIMkdEVTR5U0pocmQwcnJQQ1haQm5raHJheDVsOWNRTFVMWUU?oc=5",
      "also": [
-      "Huawei Pura X Max vs iPhone Duo: Can More App Windows Make Work Easier? (TechRepublic)",
-      "The Huawei Pura X Max goes global: the Galaxy Z Fold 8 and the iPhone Duo should feel the heat (PhoneArena)",
-      "Widen the Wow: Huawei Unveils New Products at Global Launch Event, Taking Smart Experiences to New Heights (PR Newswire)"
+      "Intelligent eyewear is here: 10 ways to get the most out of your frames (blog.google)",
+      "I wore Google’s trendy new AI glasses for a week (The Verge)",
+      "Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans (Bloomberg.com)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by PR Newswire, PhoneArena, TechRepublic"
+     "hook": "Also covered by Bloomberg.com, The Verge, blog.google"
     },
     {
-     "h": "Microsoft is on a mission to improve PC gaming with Windows",
-     "src": "The Verge",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzlDWW80Y2NYYkpMeUJSRmFNeFowVnNhYzdWS0hwc2dYWXVZczdyM2NTYngxSndzWG8weFdTZmM1OVNfWjBjWWpsNnFudDllWXdHTmVwbTEtM0R1cWhSTmNkZXUtTFlEeENhQXBRUnpwTFlhaWE4d21NTlJQUUxoXzVjUXEzRkpjWHlV?oc=5",
+     "h": "‘Grand Theft Auto VI’ Wins Top Prize at the Game Awards",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWcxazUzcll6ZFUxRnd1QXh1MkI2d2UxZmVsejU1bGlHWkNUZllkSHB6dXpCaVJQdzFWY3UwU0F6aV94cW1pNjJ6UTRNVXZ0ZkVHNkoyV29YWFJFTFA0c2U3X3FoR0tIbm9KWVU1T3RRQWlwNzlvVVhYZ185U292R2tGbld5VDJFZzRUbVlOYl9fTW1fcXBSZXMtV3JKWkpxUmJVVURFTGEtY3V5?oc=5",
      "also": [
-      "Windows PC gaming in 2026: More playing, less waiting (Windows Blog)",
-      "Microsoft Wants Your Existing Gaming PC To Run Games Faster In 2027, Promising Less Stuttering, Faster Load Times & More (Wccftech)",
-      "Windows PC gaming: Microsoft says faster game launches (Tbreak UAE)"
+      "GTA VI sweeps the board at Game Awards 2026 with eight wins (The Guardian)",
+      "The Game Awards 2026: ‘GTA 6’ grabs top honour, dominates ceremony with 10 wins (The Hindu)",
+      "‘GTA VI’ Heists Game Of Year At The 2026 Game Awards (Deadline)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by Tbreak UAE, Wccftech, Windows Blog"
+     "hook": "Also covered by Deadline, The Guardian, The Hindu"
     },
     {
-     "h": "Google Chrome 159 Fixes 273 Flaws, Including 6 Critical Bugs",
-     "src": "eSecurity Planet",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVhYano0YVhMaTVVbnhlb0VQVlpZdTJYbzFKVnM2YjMwMjNGWnU1ekduRHNpOG9FWXlGLWVUVFpWSzNxTVR5bWFpcHZfeWZsdWlnY3hHRFdWbzhjbW8wWnNFUWtBNi1LRE9zMHZxYXFHWlZJb2RrU1M2WkZRd1hKTTVMNDBTOWJFN3RzTFV3?oc=5",
+     "h": "Wordle today: The answer and hints for December 11, 2026",
+     "src": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQNVRxWmJnQWhaaGFEd2xpOHJLdklCeGlGaERNN2RfM3pEWmdCYUNNNDhYVW9QeUNYTUh5REhCMnNNWnpvdTg3cXo0TjVuaVBiS0lncmZxaEM2X1I4RnRwQUZYdTdSOURKR0ZXeU84QkNmSmtDZW4xU3I1TQ?oc=5",
      "also": [
-      "🔐 AI found security flaws in Chrome, Safari and Windows that are now fixed (www.theangryoptimist.org)",
-      "Anyone using Chrome must restart their browser as new warning issued (AOL.co.uk)",
-      "Chrome, Firefox Updates Patch 387 Vulnerabilities (SecurityWeek)"
+      "Wordle Review No. 2,000 (The New York Times)",
+      "Today’s Wordle #2001 Hints, Clues And Answer For Friday, December 11 (Forbes)",
+      "NYT Wordle Today #2001: Hint and Answer for Friday, December 11 (Parade Magazine)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by AOL.co.uk, SecurityWeek, www.theangryoptimist.org"
+     "hook": "Also covered by Forbes, Parade Magazine, The New York Times"
     },
     {
-     "h": "Geminid Meteor Shower: Up to 150 ‘shooting stars’ per hour – where to watch near Mumbai",
-     "src": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmdQNmYzVWlyX25BUkQ5cXZ6RnRvRlJrZlVaczBKMWJMX2lmdVBZRUgyMHUwZE9OcFVoMG0xVWRqYzc5dFRDZk92X2pmSmtLS1gzNkhQc3pHUVBJM19NaWg4eEZHZTdYLXc1amtjcERpaGVJam5OOERqdzB3bUdRWDF6Vll5QmZkY3ZlQVNGMHpvQkxVSkJodm5nNjdHa054NGJsaXRvVHRvbmh2clFMSEhaTDHSAbsBQVVfeXFMTTFyWGZ3VFhmamZ6Umw5MXB1MmVFM056ZlNkQ1B1M1Q5VHJ2RjNfYmZWV1dTOXdJLXhCcjdqSTlCN2NrM3R4MGpobGthWW5ERF9xN0k5NXdpVU02NHBZZHAzM1U1dzY2SXdtSm9FUUpPdzJ5akZrUk9GSDNrckZUV01VSWxpVFNyeXFBUG5ySFZ6MmtjTGRJczBzVFAyNE93b1hMZ2x1OVFVbkFFTUVmNTE3dGVCaGdmOFVqVQ?oc=5",
+     "h": "Geminid Meteor Shower 2026: Stargazing camps near Vizag",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVFwaXFkODl3bHppVXp6WktYTWpIU0FHZ0VNaDJZdDU2M1dqaTRSYXJROGVONDVqT0ltQTlBYWhfcEJCdkVCdWJhVjE2ZUozSmIyZ3ZtWDhSbUpQWnc5d3JfdWQ1R0FUdzRaeFVCN3dCLUFuUk5tZE1RYUlkZk1RcldLVDBvMHBIdUozY0tQSHVLSXVqNkZZOHAyeGlmTFFMSG54anNCenRkYzR6bmFrWnFfdjRDMC0xMUtVZUh0Z1BkN3ZwWU4zZjhjQ0RkVkwwV0dDMTk1YXLSAd8BQVVfeXFMUHZCOHJjcXRyYmJHYVYyanVLSDh4MTRQZjc4NHozZXFEU0luWGVHdXpyb3Nlc2tOQmdOM3owSVlmUjl5VlVyaUdianl1bFQ3bHljQjd3a2xxcnpncHI0OEM2VThvcWVvQzhaSlo0aUt3ZVhkQWt4bk1KQXd5X3FUQWFuNmsyVEZBRzFNNVhKRjltWXJld2FmNUNfeWNyYzF0TF92TUQxVjdPOTlIZl9DakJ1bjF5c2hMZ2hiSU5abXFZdDdVcXh6c1M1UEhUa3lJR3hleWVpWHNyMnREWmlCcw?oc=5",
      "also": [
-      "Geminid Joy — Terrific Timing for Year's Richest Meteor Shower (Sky & Telescope)",
+      "Geminid Meteor Shower — Terrific Timing for the Year's Richest Display (Sky & Telescope)",
       "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids (NASA (.gov))",
-      "Viewing the 2026 Geminid Meteor Shower (American Meteor Society)"
+      "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour (Science Daily)"
      ],
      "tag": "Science",
-     "hook": "Also covered by .gov, American Meteor Society, Sky & Telescope"
+     "hook": "Also covered by .gov, Science Daily, Sky & Telescope"
     },
     {
-     "h": "Nancy Grace Roman Space Telescope",
-     "src": "Drishti IAS",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnJJRzRqUUhGSW1JSUtMeWQ0Ukd2elFJa0RHaXFNTV9WMUpaYXBjVDFOQVdhTUkwNjBldnEwY2t4bFdFREYtdHNOQVpMVTZvM3BzdFJQQWh6bHVEa0V4OEFYXzR4WGpJT2lKOXItM3lBdk53TERFZVFEc3V5dFZJb0xaMTZtMkNEME1NdnEwTXBaT1p4WExLNXVRNmc?oc=5",
+     "h": "NASAs Roman Telescopes First Images Show the Universe in Sharper Detail Than Ever",
+     "src": "TheWire.in",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZDVaTEU3U3U3MXRzVTFBRUdyYnJkdEF5X3l5MThOM3RLUG8yRlRvYUtUTEk4M3NMQWZLODdfRjRpVGk1MDZxYVlWMVNSYUFjYTU3eEg1NFNfVGFxWWs2NmVRcnBpaUhFcUdaaHZWZllHaG5IeDlQWm1RbWFmay0zc2hoNFFURzA4d0pkNWdIc0ljNl91TkNoYk9BRDVBR09sTDdqVnRrLS10UjZGNkk1WGl0SXBVb1HSAbwBQVVfeXFMT2RQV2YwbnBmQ21Db0VFUHByUzB4OUN4Q1FLa0VMeTlnYnlrVDFhWk1pYi1xdW5EQVFRT213Y3JhdDA1OVR2X1p4M3A5V1VfOE82RzVqT0UtbWUyV0paNEVMeGoyXzVVWDljMjJIQ3BKZnVFTkxmMDFDTWlodW16Q1lyYzNTVi15YVEwV0dBQnJvMW0xTGtRNncxYkdYdWV4dVRRUTg4aEVhNVZwWElYazFRSXA3dU9NU1F1UW0?oc=5",
      "also": [
       "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex (NASA Science (.gov))",
-      "In an image from NASA’s Roman telescope, an astronomer discovers a new galaxy (NBC News)",
-      "NASA’s new pictures are as important as they are beautiful (The Economist)"
+      "NASA’s new pictures are as important as they are beautiful (The Economist)",
+      "Roman Space Telescope captures 300 million stars near Milky Way's center in under a day (Phys.org)"
      ],
      "tag": "Science",
-     "hook": "Also covered by .gov, NBC News, The Economist"
+     "hook": "Also covered by .gov, Phys.org, The Economist"
     }
    ]
   },
@@ -274,64 +265,64 @@
    "color": "#2f7d3f",
    "cards": [
     {
-     "h": "World Chess Championship game 13 LIVE: Sindarov only a draw away from dethroning Gukesh",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0w2b3FJM2Vyb2dkNEx3UVhjbTNldEF6Z3VRb0pqalpNT1VRcGJoMFZQd0xQX0k3ZEUzSkFTSnRLa3R0RUVKYWszTFBBcTg5YzBfeTR5X00yVWZrUEx6ODRock41S3lxaFpPXzR3T0swajF6YUVsNzJ3cDJYVThzMmNEd0Flekt1c2lRdjdPWXVxWE1MSHdWWE1Tcl9LMVE3ZzJiVWxRVkItVUdXSlFQbnpSWFbSAbsBQVVfeXFMUExqWjVtRFZ3VmNrbUdTY1llQWJQQ1BrRGFMSU5LWXUtNUpTLXpKVEJadzNINlRvbXVPZ3oxNFJBOHBzWXJYMVJoQm1DMzhIVnU0LUZneW1jTFk0aTFXRWpKQUdLVEhRaTd6NmhGcEdOdEpEU1JyTmZiSTdaa1QyV08xWE9NYUZ2TWFyVUZIVElWNmFPemVDbkstaFJoVnFINHRsRHY0bUVWN2dUMkt1U0RmZjZyQ2cyeEY4NA?oc=5",
+     "h": "BWF World Tour Finals 2026: Lakshya Sen beats world champion Alex Lanier to march into semi-finals",
+     "src": "Olympics",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFhENTM1ZVd3aHlMaEFXTUJObXdNeHU1S1JqTWhCUTlSNXRYS1VkdFRLT3hlbjEwSFRzM1c2dWk0Ykw1X3pwX3VWNHVHMWV2T3FZdVRXcF9rOFQ2ZHk0eERYbkVCcG9rd2NHRkRDOG0ySmV6bS1oaGxjYVNCdnZ6amFaMkE1bm9fTDRoeXJkaXFVNHBNLU83bmJiMUo4ZUotSm12ZHBsbGNfQmpxaWlJ?oc=5",
      "also": [
-      "Gukesh vs Sindarov LIVE: Latest updates from Game 13 of World Chess Championship (ESPN India)",
-      "Dogged Gukesh vows to stay in the fight ‘till end’ with Sindarov one draw from title (Telegraph India)",
-      "Gukesh vs Sindarov Live Updates Game 13: Gukesh, Sindarov enter tense endgame (Hindustan Times)"
+      "Lakshya Sen into semifinals of BWF World Tour Finals, Sindhu wins inconsequential last group game: Indian Sports LIVE, December 11 (ESPN India)",
+      "Lakshya keeps up blazing run to enter semis, An Se-young suffers rare defeat to bow out (The New Indian Express)",
+      "Lakshya Sen demolishes world champion Alex Lanier to reach BWF World Tour semi-final (India Today)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by ESPN India, Hindustan Times, Telegraph India"
+     "hook": "Also covered by ESPN India, India Today, The New Indian Express"
     },
     {
-     "h": "Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint",
+     "h": "Oldest ever! Harmanpreet Kaur achieves historic milestone with maiden Test century",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc3Y5WmFqRWIyeUcwQ2haYUEycWJjbEdmN3RZb1Qwc2NVYm5aTG9QUWVlZm03V3hQOTJJTU9WVzNWTE9acVV5dW1UanI0b3lqcjFTWlpTNEtuaGExd2FXR3IzVU5wbnBzTjlFdkREX2hzNzdnQUxoUjUzWm5pYkdzMG1PX1FzTE8xd1hQTzZPYWd2TGlJNDlweXRqZWEycWNuUGFMR0JpOVNnQ2EyNkk1bkplTTRpZVBrMzV6NTdERUZBSUozZHlja29NUEFfZ1Y5eE43ekxoNTFNVVN3cWRvYWI5RGhBNEl0Q2dBLWlzWVFpUGFrQkHSAfsBQVVfeXFMT2hMdUpBTTVibWcyUG11bFBuaExLLWZBcVVGNlVvZndWVV84Yy1DS29sUXI1TWNfNzROZ0ZSTndnZDN6WlBfMmhGWjFOdGJPWWQ3Z2JrQko0TFJBSnRDQXpUZTgwT1d0a1puSUkteTEzNXNfZVJBZFdHXzVQTHdRSFAwajRKWWxiQ19oUlpFMFE2X2lOVkNaaURwNDAyNUFEVVhNaEk1OE5jbExKYUJpNHR4VTJQQlZCUmVfYjhqMHFhTWNGQVk2N3RrOENBb2JPSTYyaTFOdS1xWjZlMWZFTDdJY1JFS3VnUERGNHdLNlZFdnRQMHZQUnpJbEk?oc=5",
+     "also": [
+      "Balance, nuance, mystery and a lot to play for (Cricbuzz)",
+      "South Africa fight after India take massive lead (ICC)",
+      "Wolvaardt, Candler cut South Africa's deficit (Cricbuzz)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by Cricbuzz, ICC"
+    },
+    {
+     "h": "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video",
+     "src": "Chess.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVURkTF93WkxZUFVkdHZqNE9vM3Nfd1RuUHB1WHo1ZHRHOEhOTVNhSWR4SlQxWEhlcWRHYVhfY0JDWThCZXdYRlFPY3hpVFlsbzE5NDZDR2VWaG1QZlRiOWxkc0x4dXVLT3RsT0JVMkh1V3dvb2J6ZldNMlRIb1Q2UlRzbVhwc3NV?oc=5",
+     "also": [
+      "'Sad and relieved at the same time' - Gukesh loses crown but gets his career back (ESPN India)",
+      "Javokhir Sindarov is the new World Champion – International Chess Federation (FIDE)",
+      "World crown caps a fairytale year for Sindarov as he ends Gukesh’s reign (Telegraph India)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by ESPN India, FIDE, Telegraph India"
+    },
+    {
+     "h": "Shreyas Iyer & Mohammed Siraj OUT? India's Likely 11 For 1st ODI Vs Sri Lanka",
+     "src": "News18",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOW5tQ1NEUUZleHI0SXpFLTdQZmRRUk16VXptQjRGcHpNUkhrazhZOWE1aENueXZocXozMVVXcTlBeGlLcWtLak1PWjRaZnlRNW5GUVJBVVF6NTZkSWl6eXpTVEM2aUJDRUFaVGZya2FwUUgxMnVxX3lFQmlXem52YjJjWEIwRzNLcTJsUXByclBvaS1EQTVwNW50LW5aNklKbU5lcDZjUTlXRWFkWVBrclRDUWJvZ3NfUk1VTmVoTzXSAcYBQVVfeXFMTWJHc0pDbms3dHctY1dvVDVkU3JYRUwxQTg1TmtqQ1JvWklha1QxN1QxeXpuM3BKVXhCVWx2SVhxWWtnMllWMmVMaWhEdVRfN2lCQno0cnNWM2JfaGxGQW14aUFaVk15TE9iYzZRd2xmbmlHa3Rzck11N0pzdXBDcUpBWG9WUjU1b29EZUxaZEJGTUlYaGZlM0NYRWhBR29sb0p1Q1RPUjlxS2NlWS1idFZQY0pHTWlQMkducmNZWUc5VFI2UUdR?oc=5",
+     "also": [
+      "IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified? (The Hindu)",
+      "India Nets Session Hints At Huge Playing XI Shake Up, Question Marks Over Shreyas Iyer's Role (NDTV Sports)",
+      "Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka (Rediff.com)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by NDTV Sports, Rediff.com, The Hindu"
+    },
+    {
+     "h": "Big Bash meets big business in the land of Whistle Podu",
      "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTmxlS3d6Mm44d1NyUmViLXdRSEU3REFBTkYxdjgwbDJsU0xGb1VCdjAxSjhUQWNvMkZuNjNsSDMzalJ5RTNscUhWazhjZE5MdEJMX0hMZ3JndGFzUVE4dGVPNzNsNlZ4XzBSTzBiNkVkMjNQMGtVempqOEllQXg1bGZBVnpwMGZOZEQ4NlhkaUlPVzNKV3UtTDZJTEdXNElWR3U2OVNZaWZza0dHVDczRmVEdElqRC1pTDNSWk43U2U4ZThY0gHWAUFVX3lxTE9oX0phYU1lNFBpTEt4QVdqZ3VWTDZRV05YdlFubnB1WUVDYi1RbVljaWZGeng5bmg0dTRFRmNRRkhwR0ZvdzFzbXRvQnZWQVNqdVViQTJ2OXFINVF4ZkJIaHJSZkI1UW9WRlRBVmw1TU9MaXlBcHV4aU9KemctbHh4cnhDY28tV3FsV19UNGNOMU1iaXR3WDc4UmhwWFFhVExpaWdwa3NaRlFjWFMxX052T3ZWSEZXejJTZlAtVjdKSlhNdHBGWVVibnU3Rk5xbXRNT1NwMFE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMExVcVdfNWQ1VmdvUjBlaFZUc3gtRjFTX2VIYlNWSGdQbmFNY2w0RU9WbDVXM2ltVmkwTWRrNUJxcWdjSWpmbUJweEFGaURxQ0l1UF9oMjRDYVpoSHByQzdyQU5mRHlHVmNZQ0Vnc0FhUTgxZ3cxYXh2V3A1MkRESzdlMHhyWmxOdkR2NnNMcGxCYXB5SmFwc2hR0gGrAUFVX3lxTE9NcVhMakdhYUZjazFITW1fRmVjVjVhZFo1VkxFWml0R3BfMU5tcEZ6RUhMQ0JmeE4ySXMwQ2swVlljSnJTcXdLQTB2OFFtZ0loUVFqM0YySUNqdVBWc3g4blRZek5QcnVVRGhVVUFMOEpSd0hQYVVzMXFFWllUa0FPSlRIWldQWG0yNzNYUjk5b2JGcS01VDVnOUJ6OERaaXBEdThNNkNPU08xNA?oc=5",
      "also": [
       "The BBL comes to Chennai, where Australian cricket has found itself before (Cricbuzz)",
-      "T20s favour batters, that’s what keeps youth coming: Lee (The Hindu)",
-      "BBL FAQs: the move to Chennai, availability of Australia stars, and more (ESPN India)"
+      "Match Predictions: Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers (Cricket World)",
+      "Bairstow's Take On Why Young Indian Cricketers Put IPL Before Tests (Rediff.com)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Cricbuzz, ESPN India, The Hindu"
-    },
-    {
-     "h": "WFI suspends Vinesh Phogat for six months over Paris Olympics disqualification",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0I2RVRPVU1yelNnM09LZGNqNG53NVlXbDFYdTE4THc4eDFTMVFTVFZ1SDZVb1J6M2hmXzdIakM1N0JyOThmbFdrY0k5UXhLMFVUR0M3T3FScGpEQlk4V0ZlYVRiWjMwQTNiS0M3SFpsN0cwbGVORGQ4RnowTll6QzFpOFRkV0JQb1U2eFlXYWhfZ2NqNlJn0gGeAUFVX3lxTFBwWmNFczJRZDE4ZUFxbVJpTlNKb2d2dVNqRnp3UGZvaXg3bGR3MTZNbmxfLTZRVHJKWWVyQlY5X05iMUtPT0JvdmU0WjVTLVY5eWdkYmd3T0FZQUtPc0xTbTZUMUxPaE9wTkFUa1M4UnJxTWRFOG9hVmQ2eDBXQUhiRzdWeVhvZXN3UDlobEVTUmE4SGR5akM1TkkzalFB?oc=5",
-     "also": [
-      "Wrestler Vinesh Phogat suspended for six months (Scroll.in)",
-      "Wrestler Vinesh barred for 6 months; Brij Bhushan’s daughter made WFI V-P (The Indian Express)",
-      "It's official, WFI general council ratifies Vinesh's six-month suspension (The New Indian Express)"
-     ],
-     "tag": "Sports",
-     "hook": "Also covered by Scroll.in, The Indian Express, The New Indian Express"
-    },
-    {
-     "h": "Harmanpreet hundred carries India into the lead",
-     "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEt3MU9ZdVJtdTltTmpraDhjQXo2NVZveGQtSUFLRXBYMVVkRUJmeFFzdFJlSVltbTJJU2NCN2F0Mmh5bHhBT29vRzBlR2kzNElyZ2JrYTk1dm1iUGJSYkpsTGhGMmRzSG42TUNXT3pPNEt6TWVBOUw1M3ctSEdKZ0RVcWxENmhPX1NEam0wMlN5STVITmV0NUNhRzFGTHIyWjZJZXU3Wm1INTRPRUlEQmNLbHVMdUk1LS1kaF9QNHRXWm5ZbzNhTjI1TUhIazFiNTZLaHMzNA?oc=5",
-     "also": [
-      "Harmanpreet's historic hundred puts India in command in Gqeberha (Cricbuzz)",
-      "India significantly ahead after batting brilliance in Gqeberha (ICC)",
-      "India Women in South Africa Matches (BCCI)"
-     ],
-     "tag": "Sports",
-     "hook": "Also covered by BCCI, Cricbuzz, ICC"
-    },
-    {
-     "h": "After upsetting world No. 1 Vitidsarn, Lakshya Sen stuns world No. 3 Antonsen to storm into BWF World Tou",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOcXdPNXA1TzFZMXluVkRLYmw0Z2lMZmxhQmZ0WEo2RGNRTUVCS256ZWhTVDNoRkFQeS1XTFhKYjEzUlY0U09uWHBibVQxR0RzdENVWno4dng5WXdsb1p2azg1bTVVWnNZbG5FMFBaOEFBUG9rcDdJRmNra2ZVd1doZk5ReGxacmdnNGJlVldqemNqWVE1cU9NWVJtSF9DQ3hVaEY2UEhaeGFTMnVxYzZiclJ5OVJ0cmVCS09Ybl9od2E4RjdFR2dnMGFlQUQ4YXl5Qi1IeHZxdk8wbklCbHIyRW9sSVJoSXBGTlBvUkNCODh0WHNVVFdBVlZmdWY1eGpvckZOeWdSUi1paUUza0x1UEt1QWdoc1p3RGY1cGJ1aGs?oc=5",
-     "also": [
-      "Lakshya wins, Sindhu ousted from SF contention in BWF World Tour Finals; Gukesh vs. Sindarov Game 13 in World Chess Championship: Indian Sports LIVE, December 10 (ESPN India)",
-      "Lakshya beats Antonsen in 81-minute thriller, inches closer to BWF World Tour Finals 2026 semifinals (Sportstar)",
-      "BWF Finals: Lakshya Sen Stuns Antonsen, Closes In On Semi Spot (Rediff.com)"
-     ],
-     "tag": "Sports",
-     "hook": "Also covered by ESPN India, Rediff.com, Sportstar"
+     "hook": "Also covered by Cricbuzz, Cricket World, Rediff.com"
     }
    ]
   },
@@ -341,64 +332,64 @@
    "color": "#6a47c2",
    "cards": [
     {
-     "h": "Gulshan Devaiah marries ex-wife Kallirroi Tziafeta again 6 years after divorce, shares adorable pics from ‘second chapter of their lives together’ | Bollywood",
-     "src": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOdHZEMF9GaXVqbUJ0V1ZNbGx4Y21tWldxSVpQR1V0UVZFWHhlNjV1d3RnalMtVmlGN0tJYWJVdGtYdV9jTDVDQzF2TzMwV2pBS1lBYm5TZHFVcVFmN05zbWNfVWwydjNVU0NrZ2pZSWtLVlgwTGlZWGp1d3V3SjZ5cjREbDBvXzRremI3ZTdwM2JEYVk3SnpTNDlxX2VGMmhQdWU3UnB5MEhNbEVua19pMUpBOGEtRm5Lc0wwSlZTdk94ZE1GMVZ1eC15V1RLU0hwZW9ocXpURDM4WTlTS0s4Sk1JbG5KdHpITklWaXZsY2RVUkExb195Qm8yOGdxbVhITDR3Y3E5emFmSTlodndiSVlkalBFVFBJcE8xOEJIY1VrLWVWcWJmWFdWcWRhUmdKdzZiMTRuY1BIMWpXYndwLdIBxgJBVV95cUxOZTZsZXk4Vkp1ZHgxalpNaGg0NmQxVlhxWXZmTGdsQlI0LW1lSTFybWk2WkEwZWRmR204M2l5S0dLU0l0ZnBJMFF0bGVwMEtMd0hlOS1nOUNtT3p6cWVEcXJPcEt5MTZRZnBTTGRjX25FVmcyaGp4M2E2aVVmR3pfRXlzeS1vSi1RV1BIZWIwZDV5dXN2dkZOUW8xZlA5UTNGYTEtck1LcTRuQUYzMnZUcWM0eWhwMUJjM2Eyc3ZKUGNkQ1BOT2VkX2FScjNibEN2b3RIT3hHTUhIaWxYNF9jRGdTRVRUQWhQdE90dGIxdzQyT3UzZzhyc052WFhIcXQ4RnNaejc2WTBXSTFVWi0zNHFJUEIwWnNKRGYtUVM0dDAzRjBNajJqdFlNcjBKdzAzcFBiS1E4VndOTHQxc0ZIQ1JjZ2tDZw?oc=5",
-     "also": [
-      "In White And Red Wedding Looks, Gulshan Devaiah And Kallirroi Tziafeta Remarry (NDTV)",
-      "Gulshan Devaiah Marries Ex-Wife Kallirroi Tziafeta Again (Rediff.com)",
-      "Six Years After Divorce, Hunterrr Actor Gulshan Devaiah Re-Marries Ex-Wife Kallirroi Tziafeta (iDiva)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by NDTV, Rediff.com, iDiva"
-    },
-    {
-     "h": "Eetha Box Office Day 6: Shraddha Kapoor Enters Top 10 Female-Led Opening Weeks Of Bollywood Without Even Finishing The Week!",
-     "src": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFSlhzUTAwZ2NqOFVuQnFFdVRpMjUwYnQ2MEJObnNnRUtFdVRfY0xhWjV6OWJYLWdvXzJ1NHRrbnVUNTJQVk4telM3M0s4bS0wTEwycVByM0FCbzZtYWxKWG1R?oc=5",
-     "also": [
-      "Eetha Box Office Collection Day 6: Shraddha Kapoor's Film Inches Closer To Rs 50 Crore In India (NDTV)",
-      "Maatrubhumi vs Eetha box office Day 6: Shraddha's lavani outperforms war drama (India Today)",
-      "Eetha crosses ₹40 crore in 5 days, jumps on Tuesday (Inshorts)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by India Today, Inshorts, NDTV"
-    },
-    {
-     "h": "Rani Mukerji approaches Bombay High Court over unauthorised use of her name, image and identity online",
+     "h": "'Maatrubhumi' box office collection day 7: Salman Khan film earns Rs 46.40 cr worldwide; trails 'Sikandar",
      "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOZUJLYklQR3JfVG01U3dSTk1YYlJsUE1MV3RnS1NTdUZQLWNocFhJNGtUaW5qcV9sVS10WjhldWxoYTlVcXJ2cmVfXzdIYXN0NXhNVU1QdVE5eU1hME5EUVVyd1gwYnEweDhyZTFKRi1xXy02bThiMTZYSDhwaHJ3N1ppWW1GYmluVnpNcW1iVm5kenQwSUR1c0VVb2ZnZk9pejcxcUwyUEkzWVJTTy1uVlg0Mm5Za2ZqZDAtTGMyS0RzdHg4TzdYbWpXWTVRRk1sNmxrdmtiU1NVQXM1RlpZUkJoVF9pSDBOamVzV3lMY3J5NkM5VkIwSnc2aDRLVXkyNGd5T3ZpRFJLeFpsUTMxcTg4Vl9TcUh1TnBiWnAwODBfck9Z0gGqAkFVX3lxTE8zd1NVbnRldGx2WVZOZDkzLVlJcFdoRk16SW1RcmhXSzhqeFdyUkZBYmI0aVlUNUxmQk9FZFB2MkM1Qmh2b002T3dob1M2ZDR1Mlh2MnZvZk9mTTFDWlB0OUcxMGxESDZtdXlkQl9wVGFrdFY0cUJLWU1OUGpUNWphZU5lem1wLXlEM05EelVlejFZM2ZSUjF5SFVMVEZ0a29iVWx5Mmo5bU44UDdWWWdxLUpGeTBkS2NBRU84R0hrVmtRMG5qbzhqcFhTaVhQRmkwd0oycEM0ZEtCNmQ0VFVjaVZ3QnFHQTV1YWVUZlVaSkljTG1NU0pXb2p1MUxkaVVZdmJTXzJnSmxpUi1YVTR5VWJFZUFwdzlLdmdmaEZ4LXVfRU1jMFZZVlE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQllpcDhxTXJvX1lTVUlxQWxXR0NtWE1TbXZZUUtlRVZIdmlFZGtTcmJaZ1gyNVF4TGNwcU1TX3BZVGtQWnVtS2ZzLWJBZE1adGdLMUZVQWVIaHZ4bFRUQmlJZV8wWFNmUkFfLVdybi14LVhMdmstWGFSVUQ4dmtkZXhwN0hXenRoN1ZVSi1hQU9hRjFHQno4SGY1V3ZvUnVqOExzT1p2Z3p1bU00MEkwelZiY3hlWi05aTYwTDlpLWQ2V29OaWJHZUd6cGpaOTFNWUtqM3VKSzF3ek82QzZkX1RKU3UyTHdIZG9PY3lPYV84bjJleUtTUU8yTV85TGdpcTZ0ZUJHOEY3dzNpb21WZFZ2LWp2NWMxRWhLcmRIbi1RVVVRVWVmUDFPWWNSSGFrODh2blFsZnR1VU9FempyZU1tSWRkNEZvYjdPRG5wNFE3OG91WUxRV25tYTFqbm8?oc=5",
+     "also": [
+      "Has Maatrubhumi Doomed Salman Khan's Career? (Rediff.com)",
+      "Maatrubhumi Box Office Collection Day 7: Salman Khan's Film Struggles To Cross Rs 30 Crore In India (NDTV)",
+      "Maatrubhumi box office collection day 8: Salman Khan film registers its lowest single day haul yet, brings in only ₹80 lakh on 2nd Friday | Bollywood (Hindustan Times)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Hindustan Times, NDTV, Rediff.com"
+    },
+    {
+     "h": "Rani Mukerji plea: Bombay High Court questions social media platforms for allowing users without strict id checks",
+     "src": "Bar and Bench",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODA5cUdua3dlQWJQelpNall3dzlXcFFmR3Q5aWl3ZkpyREowR1JOQVJyT1B5NkVfcUY1dms1SnhsekYyMHFkUFlhUG42QWJCWnFXUTlzZGY0MThMOExSVFQwdWlfWkdlRmhWc1BiZk5HTmRSTzVFb18xdEdTX0d0eGZHdUh1T2dTRHhCUmdXdC1SS3FteUhHVUl2ZHN3aGVsWDZWQ3dldXRhZ1V6WkhadXRUaFctQUx2NFJUZUtuRFh5Y20tTDNwRnFIczF1WFJWRk9XNnYxYzN4NWhldkHSAesBQVVfeXFMUENQREd1SG1mZUZtVncxd0hsdFZ2OVZrUU5KVnFlXzRvcnUyTU85SXF0SWozV3c5QU1uWkk2b0hLNmw1dGswS1BvVlhWb1k3NWdaeXMyamFNQW1Gb2NNQlkzOGZHSnlTUUdKcEdQSm1Dd2llV0FtMmZGSWNNdFY4WnYtUXNUMUNFaV9fb3VGZEVVR0FqSE9UQjJFMTUxbHJqQ3RnYVdpV1d5ci1pVWVHY2J6WFRocnFtUDhOYzF4ODBUWkJodkZLQ2JoZDR4UDRBWXBiR2M5UUszRXRlbW8yZDFVR0w2OW9CcC1kZw?oc=5",
      "also": [
       "Rani Mukerji moves Bombay HC seeking protection of personality rights (ETLegalWorld)",
       "Rani Mukerji seeks Bombay HC protection against online misuse of identity (Indian Television Dot Com)",
-      "Rani Mukerji Chopra moves Bombay High Court seeking protection of personality rights (Bar and Bench)"
+      "Personality Rights on trial: Rani Mukerji, Kajol, Shatrughan Sinha, Vivek Oberoi and others; Celebs raise their voice (Hindustan Times)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Bar and Bench, ETLegalWorld, Indian Television Dot Com"
+     "hook": "Also covered by ETLegalWorld, Hindustan Times, Indian Television Dot Com"
     },
     {
-     "h": "Sara Ali Khan regrets introducing Orry to her family, Ibrahim calls him ‘irrelevant’",
-     "src": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSWtDQklrVDVvdjFMQndqNmFvcXFXcWIzMk5MY2xmajQ0SnhxNWFHcERfR1RwdGlySXlINUhIMGl6azdpYjJEeGNMV3BQWGpHeVpRVHZ1dDJRd184LWozV2VNWmNMMkhQX2FrWktHdjh1UnZxY1pnM1NnLTZsbzRYZl9PeUtfcTUxMFRHcHFqTGEyUEZmQlJ3bm5pTEFPaHVhMjVHUERrRjhmUHl3bVNqbjBwTDM4M1NaOHE2RzExS3Z4SlFEODRJYXc1N2tKTDJsTW9BS1poeW5DSG8xekxjRnhB0gHoAUFVX3lxTE9zNzBEOTR2cjNFcVVNUkNBaHZjRkg3RVZaTnlVRFhmLXEtU0R0Smx5cUNqcnFWdFBLUTZZVTFlZENDaWlnRm1kZ213M09SZUM0YXdmNWlsTjNyZzlFSlNFLW5yaG16Y0M1OHktUUl1bHJ2YU5iaEt2M2V1UTdFTktwUmFRVHlXb0pyNERNeDMteHpJT0RpVk5KVGZCXzlwMFQ4Z2hTaHlOS3U1cEVCekZZenZqMGp0ZlpVV2xoc1hwd2tuMWVDZGVWT1lqcjBWVDkxang2TE9obG1lcWpab0pOVXQwcnNfb2Y?oc=5",
+     "h": "Ananya Panday Brings Back Mean Girls Nostalgia With Jingle Bell Rock Dance, Orry Makes A Cameo",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVTVQUmk4dndqdFliNkdWM3liZ0ZZdnY0U1p1ckRwd3JoeElaenJwMmxRNjAxUTkyU2NxMkUwT3E0cy1lUlJyQV9pOW0tSXNMNF9XS21INy1DZ2c5OVNVRHVqaTZpelBheVFma29TcG5FT253b3NES0FYVnA2OXFCZmY0bGZiUmdBVUluSEh3Zk9BSFg2cU95MC15NzIxX05LTG1RWURZOEJNV2RabFZZZjIyZ1RyVVJOVVJ1OXp1YXZDYkowUVdxV3pjNHN6UW_SAdcBQVVfeXFMUEFHU2dNUXNsb25jVHB3clk0RXRGMkRNT3dZT2RNSEdKQkNNM0xpQnFyRk8zQ3JGeld3NHZya2xWRVFmdXo1c1hxWE9nX2Eyd3RPQlZ5UkhiZ0lSRzBfSkdtZFlSYnJyUExZeEE1VGNtQVJ4M3phT2N4Sk9rYnctN3VxdHZ5TlZFdXg4TDZIZnp5SUFsZGlFR2puQkxMQTJ6UlJDMnk5aUgxdHI1VXFaa0RmV3NVMW81dnJhU1hoamhkOFhWU0M4OHh2di16bHRUQS1pRHRrbGs?oc=5",
      "also": [
-      "Sara Ali Khan Calls Introducing Orry To Her Family A 'Mistake', Ibrahim Reacts (NDTV)",
-      "Ibrahim Ali Khan calls Orry ‘irrelevant’, Sara Ali Khan regrets introducing him to her family after he demands apology from Amrita Singh | Bollywood (Hindustan Times)",
-      "Sara regrets introducing Ori to her family—who is Ori? (Ekantipur)"
+      "Remember Mean Girls' Christmas Dance? Ananya Panday Recreates The Viral Scene (NDTV Profit)",
+      "Call Me Bae Season 2: Ananya Panday, Muskkaan Jaferi and Niharika Lyra Dutt recreate ‘Mean Girls’ iconic Jingle Bell Rock for Christmas (Bollywood Hungama)",
+      "Call Me Bae Season 2: Ananya Panday, Muskkaan Jaferi recreate Mean Girls' Jingle Bell Rock | Watch (India TV News)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Ekantipur, Hindustan Times, NDTV"
+     "hook": "Also covered by Bollywood Hungama, India TV News, NDTV Profit"
     },
     {
-     "h": "Ranbir Kapoor, Alia Bhatt, Vicky Kaushal in 'Love & War' Trailer",
-     "src": "Variety",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEN5LUVYZVFKWUlOcE9oNVFWZDVva1Y4bWFqam1QT1JPMF9wV0twaVktbVB4VHZmNDJwZVpUMVprT1FaOUNXaTd0dHMyelhldllCNmZNREVjMGFsUWRpdzd2bndtSUhtNXBNY0RXZ2lLYXVDekF6WXlDOXBoQnd1Q0lzN1doMWg3dnpYYlVrOTFiSjdQaVZ3Unk5SUlYOVJZazR0OEJwdmVPU3hTbDZFY3NVdGQwanhFYWI4R21BR21aN2N0ZnJF?oc=5",
+     "h": "Avengers Doomsday Box Office: Marvel epic emerges biggest Hollywood preseller in India surpassing Spider Man Brand New Day",
+     "src": "Pinkvilla",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbXhhRU1CWWF1bmJzbGFYc1RxTnlBZGE2YlcyVENBVTJ1aGNXZWZISWJQa1Y5WkJpUEdCSTZoNUd1SV9nODJ3MDVPQTI5bnlUZHk1WnZWbmcxVWRaT0RaZkM0WnZUU0RhbEdaZmdqdXdJNm5EcjF0bl9udzZDbFk0TDZmRlR4M3lkSHZJazc4UFpKRUJUYlJPQXZVWUYwTkt0TEl3a1FVbzJmelpxTURmNTRyUm9LUnpmdXJTQlRBLUxIZThlS1ltTDRNYjZrUGk3dWVFMTlsbF9GSjhlOTVpQmlDajdtRF84cGhTNXlJTXljaGNMNFRsTzN6MXlpaU14N1lEbjVRYmM1RWY10gGSAkFVX3lxTE45LVJCOW00Ykt1dTEtWmJETmI3SlU5ZUtNQjA3SW93QmtTR0JXNC1IbGlZd0pKWk9XQkFMTnRyM1dKRHhtQW1NVnh3ZmVrQ05yTDh0eUM5R3RMY1VibUcxLW1YRnprNW45OVpRaS1YbEVCWE1Ya01GQ2tXanFkSVhiUkdoQVlBaTVlTVh3VGFDS3p3QUZVem9iSFBTV0ZPQXdGdUwzcXJ0R0o5aFRUNi1ndTBtU3pIeHlKTFFtVjh1aUNESU1LeHNqNnFPTVdhUWhKeVpfYWJUNEVTY1l6T0d3Y2JGcWtWYVVUd3NKMFlTbnlSTjdXOFhpa1RCZmctdXByX1ZlVjhWNkpRRTE4MUlUemc?oc=5",
      "also": [
-      "'I'm Getting A Little Shaky': Emotional Ranbir Kapoor Thanks Bhansali For Giving Him Love & War 19 Years After Saawariya (NDTV)",
-      "‘Bombay Velvet 2.0’: Sanjay Leela Bhansali’s ‘Love and War’ trailer draws flak online (Telegraph India)",
-      "Love & War Trailer: Ranbir Kapoor And Vicky Kaushal’s Friendship Falls Apart Once They Fall For Alia Bhatt (MissMalini)"
+      "Why Is Avengers: Doomsday Releasing In India Ahead Of The US? Kevin Feige Explains To NDTV (NDTV)",
+      "Avengers: Doomsday Advance Booking Crosses ₹167 Crore In India, Beats Dhurandhar 2 And Ramayana (iDiva)",
+      "Avengers: Doomsday Soars Past Dhurandhar: The Revenge in Advance Booking; Crosses ₹160 Cr Mark in Pre-Sales (MensXP)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by MissMalini, NDTV, Telegraph India"
+     "hook": "Also covered by MensXP, NDTV, iDiva"
+    },
+    {
+     "h": "Sai Durgha Tej marries childhood friend Kiran Guttikonda, gives her playful kisses during ceremony | Hindustan Times",
+     "src": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcF92VWhKWG5NajhCcDFUdDgtUGZNNjgwZmdtNHNZWHEyVjhhMVMzUjBkZHlaUjQ0azlBeDVoQXVweEg3RHFpbVU1SlpBMk41YnMwUnpXQkdkcTV1Q0dkSUFVRVctazZJZEphZzBEVGtrZjRpYkplakRpdm00d3NwOWFEc0Q4QWo4VnA4YnhXYk15RmdaMEhnbkdSaG5wZDdVZWR0ejAwNGN0bjhueC1PX2RKN3BHMVI0WnN3MTdsM1ZCVFRpRzJzQUpjN05TT1VmM212ZHdwVm5wRzVkcUtOM2NZcVprNmhaZWt4aDRpZDNDay1zR1lDckp5eWRTOGxIVGdpc280MFHSAY4CQVVfeXFMTUF1NHRONVB6UWRXNUJaWEJqeWtFOFZGMVFNbWtvOXQ0elhST1VYUExvcUZQZUxaeUxBNVgxMnJiTVFPVXhyQ0F0ZFgzRnJHTUltaWF1SUxsTUE1TTd5XzFKN21KSGVQMGhwcVVnSGE3MjFnRUZzdzdxQS15VVJ0VTFlREhBWV9BWkRxbzVYb1BpZHFLaE4taW14MTNEMExNZkdJcVZZV1d0bTQtaWdQdDlMT2FRalFtaGNkekd0UXNxV0I3NlE1dXBaTC1KSC00Mk9qUjliZFFRQl8xMlVMdFIwWnVTM3pWd2dXckdzSGFTbnlLMzhGVGxqUzRRMU9ZeXdmdnFVSlI3QkRSNE1n?oc=5",
+     "also": [
+      "Sai Durgha Tej-Kiran Guttikonda Wedding: Playful Kisses, Mega Family Reunion And Golden Ensembles (NDTV)",
+      "Sai Durgha Tej Ties the Knot With Kiranmayi (Deccan Chronicle)",
+      "Inside Chiranjeevi’s nephew’s wedding at royal Hyderabad palace (The Siasat Daily)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Deccan Chronicle, NDTV, The Siasat Daily"
     }
    ]
   },
@@ -408,111 +399,111 @@
    "color": "#a5711a",
    "cards": [
     {
-     "h": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
+     "h": "Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+     "url": "https://www.dezeen.com/2026/12/11/mccrery-war-on-terror-memorial-washington-dc/",
      "also": [],
-     "what": "The highly anticipated Guggenheim Abu Dhabi, Frank Gehry's last major museum, is opening to the public tomorrow on Saadiyat Island. The post Frank Gehry's Guggenheim Abu Dhabi opens to the public appeared first on Dezeen",
+     "what": "According to reports, DC-based architect James McCrery is to take over from Japanese architect Kengo Kuma on a monument to the War on Terror in Washington DC. The post Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial…",
      "tag": "Design"
     },
     {
-     "h": "Chitosan-glycerophosphate thermosensitive hydrogel modulates the IRAK1–MAPK pathway to alleviate breast implant‑induced capsular fibrosis",
-     "src": "EurekAlert!",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hQVphdkF4VENpR0ZQNHlpdXZNNVlQaENBY3Uta3RsWklHcHRlSkxkZmcyYzY1T2VqU1BzRXF2bmtJLVA0WjZjeEhLSWs5Q3Bna1J5SVNYeV9DRXhQ?oc=5",
+     "h": "CN Energy Secures 1,400-Ton Activated Carbon Supply Deal Worth RMB 14 Million",
+     "src": "ChemAnalyst",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPblhaamlzcEdLWmRxNngwdFZXZzRveUR1OW41RUNNNE9OeGNGUGJ5QnJmTlRxWHkwNEdlSVRUckcwQUFHb1MtX2tDOWludXF4bXYybjRMTFMwSTU3eHZsRFRKelMtaXl0MUN1T0RKdW1xcVA3WEI5am5zY3lJbElMaDRWNjdrMDFIei1mWFMxRUdFYnlrenB0a3NDXzNCQTdHOUxVWkNRRVVXV1l6alotWFRNbjg?oc=5",
      "also": [],
      "tag": "Materials"
     },
     {
-     "h": "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
+     "h": "Foomann Architects carries out Victorian cottage revamp like a \"good car restoration\"",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/",
+     "url": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii/",
      "also": [],
-     "what": "UK studio Foster + Partners has unveiled plans for a 265-metre-tall, pyramid-shaped skyscraper planned to be built alongside the Thames River in Canary Wharf, London. The post Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf…",
+     "what": "Foomann Architects has completed its restoration of Haines II, a 19th-century weatherboard cottage, and added a contemporary extension concealed behind its original roofline. The post Foomann Architects carries out Victorian cottage revamp like a \"good car…",
      "tag": "Design"
     },
     {
-     "h": "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
+     "h": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+     "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview/",
      "also": [],
-     "what": "UK-grown larch is the primary material used throughout Ringmore Cabin, a compact wooden dwelling in south Devon, UK, designed by London studio Pup Architects. The post PUP Architects designs Devon cabin to feel like \"a well-made coat\" appeared first on Dezeen…",
+     "what": "Studio Gang founder Jeanne Gang has selected fellow Chicagoan Maya Bird-Murphy, an architect committed to human-centred design, as a key name to watch over the next two decades. The post Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape…",
      "tag": "Design"
     },
     {
-     "h": "Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years",
+     "h": "Who will shape architecture and design over the next 20 years?",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/10/who-is-sol-camacho-meet-the-architect-humberto-campana-says-will-shape-the-next-20-years/",
+     "url": "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
      "also": [],
-     "what": "As the founder of the practice RADDAR and the former cultural director of the Instituto Bardi, Mexican architect Sol Camacho has been making her mark on her adopted home of Brazil. The post Who is Sol Camacho? Meet the architect Humberto Campana says will…",
+     "what": "Were there any surprises when we asked big-name architects and designers to select people to watch in the coming years? The post Who will shape architecture and design over the next 20 years? appeared first on Dezeen",
      "tag": "Design"
     },
     {
      "tag": "Design 101",
-     "h": "Brand identity system",
+     "h": "Style guide",
      "hook": "Today's design idea, in a minute.",
-     "what": "Everything that makes a brand recognisable together: logo, colours, type, imagery, tone and how they're used.",
-     "why": "Where to spot it: Spot how a bank's app, cards and ads all share the same colours and type.",
+     "what": "The rulebook that tells designers how to use a brand: logo spacing, colours, fonts and do's and don'ts.",
+     "why": "Where to spot it: Many companies publish theirs online as 'brand guidelines'.",
      "src": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Brand_identity"
+     "url": "https://en.wikipedia.org/wiki/Style_guide"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Fill the gap: “Gauri Khan's Mumbai _____ Torii Shut In Food Safety Crackdown”",
+   "q": "Fill the gap: “India news: US raises H-1B visa wage requirements, _____ professionals likely to be affected”",
    "o": [
-    "Lakshya",
-    "Modi",
-    "Eetha",
-    "Restaurant"
+    "Lauds",
+    "Sharper",
+    "Indian",
+    "Kaur"
+   ],
+   "a": 2,
+   "why": "The full headline: India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected (DW.com)."
+  },
+  {
+   "q": "Fill the gap: “Former White House ballroom architect unseats Kengo Kuma on War on _____ memorial design”",
+   "o": [
+    "Terrorism",
+    "Punch",
+    "India",
+    "Centre"
+   ],
+   "a": 0,
+   "why": "The full headline: Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design (Dezeen)."
+  },
+  {
+   "q": "Fill the gap: “Legislature passes Karnataka Protection of Cow and _____ of Cattle Bill, 2026”",
+   "o": [
+    "Reveals",
+    "Donald",
+    "Bird-Murphy?",
+    "Preservation"
    ],
    "a": 3,
-   "why": "The full headline: Gauri Khan's Mumbai Restaurant Torii Shut In Food Safety Crackdown (NDTV)."
+   "why": "The full headline: Legislature passes Karnataka Protection of Cow and Preservation of Cattle Bill, 2026 (The Hindu)."
   },
   {
-   "q": "Fill the gap: “North _____ launches fresh ballistic missile as Japan sounds alarm over second straight day of tests”",
+   "q": "Fill the gap: “Ananya Panday Brings Back Mean Girls _____ With Jingle Bell Rock Dance, Orry Makes A Cameo”",
    "o": [
-    "Korea",
-    "Khan's",
-    "Gulshan",
-    "Denial"
-   ],
-   "a": 0,
-   "why": "The full headline: North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests (The Times of India)."
-  },
-  {
-   "q": "Fill the gap: “Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To _____ ...”",
-   "o": [
-    "SIR-Deleted",
-    "Gauri",
-    "Japan",
-    "Nancy"
-   ],
-   "a": 0,
-   "why": "The full headline: Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... (Live Law)."
-  },
-  {
-   "q": "Fill the gap: “Whisky on the rocks in landmark free-trade agreement between India and United _____”",
-   "o": [
-    "Kingdom",
-    "Nvidia",
-    "Including",
-    "Approval"
-   ],
-   "a": 0,
-   "why": "The full headline: Whisky on the rocks in landmark free-trade agreement between India and United Kingdom (Telegraph India)."
-  },
-  {
-   "q": "Fill the gap: “Ashes antagonist to _____: Bairstow ready for maiden BBL stint”",
-   "o": [
-    "Huawei",
-    "Renegade",
-    "Torii",
-    "Office"
+    "Sikh",
+    "Nostalgia",
+    "Mathura",
+    "Podu"
    ],
    "a": 1,
-   "why": "The full headline: Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint (Cricinfo)."
+   "why": "The full headline: Ananya Panday Brings Back Mean Girls Nostalgia With Jingle Bell Rock Dance, Orry Makes A Cameo (NDTV)."
+  },
+  {
+   "q": "Fill the gap: “Coalition destroys two _____ drones targeting Riyadh, southern region”",
+   "o": [
+    "Trump",
+    "Brand",
+    "Houthi",
+    "Rani"
+   ],
+   "a": 2,
+   "why": "The full headline: Coalition destroys two Houthi drones targeting Riyadh, southern region (Arab News)."
   }
  ]
 }
