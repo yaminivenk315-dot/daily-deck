@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "suits": [
   {
    "id": "india",
@@ -7,64 +7,59 @@
    "color": "#d9622b",
    "cards": [
     {
-     "h": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+     "h": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUd4QTJQd1UtZ1pmS3NpSWY0dDJrVjF2THB1dFlRNTVhU3Z6V2laYVloY28wSHh0ekM1Z3VycmNiUlU0WjdiTE9kMGNkY2I0d3piQU40aDRCLUU3bVVrbVRUQW5mVm5SZUxfU25KTm5JVXFKa29FeVJNRlFrTmQxa1V5WG8ycUlFM1NOS1l3TzhSLTMycmF2LW9XR2JoR2pZQm1HYVlWVGxIRENHZUJGMzY2SmpLTTBRWF9JVHRUMm1oaTNjM29xLWdtdnJrRDNmRGF4cFNiWkRPUm_SAeIBQVVfeXFMTzYwQ0xIMXN1WDVYb2U5blVJUjdpYmVCZlJEUzV1Vm9LZHBuWmI1N0YxM0lDaDltU2VJSFlTR2M0bUJQWVgtVGRxbFJvSUdFc2RfaTJCSGd1ZHF3eDdRWmlGbnhKbkFnaHY5d2hxcW15MElrektJb1dWNUFFRGRwdmZrTlV3RUpyVUY4bVo0REdBYUhDRFVjM3h2ekR4VjBxMHl1TlFxdHY1RDc0UG15U1NpVE9mSnJ4LXpfS3hIeURnOTZDMGE2WGRIbFMwTldpUXIyMmw5aVpHYW9VYkllTlU5UQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVhib0owVnFHQmYwMHFNRDNibUhkelRUVGlnNnV4ZGxSWVhIcDNEaFlwQTNCUGRPV3FFeGNwekpaYkdZeUd5NE1YQWhYM0tPWjdsYWpfVmh5ejdoV2oyY0kyT0F4c2JFNEdaY0pZcXNlcHVOSFdBbEREdFZ2MzRhc1QzSklpajVNRVRONlphVXdUaTA5aFRRWHFzY2RKeTR5c0s3U0hlQ3NDb3UwN1JLVE5pa2dhVVd1M05ZSldGcHlucjhxSmRFMFVOaG5Lbjh1cE1JVGtNRGR3NHpiT2ZkbzJ5SkZzcE1DMEVPT1VR0gH0AUFVX3lxTE9JdVptWFZLMTRsQkxDWndtdUtTczdZXzZDclYtMTl2VlpLLW5wV1BROVBrUVp6QUlLeVgxRFJrQmc1TW9OXzJpY3hfeGxWdlpVNEJLMXJnZWN2NEE3aHRnNmNXVktBbi1jOTNyRDJuRDRPN0ljdFRHLXZjWDZwTWZXUmlLc1ctRkNjQm5iUElrcS1tQzAtRXRoSjVyVkVOYWRqLXJQVWFmX2RnaXVvcklHcDU3VU1KeGxYMU1lUUE2REtSaFB2OEFNSWFacWVfSkdzUkg0NlVzcWItUUxWWXJFUkhJVTNpQVQ3UVRtNG9ORzNDQlI?oc=5",
      "also": [
-      "Ahead of bilateral meeting with PM Modi, Donald Trump says he will be signing trade deal with India at G20 Summit (The Times of India)",
-      "\"Reform Not Our Compulsion, It's Our Conviction\": PM Modi At G20 Summit (NDTV)",
-      "US-India trade deal announcement ‘highly likely’ as PM Modi meets Trump in Miami (Telegraph India)"
+      "Opposition Calls India-US Interim Trade Deal a Photo-op, Questions Opacity (TheWire.in)",
+      "United States To Continue Zero Duty Access For India's Generic Drugs (NDTV)",
+      "India-US trade deal: Sitharaman says pact will open opportunities for MSMEs, farmers and exporters (The Times of India)"
      ],
      "tag": "India",
-     "hook": "Also covered by NDTV, Telegraph India, The Times of India"
+     "hook": "Also covered by NDTV, The Times of India, TheWire.in"
     },
     {
-     "h": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+     "h": "Bodies of four miners found from at least 50 trapped in Indian coal mine",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
      "also": [
-      "Indian Railways rolls out special trains for passengers stranded amid Indigo flight cancellations (The Hindu)",
-      "Domestic Airfares Touch Rs 90,000 After Microsoft Azure Outage Triggers Last-Minute Bookings (NDTV)",
-      "Faulty Microsoft deployment hit New Skies system used by IndiGo, global airlines: Navitaire (The Times of India)"
+      "Letters to The Editor — December 16, 2026 (The Hindu)",
+      "Bengal coal mine blast: After 46 hours, rescuers cross halfway mark to reach 57 trapped miners (The New Indian Express)",
+      "Bengal Coal Mine Tragedy: 4 More Bodies Located, Death Count Reaches 5 (NDTV)"
      ],
      "tag": "India",
-     "hook": "Also covered by NDTV, The Hindu, The Times of India"
+     "hook": "Also covered by NDTV, The Hindu, The New Indian Express"
     },
     {
-     "h": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-     "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9zeXNnbnBLZUV4SzRLeWF5TE1uTWlTRUNfRmpiTzJCb1RPRm53eElIUjFEb3VMMjJWQ3VldkNXYThCSWZldGkzUEQ2dzdqLTJpbDk1Q2d0eEx5Vkt2ekxoOWFKUGRzRzd6eUo0NmwxZW5wRVhMSmNrOEQtSTVvczVTb0E3U2cycVN3TFhhaFFiWUxqWHp5ZGZuNWhnZXkxRXdLLTdKY2U2dmfSAbABQVVfeXFMT3pmNUhnVThfOTVIdjRlWDdQLU9Cb3BXLVJPUWdKdndLdmFiREhRV1F5LXBCTERxcVBYVUJpYl9CMEk0S2J2endWYzR2bC15LUlqS2tTOTJWZ1BKSTZRRGpYNktEa242a0pVYzE3aWZVVDFCbUVqUkxJYnpraEdCQ0NFakI5TThkeTAzREtmZkdVc211NWVieElHOUtKZzhheGlkQkRnaHRYUnl5dmVFZmw?oc=5",
+     "h": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUFPZVR3bkdSb2l5TjJkR1lUMzIzWm15Y2FOUkZCcDhtUGFNVUtLNkJSUVlQblp6MDZHdHhJcDhpNTVXUm9yUDROZ3VzczJsbWFWM1NUVFI4dGJCZjZubmZmTVctckRhb3hzQU5NY3BKaEI4c3hnS0d3S1JuSkxXbDRaRGFZUVYzYXQyN2djSzZEdGk5eTNGdXZGbUlzM1JqX1ZmWE1VcjlzZFpfX1N4MEVobnZnWF9GOHRaMzZIS2J5bk9oSnNKNHlpR2N1VnfSAdYBQVVfeXFMTVR1SEU0U1FiMzJaM0pscTRSZEEzRjR1M3NTcVpqd2djUGdHSDZIbVd2NjBreFdOSExETkVMNlZMRU1iWlB6QVVkU3VRVGlBWDB3SEthanA4OE9ocGJ2QVJwaC1qSFhyRjJRclRwOHNGa2ZEanRhdWh6M1JwRmZCbXpYMDlMck5JRmNMdjRvXzB4aGNxTnZCUGYxSXV6RzZpNElMX3JBRm8zOS16TmRpd0paZTA0Ty0xYWFUc2U5amlPdnJBbGhWRXdKbkxRaW1kOGE1QlpjZw?oc=5",
      "also": [
-      "Rescuers battle toxic gases as 53 remain trapped in Bengal coal mine (The Hindu)",
-      "Bengal coal mine blast: Rescue teams may need another 14 hours to reach trapped workers, says Suvendu Adhikari (Telegraph India)",
-      "Suvendu Adhikari to meet families of Chinakuri mine accident victims; school donates ₹1.01 lakh to CM Reli.. (ET EnergyWorld)"
+      "Furniture, Microphones Damaged As Tribal Protesters Vandalise Chhattisgarh Assembly, Winter Session Adjourned (NDTV)",
+      "Lawmakers whisked away as thousands storm Chhattisgarh Assembly, demand tribal rights (Telegraph India)",
+      "Assembly under siege: Protesters moved forward despite barricades, water cannons (ThePrint)"
      ],
      "tag": "India",
-     "hook": "Also covered by ET EnergyWorld, Telegraph India, The Hindu"
+     "hook": "Also covered by NDTV, Telegraph India, ThePrint"
     },
     {
-     "h": "Actor Anjali Verma's Sister Sent FIR Copy To Pakistan: Cops In Firearms Case",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXJpSzFFdDdqNXl6NjRRVC04cnlOeXJkQUhRWFlNX3k0SDdmNHZUMnczY2FDVkptV3pkZ3R2MlY4RWdnTi01YkNYbWRlWUZNTTNFVDUzczJjZG5NV0ZSRjZ1ZWgwWGpHR2k4OVZyXzE0RDgtT3FtSXlJTXd4YzNLS2RzcGU2OUlCem1lT1Q2RlRwcG5Jb3BjejVIZjUtT2pDMkRPZ3hKN3ZpYXlLMVZxVnFQRFFIUQ?oc=5",
-     "also": [
-      "Pakistan Link Suspected In Aspiring Actor's Arms Smuggling Case (Rediff.com)",
-      "Illegal arms case: Himachal villagers claim father opposed Anjali pursuing career in acting (ThePrint)",
-      "Aspiring actress Anjali Verma’s sister under Mumbai crime branch lens for ‘sharing’ FIR copy with Pakistan-based arms dealer (The Times of India)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by Rediff.com, The Times of India, ThePrint"
+     "h": "Teen domestic help killed after rape attempt in Delhi, accused go to Haridwar to ‘repent’",
+     "src": "The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQTRXVXM2XzZaXzllRjcxT0tBTFkzMGVST3R4QTdDVEdCdkM3UzZSWW5UeUN5U2U0V0NmQUZDWkRMLTJjU2tvRlFQekZxYnBYaHo3WGp3YWlRSVZvb3RzbDZlQkpPSUg1ZHp6VHNvNmRWNHRLbTU3OGJsaFpUSzNnU01GOXNPaXBTSk9iSWJqVlZmMXVrYS1vdEtFbWFJTUJLMkdNWjRzUHY4Q2lpTV83Ti01OThBbVdOSFNIdV9TcnRlVEIyRnA5SFhmYWdqb0NHY2h5MzducS11dHVPalRPZm1PaVZPOTUyVXZLTNIB8wFBVV95cUxNMzJjLXkxdjl2LXZRNzVsdHV6S3duUUxoUmV0cVNiZl8xWHFRQ0Y2elBqTlpYLU9Sd3dIdGc3STFwNFRmV1Eyb3U1RzIyY3ZoLWlrNHhXX3d3Rndob0dYUU5sZFpmTXBPazFXbjI5eGlnelRudVFfSnVTQVF6alU3endhTTN0QXRzNy1QUDMwZUUwbEVRaXZzWDZRMjBIVUJuaEE3UVpuRVl2T0lpZjVvZjhmWEk5YU1rejhQWkExdWRGbDhqRk5LOHZ1VkVRRkNNdl8zV2FtcVMwZkg5NktzX3FobnQ3bm5oc0tYbUo5eUtveFk?oc=5",
+     "also": [],
+     "tag": "India"
     },
     {
-     "h": "Ketan Agarwal murder: Ujjwal Nikam's 'terrorist' analogy in court for Siya-Chetan",
-     "src": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm1BT0cwejlXOFZQLXBBV0ZIOUlHMHJIVWR6UkNqYkd1RkNFNXEzcnJkSy1xT0dZY1lXaFAtdlp3aWtza3Znc1pjay10cWw2dWRwZU12Unlvd3B1dFZfcGV0aWNYN2RoM3hXRk5yR090TlZ2MXNzWXE0UTZsN3Bzc01Nb2JyMG51YktaWVBadFNTdEV6X0dka2pRM2JhOFllRlZDdlNWRkVxdlBqMFZqTUlrSTQ3bW93dnNPV2s4eUVMOWhlczYwb2lEaUt2ZFZxTzV5M296RW51TWtDRGJMbDdGaWdBYVgyMUp30gHwAUFVX3lxTFBIY2lsMjdkWGloQk5aQ08yVTB3QXpKelI3V1kyVFFsZWwyRnA0dVJ1SEozOFNLUFhuUjZabUl5WklXR1d5Zllfem1Yb3BWSjZ1QVZpTjZDTjZybUk1aXZUMGoza3VBSTZQTk5ZeV9kVjgtYU1uZGQtaVdsSm9JcFY0Qk9vNnlFOWx4a0J3S1F2ZHFGR29XRVp3Y21lZzBmUXdYRi01ZjhVOTI0b3dhU0w1QzNfd0NZb2JHaVhvOTFZQzJDMThZQnZwS2o0Z2Jta2ZvLWIwbmtRRy1VUDNjNzBJLXFuUElzRWZvOERpaWxoeQ?oc=5",
+     "h": "Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials",
+     "src": "Bar and Bench",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVWRPbnhaSjlYS2hZZzlsS2dWNVZrSzNHX2IyYlFuRzdNdVVsUUJ5NnNoa2xRMUFIV0VCS2hBMjlpcmF2OU14Z3BuLWFUUFhqMTh4dmMtM2hUNnR5dXlCeUF0dDRqYndhRFVYS1BnelY0a2lRX1hUTV82aWVwZ1RqXzdYaDMzNG5QQVE1N1FtVUJ4VjJkTkdPSzNCNXJGTXh5TGI1MGVpMUpibFZxdkJ5RjltR2YtTnB5aEpfTlB4Z251Wkd4bVdRUTZBZVF1VGRqaVZVNmhESUhQellKWUxoaHRQbTNKRXo0d1VlRTJLRTgyWGPSAYACQVVfeXFMT1ltWDh4RGZlSk0xdTJuUmtJak8wYXluOVhOVmN3TDB3OHNDU1R4WTNaRXJxWjd0U2syazBhS1h5elBfQW9NRWl0YURGQjIxR05meXEyTUs2UGFnb2tQSkZWY3o2b1U0SEtlcVZiaVlKSktJdkhsWTlUdFlYZVdQUFgxWURobmtFX1R1S0VjRmYzWFNDQnhZNDV2N2VLUWZNbFpDd2hnZmRZUEpGQVViTllKYlJoaklkV2hPVGtmbUpURHdIZXp5U2NsanZSajh3LW1xOVZZTjZTakdNd3ZtT3ROeEU0NmN5dEhqa0RpT19zNk1fRXFoV0VmNHB2VU9lZA?oc=5",
      "also": [
-      "'Even terrorists wouldn't devise such a plot': Nikam on Pune realtor's murder (Rediff.com)",
-      "'Siya Goyal kicked Ketan Agrawal after Chetan failed to push him': Prosecutor reveals chilling details in Lohagad murder case (The Times of India)",
-      "Even terrorists would not plan such a murder: Prosecutor on Pune realtor Ketan Agarwal's killing (The New Indian Express)"
+      "SC says 'crocodile tears were shed over wilful disobedience' in Thirupparankundram temple lamp-lighting row | Updates from hearing on Dec. 15 (The Hindu)",
+      "\"Passing The Buck\": Supreme Court Raps Tamil Nadu Officers In Deepam Row (NDTV)",
+      "Breaking| 'Passing The Buck Will Not Be Tolerated': Supreme Court Slams Madurai Collector, TN Officials... (Verdictum)"
      ],
      "tag": "India",
-     "hook": "Also covered by Rediff.com, The New Indian Express, The Times of India"
+     "hook": "Also covered by NDTV, The Hindu, Verdictum"
     }
    ]
   },
@@ -74,64 +69,59 @@
    "color": "#2c5fc9",
    "cards": [
     {
-     "h": "Putin Denies Russia Invaded Ukraine, Calls It \"Self-Determination\" At G20 Summit",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVE?oc=5",
-     "also": [
-      "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida (The Guardian)",
-      "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC)",
-      "World leaders arrive for Trump-hosted G20, Putin to join on Zoom (The Hindu)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by BBC, The Guardian, The Hindu"
-    },
-    {
-     "h": "Before and after: Satellite images show craters, rubble, flattened homes after Serbia factory blast",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMll4QnJQQlY3UW94TFo0cERFSk9hY0s0QWtkeHZvRFNhaWlHYkdTZjdTY0JKdnh6WEJVY0RFYXBkWDZCWl9TRXZMWnhiakoyUnlYYlNHWUhmLVREa2tqcjZNamNDSTNPVm0xZk0xU2xuNmVMZDB0dXpWMzM1ZVB5Z0pUZndHTFhwTnM1cGQ1dXE0dm1iYlVWcmZ6WEZRUjdrdWJpbXRTSnpmUUFIQTl3RzV5OGtMajZRcXczNDZXSlh4UWRWdUQ3T3VTMFhtTkNLb2hFUzkwamtKNG1MakdTLWlLOVVneFBRRnp1ODRlbGdIZi1sUEJTYjJ1ZXl1NkhM?oc=5",
-     "also": [
-      "What led to Serbia explosives factory blast, and what are the impacts | Explained (The Hindu)",
-      "Serbians return to devastated homes to collect belongings after deadly factory blasts (The Guardian)",
-      "Serbia Tightens Security at Arms Plants After Deadly Explosions (WSJ)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by The Guardian, The Hindu, WSJ"
-    },
-    {
-     "h": "Israeli cabinet approves state inquiry into October 7 attack failures",
+     "h": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
      "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjNyZXRKOGo0ckNzQzhxRUUybkQ4QVNQaWJPTnVzRUFmZjU2Ym5XMnQ5NE11Tk00TFRjU2o0dUZVYzAyLWYzc29Wamx5VU9LdFNYZjVoQ1dJREgzNllSQ21mQnpYRkpkVVlfbDhqVHlUR05QT3Z2ak5Vb2VqT2VpV1J4d2RrLUJlMEdFWkI0enYyY1ZaTlJrQXFtMG9GU2JUQ2NCQjYtS0xDOUdZVzRjedIBtgFBVV95cUxQcE1IZ05OZzNwNEFOWmdjb1JsUXNvcG5BZ3A1ZHpiQVhtNVQ2dlMwWWxSa05lcTNxT2RZYVNtYzFfb1dWN25ZM29CMG9SUVZqaGk0amotaXcyb05CT05uSXExSFZ0NXFaaTFIaWRzVHBDQTgzdnlnWjQ4aGpUQUwxYVdOUFptX0JZU001OV9KVzJqMmlscTVvWW5JRW1xVkxLZkVQdnQteHpOMjBQMVRiazBkelBzQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWi1jTHVybHVyazdPa25zYUV4TXFud1FveVlzTjM0ZFl5SVVJcUdsdUthYzBkdlJHVko2dFlHTzlCSlBpeDB3WHI5THZpMm91NGxNYlBDWXN0SmVLU0JMczV5RFVXcTNmeU1aN0RNRTlLNlFTNEZqeW5CX21Wd0xreGRjYTF3RHI2aXhzZHpteHU3M1Vka1dTeHA4UGRPVTVtNjZpYmxhdDRCaG56bU9KVU1oVdIBuAFBVV95cUxOdWpmS1UyZUwxOUxSWHhsSnlXYWJuUjRocHJZTWFKeVFWWlVXU3NfdkJ2dEVUN0N6UGxEbUg3WTBTME1JRzVHWWFRNVE3RUdOZzJYemxmb2hBdGFBRWwydEcyNWhyYWJOSGxoeTdBT3llSE5PbVhLSnBTRzRUTk5jSVZOZW9YWlhVcXd0T1hCQU1NVEhLSTBXb01Qc3BRSEM5bGZvNURKdVhqWmg3UkwxZXFNRl8tdS1B?oc=5",
      "also": [
-      "Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC)",
-      "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal (CNN)",
-      "Israel’s new government approves inquiry into 7 October 2023 attacks (The Guardian)"
+      "G20 summit live: Trump and Xi set for dinner as world leaders wrap up final day in Miami (Reuters)",
+      "Full text: Remarks by Chinese President Xi Jinping at Session I of the G20 Summit (Global Times)",
+      "Trump-Xi G20 meeting: What's at stake as they meet for the fourth time this year? (BBC)"
      ],
      "tag": "World",
-     "hook": "Also covered by BBC, CNN, The Guardian"
+     "hook": "Also covered by BBC, Global Times, Reuters"
     },
     {
-     "h": "Tensions over Ukraine war dominate opening of Trump's G20 summit",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+     "h": "Brazil, Canada, Mexico To Form Group To Counter Trump Influence",
+     "src": "Forex Factory",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObHNMaWp3aG0tNmUxaDg1aTk4STJ1cGdYbmdaR3pWU2Y0ekFodzBCRzlXQVd0SWhXX1FVaGZRMlpTQWVwYVU0ZmJZVmZIMEZtM1I5c3FmVS1JZjJ5dlZzNjlyWXVGeVp5c21DWVg3emFEYXB2RGFuRzNGNm45Yk1kTU16cUVLT184TEZSLWltV3fSAZYBQVVfeXFMT1ZGSVFBZml5aDk4S2tGY2tJUEY5VUYxMGw4UkpGMGVpdjZ6ek9hVnkwM2p4OEE2dFdHRkQwM1lrclV5a29SQ1hHZmlIUHZjTkYyRW5WR0xXY0NJemVLNU1jcU54R3Zlb1ozc09zZGtoc2Q0eGtfeDRPME1GZ1Axb3F1bkxaajI5aG5oM2V4YTQ4TkprcGNR?oc=5",
+     "also": [],
+     "tag": "World"
+    },
+    {
+     "h": "Trainwreck Donald Trump torches G20 with boasts and insults amid deference for China and Russia",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONU9NQ0tIcEx2a0sxS0tjekM1N1Z0YnJPd3JtUmNHYUlSeUVtV25HZU8wdUdNcEl3bFBXWGdsRGpLbnY3c3N3emQzbVRXSng0Mk1FX0x2RENabjBxajVvbUFHalBJNndHT1I2UkNveDR3U0ZTY1Q3SVNaa1R6S09UZDk2aHFFeDFXYWZVM0ttTEVvOGNDQXl0dXBVYzgyalFsTVo4dTB3R2p3dUpIaU0tY2lXb0xkYUlHVnNTX0E1ZHpwX004RGVrOXhPT1FZcTRSSWZLNUR4OE4zSm9WUnk1N24xS25sc1pJOFFPXy1VSm9DSE5ncDAwQk5n?oc=5",
      "also": [
-      "LIVE: G20 summit kicks off in Florida with some leaders missing (Al Jazeera)",
-      "Trump, Xi, Meloni In PM Modi's G20 Pictures With World Leaders (NDTV)",
-      "Trump opens G20 summit, urges peace deals in Iran, Ukraine (DW.com)"
+      "Trump Torches World Leaders in Wild Mar-a-Lago Dinner Speech (Yahoo)",
+      "'A few of them I do not like,' Trump says about G20 leaders (Euronews.com)",
+      "‘My wife did not like that joke’: Trump’s Mar-a-Lago marriage quip leaves Melania unimpressed (Hindustan Times)"
      ],
      "tag": "World",
-     "hook": "Also covered by Al Jazeera, DW.com, NDTV"
+     "hook": "Also covered by Euronews.com, Hindustan Times, Yahoo"
     },
     {
-     "h": "Russia Announces Third Holiday Truce With Ukraine From December 24 To 26",
+     "h": "Trump's Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1BYRXU1azRNNDFvUGt3RXo4QjZWLVNFbFU2S1NjX1RsZVdsMndwT0ltbzNkOVlKRFM0U3VIWE1JVzJfNXE2OGt1ZFhvTGVXM055WU1yNm1MT2pZelI5OXd5elJxWjF1Y1JiWUVjUkJkTkRiRHhFT1FBa09JZXo3LThUWjhWOVpZRHpnVUx5Rm84bElmTzAybUNQNHlaZ0hwQ1BFRlUwSjlldnp5VFZTSzg0bw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0J5d3NHQVN4aHBDeFpGUlBZanMwc0wwRVlodHFHTl9OQVdheWRtbzlVYjlFcWpnWnFBVms3d0RKQ1UtZlhoVURYVVluSVFqRjBsREpjNWJMNzNNSHFKbkdibVVDcWFsRGltN0l0bEs5Rm5QQTlhTDhnbmFMVS1LUVhiV1BpSjRXeWxZSkRqTjlCZWJhSzc5cUhxU0tXSWwwZzdIeTV3TnVhS0t30gG0AUFVX3lxTE51eDlSWVB1Zmkxc3dINE1BT0EwV2U4Umx5VURldzlYbDY1bjl3OW9wUlNJVDMtdmxEaGVtTmpvTUtWbzdlNHRGZVJIZXZNTVp2Y0h3c19RTDllbjU4T2tTNFVINjVDOVVST3VmbHBNbXp4NTU5SjcyVzVDWVEtWU1XWU5kR3R1T0tLYk1YV2Jma19DYURqYXV2QmdmUXJmLVNELWxUN3d1OXFCeU5WRUNVTEFKSw?oc=5",
      "also": [
-      "At G20, Trump announces Christmas ceasefire between Russia, Ukraine (ABC News - Breaking News, Latest News and Videos)",
-      "Russia agrees additional holiday pause in hostilities against Ukraine (Al Jazeera)",
-      "Russia confirms Christmas and New Year ceasefires in Ukraine (BBC)"
+      "Leaders get increasingly blunt to Trump’s face at G20 (CNN)",
+      "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago (WSJ)",
+      "G20 summit live: Trump–Xi talks among Day 2 highlights as session under way (Al Jazeera)"
      ],
      "tag": "World",
-     "hook": "Also covered by ABC News - Breaking News, Latest News and Videos, Al Jazeera, BBC"
+     "hook": "Also covered by Al Jazeera, CNN, WSJ"
+    },
+    {
+     "h": "Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNajJDbllqLTFzbDZUNEFOS2xrU09HZTNBMUwwb1dYVjI2TlVMR1NKeHBVSXl3bEQwMXk0ZTZzYW95eTkzMi14bGJ5ZzVHSmphUG5jZkRFNlJ0dmVjNXFmWkxMamJ3RHVrWUswUEg1V3ZsSC1JdFFQb0YzNjM5X0FiSkhlWHlhc3ZNNV9xVUtGeWMyR2dSeTFDaGxOYV9TVlhuTkZsdHVRX3dFNU83cEpibzJVMnFWT056T1VQR1JOZXhuZURtX0FxV1lodVgwV3VIMzM5UkFWSkxMa2dUa2FBYzlEekh3bW1aT05DbGNfem0tcU9LTF83YWxSeGZRWEdGYXkw0gGIAkFVX3lxTE5EMlA2ZUd0OHlVWkhVMUJpVHF0LUhLMnJ1M24zcWZ0VHJzcU9qby1CNHBwVU9vWVVrV2c3blF2OVY0UmJ5TEdGcjFBc0tIaVJ3LTlCTHhRdGsycWMybjMtNDdHWk0wb3VCZFlvYWoxdEtyQzd4bVpUTUNjbDNrYnktZS1GTUNtcUZxOW56Q21XMTU2WUVUOG5ZbHZHRHZCa1g3bGlPWFdDazBOU1cwa3ZpWWRneDBub1gzYnJaSFFSMVVtVk1GZVg0bjNzTlVFMlZKV1liZDZLVTRvaGo2WnVLOEt1b1h1c2FJMXpoR3JvQnpPd3d0THRJTE1rYTVqeHdOSFIzZkVfWg?oc=5",
+     "also": [
+      "51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh (UNITED24 Media)",
+      "Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh (https://theins.press/en)",
+      "Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days (The Business Standard)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by The Business Standard, UNITED24 Media, https://theins.press/en"
     }
    ]
   },
@@ -141,64 +131,64 @@
    "color": "#b8336a",
    "cards": [
     {
-     "h": "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
-     "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFF2Q1dGb2Y4SkNZRFMxdUFGVUlQcEZFd0JvUXh2OEl0RV8xckFINmlKbHA4c3VIREtpdXdMMmdKY2tPZ3B6LU1ZUzdXa2pRMU9oOGZrYkxoWnhYVXdRMU9kWkpYU2VLNHZGa1BLdU5ubmZCX2VmcUZuek95a2tsTHpFSkxnZ2tQZ3YzMEFWaXhHX3JZeFRtRUE2aHlvZ0JtVFdUemtuMGZsQk43OVRfdDVwRnVTR1gtMlNFWGVpby1TdThtNGZGNE95ZVh5X2dxU3EyWlAydkI4WmQ1M1V3MNIB5gFBVV95cUxPQk1DaGcyWWVXcHpUMzFab000VzdWRU9pRzJoaDluU1lOSFVoVi1qdUQ4UV94RTFCNVZ5M0tYOU05enhGZzJyVzI0czZ0QUxJbjNLTWNMVVRKa3l3NWpGelFXN2NRTlJCSWtOeWJwa3FxSkkzd0luT1hWQWpiUzB4dTB6VDJuZmZ2c1pURTh2UlhqdnpmZ1RZSXU2MnVVcWhQbHpkdjdtYnBEaENKUDljMHNTS1Nza1ZnTjFaVXRKZUw5M2dpM0t6LWhKM3lVVWZpNTJadFRiRWVTTDlINVNqSjVGNVp0Zw?oc=5",
-     "also": [
-      "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users (Reuters)",
-      "Meta says issues 'resolved' after problems reported with Instagram, Facebook and WhatsApp (BBC)",
-      "Opinion | 4 Meta 'Outages' In A Year: What's Going On With The Tech Giant? (NDTV)"
-     ],
-     "tag": "Business",
-     "hook": "Also covered by BBC, NDTV, Reuters"
-    },
-    {
-     "h": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR0gGsAUFVX3lxTFBMc0YwT0ZiV2RGdWYtallNVFB4eG5QNVAzV2hIVXlLSUgxNlZNNUVGWC1jTkhleFhzWTczTHRjcUVnX0F0VTh1b19aU2x2UlpNcXdSeDYwWEZLMy1Lbk1mdmZ0VXNKS0hUR29JcHN5UnNsQU1lXzZkXy1kNXBJZjE3enFOc3ZaVE9nZXF0d25oZHpDOTNmYXhreWttLWNqQ1VBNkpTamhaTTZpWmw?oc=5",
-     "also": [
-      "India’s retail inflation jumps to 6.17% in November, undershooting forecasts (CNBC)",
-      "Retail Inflation Soars Farther Above RBI Red Line. Food Prices Rise 9% (NDTV)",
-      "November CPI data signals growing pressure on household budgets, domestic demand, say experts (bfsi.economictimes.indiatimes.com)"
-     ],
-     "tag": "Business",
-     "hook": "Also covered by CNBC, NDTV, bfsi.economictimes.indiatimes.com"
-    },
-    {
-     "h": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+     "h": "SpiceJet extends cancellation of scheduled flights till December 31 amid financial crisis: Report",
      "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaVhEd2piVG1uajBKeEN1LVE0MmtoNzRUT3NjT1VqNEp4YWc0dnc0ZEExdEw5VWgwNExPWWxIeHVmalJLY0Y3ZHpLWTA3MUVyQU14eGQ1SHgwYmQtY0hjcl9XajNaOV9GOGo0MlR2dHhSYWZuVF9uWlMzcU5XeldJbnJMUzc5ak04UHVVTm9SbnFydlFNWEhlOUhFTlo3a3hmemthWDM0Z1hDUXpodWxjY01pWHlzYkVnSkVMY255SU14b1lLY2V1VDVlWWE3WXdkeWZfUWZxMElKZk5wMUx4ZVBpSEE4bVAxdjVVdlM1anM?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSmREbzNxa3NmLUxBSGNBSmZlYjc5SDlhS1htNmZTbU9lY3dOallEX3dDRUExdFpNWkRzYUlRdWVURmdNZTBZSjRCWUtkUllFV0dIX2V4VlZJemxyb0VaZXVNVzVEZDFaZEJMblk0S2tkU0Z4aEY1SUxiZUt2a1BQYXJYeWRZUnQwVUk5Y2VVVngwMUpiLUxOUzBEeE5sS0FyVTAwMmJZWnhMN3JwYUlEbjFsTVJ4RF9WOWJ5eFNqSmlYd2p6cVFqc01LYVN5Wm8zS1JURkRwcFpvM0d5UnVtQTBkdWRsV3FldGtFNDZTV3NwMS1yQS1tZ2NOazZSVWJLVXJzS1l4bk80c3MyQ1Bj?oc=5",
      "also": [
-      "India's goods trade deficit widens to record on oil, gold imports (Reuters)",
-      "India November Trade Deficit Hits Record High, Imports Surge (Bloomberg)",
-      "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports (The Hindu)"
+      "SpiceJet extends suspension of flights till December 31 (The Hindu)",
+      "Sebi looking into SpiceJet auditor's resignation (ETCFO.com)",
+      "SpiceJet woes continue as airline extends cancellation of scheduled flights till December 31: Sources (Telegraph India)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Bloomberg, Reuters, The Hindu"
+     "hook": "Also covered by ETCFO.com, Telegraph India, The Hindu"
     },
     {
-     "h": "Hours after Azure outage, Microsoft 365 services disrupted: Company says it is investigating root cause",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2FVT1hFVkhwNXpGeFdRbzJFczdleG1BSmRfeUpSeWRwSXNfQ1diQy1JVUdBbHNOd3ZzTFE3S3dKRUtDWUNNNk9LSXNIdy02LUZhTlloNE9RZkkyWE5VSnhybkk4aXdwV0Jha2QtaU9hdVd3eVJqZG1mOHpiRjh2NnJ2Uk9kNEIzenBwc1Y1WXlRSWY5dXpwVGZsS0hYM2Fyc09lelVtTTdONXlYX0w1eGtOekVXa01YU2gtWDAyR0VndWJXMDh0OWVrRmVUXzQzQ0x6cGp5MEVidWJ3VkdOMWt6M3hJcGstVnJFWllpaDJscDRlRFJPbG9YRWFTZHFVOTg5VEZ2LXpKdw?oc=5",
+     "h": "Maruti Suzuki India To Increase Select Car Prices By Up To ₹30,000 From January 2027",
+     "src": "Sahi",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2ktWEZ6QkJ3S1lnYlhfV1p3MjRIcWthWTNvOFRyWUM2UWRxY1V4M0M2RmVHSWpGVEdhWXJmZ3M5bHQ4aVpGelVHUnFEcld0V1BnZ0M5UEdrLVZ0YS1VWTd2MU1mQlV0VkZsb1JoWno2U01DZDR3NGcwUUN1UjBtVmFDVzZZQlc1Ri0wMG9teGxxNmlRTVVUdUVyV0ZBc0QwT19sVXl6aG5kaVRSYlE?oc=5",
      "also": [
-      "Microsoft says network-level issue identified in West Europe impacting Microsoft 365 services (The Hindu)",
-      "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage (NDTV)",
-      "Microsoft Down Again: Teams, Outlook, OneDrive Hit By New Azure Glitch Hours After IndiGo Chaos (NDTV Profit)"
+      "Hyundai Announces Price Hike of up to Rs. 30,000 (CarWale)",
+      "Carmakers line up price hikes in 2027 over input cost pressure; buyers face affordability squeeze (HT Auto)",
+      "Maruti Suzuki to hike prices by up to ₹30,000 from January 2027 (ET Auto)"
      ],
      "tag": "Business",
-     "hook": "Also covered by NDTV, NDTV Profit, The Hindu"
+     "hook": "Also covered by CarWale, ET Auto, HT Auto"
     },
     {
-     "h": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
+     "h": "SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi?",
+     "src": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFZjMG41UDVncjdrdTB6WTU0cV8xQUFrNzVvQi0zbUhjYUR5ZjdWelluR1hOVlgwR0hocG40SjBtSHhISlB0VTZpZmF0Y3lDNHV5bm5CQmVlTC1RWGpLa0tLdVR3SDRVMTNVa1BhQXUtN01LaXphb3RqaVhILWUySzczdnpxY0JUbVRWQXFMVnVOdHh6Y0p2NFRIVzZMSmFoWXBhZXZVbnlfZUtnZm9kcTJFVlp5TEttQUZjZ2hURUdpaWlmcWJ4YkZHeHcyV0RzZU54Tm1DaWllM1FVLU9fZHZ2ZVVTcmRndS1Ra1hWOG82ZkxXZUhTc19ZR3NvZ9IBgwJBVV95cUxPOWJybnlPblpvd28tcmcxUWNyc1FOY252SkZOV204MlM1S2dZaUJCa0o3cklhWkl4TDduamRwRS1WcjJqSHJTU1ZyLVFHZEhvaFhrUzAxcU1sLVQ2M2wybm9WMkRoRFdoQVlPYTdmeG0yZm9PMVdhbU0weWtZRlEwY3FGdVhaRGRpekxvSDFSeUtpOWE2MWF4bjdaRTRYQjd0N0ZyVS14cjV1dGZlbVd5UHV0dGxwM09QNmVZNmJFUENyRUtvaTVnSFZMUWx4bHRFWVFob01taHp5S0dnT3Y0REZGbWRyTHZWRUNRY0NJU2VFNGFxMnFJZmxkQ2diMWpPbEFn?oc=5",
+     "also": [
+      "Deposit rate hikes signal renewed funding war as banks prepare for tighter liquidity (bfsi.economictimes.indiatimes.com)",
+      "Ujjivan SFB raises FD rates; City Union Bank introduces new tenures (Business Standard)",
+      "SBI to pay more for term deposits | SBI revised interest on non-callable deposits | Inshorts (Inshorts)"
+     ],
+     "tag": "Business",
+     "hook": "Also covered by Business Standard, Inshorts, bfsi.economictimes.indiatimes.com"
+    },
+    {
+     "h": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkFiX0dLZTAzYWFSaWllaFRsMHRfRUlWTGoxRS1SYVJvSTRNVURrTTdHR293UUdyQUJVNzIzeG9zSm5GRXgzdnRVejdYQ0RPQjR3V0Ezbm55NGs1RGtPQVpzZ0JiSHBqYVFwOUpseHhRaUtabHFZbm9WZHdocmhBZFBXTjAyLUQwdWhBMXVTTGI1dTM5eklXTjNtVVljZmpjSmc?oc=5",
+     "also": [
+      "Rupee climbs to two-week high on US-India trade deal boost (ETCFO.com)",
+      "Rupee rises 15 paise to 92.02 against U.S. dollar in early trade (The Hindu)",
+      "Rupee rises 20 paise against dollar after India-US interim trade pact (National Herald)"
+     ],
+     "tag": "Business",
+     "hook": "Also covered by ETCFO.com, National Herald, The Hindu"
+    },
+    {
+     "h": "Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
      "src": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOGFIdEJGMDYwdElRWmxTWk1DMi1CdzZ2eEptaEx3dmcwRFZHUHhfZUp1ODNfTFpnRUM2UUk3Smp1bjdBTGgtYk53Qkp5R00tT1RlSU01a052cFhSeHlTckQ3Q2NTdlk3bnM3T1lUWTVoZHVwSG5LaG5QckNoSHBPXzJMcHNYWW5nUTk1T0VQWUZpeFlTeDUtbFVGYXUxdzVvZWxqcjlfRUR0RlQ5a05WeUtfaHFMVGpXbDhjZGVQLV9CbVp0cTRuMUFIOS1NTEpvemJZLWFzSTdtSDU0RnYwdEhmeDhPT0NvRXhXdzBQOC1HUUpVWl9FTlRiV3BTZVdHVEtwVW03Q01KVWlNV29IUER3SnZnUW1tOVcwYkxOQzdDVTjSAaoCQVVfeXFMUEdPNmxVTGVPT3VHU2F4RXRSVGs4MVM5MC1ISnVsTWdWU29TdFpfT1FNLXdQOFlkdWlKd3R6SzlVTWNFMXR0U3NRVHNuSEdNMXJZTHYtLUlWRjBveUg0eHRULUxpcFlzSVN3OTBWODhhT0RpZHZCYXZLRzBVNlZ0YkUyVW1ET0t3dkxwSTZlWTIwcW14OEtoTDVBUGxGN09TMTliUV9uVDhQVU4wTTB6QkRCZXJXUlZLbkFCaW9VS1ZSYTF6TDhCbkJyb0hTS3RDV0JHNGhvVW9mQzdmNS1vTE1qdThkU0dIbTA5Ym13VjRBRHoxSVVJQ3VIY1dUVW9Wc200c2NLVmNPcm1NLW5jMW5BaGIxZjRMck1CZGEyZlYta3R5Slh3ZXJ0Zw?oc=5",
      "also": [
-      "Sensex, Nifty end nearly flat as investors book profits ahead of inflation data (Telegraph India)",
-      "Stock markets drift lower in early trade (The Hindu)",
-      "Indian markets end flat amid selling pressure, investor caution on Monday (The New Indian Express)"
+      "Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery (TradingView)",
+      "Gold Futures Jump To Rs 1.26 Lakh/10 Gm; Silver Futures Rise To Rs 1.50 Lakh Per Kg (ETV Bharat)",
+      "Gold Rate Today, December 15: Check Gold Prices In Bengaluru, Hyderabad, Chennai; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala (NDTV Profit)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Telegraph India, The Hindu, The New Indian Express"
+     "hook": "Also covered by ETV Bharat, NDTV Profit, TradingView"
     }
    ]
   },
@@ -208,59 +198,64 @@
    "color": "#137f74",
    "cards": [
     {
-     "h": "Microsoft 365 outage hits Teams and SharePoint in Europe a day after Azure",
-     "src": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2Q0T3ktLVBTSXpGQmgxUkZKbzdxNG0xZ09nWk1IanZaSTZXaEN3NHNJcXVDakhrN1ZiRHBhYk4tS2VkcVd6c2FKTlNsdmFpT2I1eXVWYVFiS3oyUFIzOGx5aGEtTklHUmk2bGdBUVJVZzhYdHBHWllZczdLdVhIMWZQUFdlNmdlaWZmODNxZGR4X0hWcV9xVUdrQQ?oc=5",
+     "h": "Refurbished Memory to Power Over 50 Million Smartphones in 2027 as the Memory Crunch Pushes OEMs to Cut Costs",
+     "src": "Counterpoint Research",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGZNQUtacHQxNThsdWx3d1lGZmFaRTRsRjFnbVhSOWUwOWRka0cxbWVhUlJmT1pPUzRNN19hVEVzcDFFRmtSMmpTRGwyUlhDbjZkaWpSWks3S1diLTRlS1ZIMGE2cU1tZ0dEbTd0OE9BZFozWTl5VS1pbnpBRlBxZmJJT29xY2ljbi1FZWl6d09FdTJkNFd2bHl5UmJzSHhfT0xBX1lVRldaNlF1?oc=5",
      "also": [
-      "Microsoft says network-level issue identified in West Europe impacting Microsoft 365 services (The Hindu)",
-      "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage (NDTV)",
-      "Microsoft Down Again: Teams, Outlook, OneDrive Hit By New Azure Glitch Hours After IndiGo Chaos (NDTV Profit)"
+      "Recycled RAM chips to be found on more than 50 million phones in 2027 (PhoneArena)",
+      "New smartphones, used memory: India braces for refurbished-chip phone wave in 2027, retailers seek... (Moneycontrol.com)",
+      "Your next smartphone could come with hand-me-down RAM (How-To Geek)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by NDTV, NDTV Profit, The Hindu"
+     "hook": "Also covered by How-To Geek, Moneycontrol.com, PhoneArena"
     },
     {
-     "h": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 14, #2004",
-     "src": "CNET",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1dkd25wdjJCZk01Ry1udmVCR1dEV1ZmTlhpNjZxS0EwTzlWTU1YUFRqSnpmanBKWGl6MDAwZ2ZqWnJ5QmUzVWQyZzFCSVJEUGtJbGdycWdCTXlwLVhfRFBMREhBR2c1bFV2LVpVdnJ0dTVncWdaWHcwTEI4V1pSa2RDMFpoTkI5ZDNmcg?oc=5",
+     "h": "From Gameplay to Gunfire: How a Grievance over GTA 6 Turned into Talk of Real Violence",
+     "src": "International Institute for Counter-Terrorism",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdldwQ0VLWUEwSVIxdFBGNlM0R3NqdEdiT3g1R3daTm5DUzViX2NnbkNPVFBKZ3VXUXAxM05lZldrY1Z2ZUxmRENVNGNqTmpmdlM5cndxSzRraFhLaWhBemdQZVA4TDBrdnA4X1lqaVB1Z2NnNGVNR3czaEpfcXdqdmNkWVliVHVQWjVNNDFTZzBYMTBNVUdTMHg4Qm9hYnlGZy0zdWNaNEw?oc=5",
      "also": [
-      "Today’s Wordle #2004 Hints, Clues And Answer For Monday, December 14 (Forbes)",
-      "I’ve played Wordle every day for 4 years — to celebrate puzzle #2,000, here are my all-time top 5 tips (Tom's Guide)",
-      "Wordle Puzzle Hints and Answer Today (#2003, December 13, 2026), Plus Proven Strategies to Protect Your Streak (BBN Times)"
+      "GTA 6 Is The Sexiest Game In The Series And It’s Not Even Close (Kotaku)",
+      "Opinion: The poison of ‘Grand Theft Auto VI’ (The Standard Journal)",
+      "Why Are We Searching for Morality in Grand Theft Auto? (Her Campus)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by BBN Times, Forbes, Tom's Guide"
+     "hook": "Also covered by Her Campus, Kotaku, The Standard Journal"
     },
     {
-     "h": "Samsung’s Privacy Display could get 40% brighter on the Galaxy S27 Ultra",
-     "src": "Android Authority",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWk1UlpoS19rbG1xZ0twWjllSFp6MExWR1RCUVRBLVE4OTRtT1F0c3JscHg2VF9SdTFEaE5FOWRUTkJLdXhzbklWRHZRXzFRRmtsM0lzc0Noci1MMGNfZ3lqeW81QjhiekVlWkF3SWlnY1hycnYtUmFkbkhvRGhyZlJSUVBydmMxRER3?oc=5",
+     "h": "OpenAI’s Skydive brings voice control to Mac apps",
+     "src": "The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KRU5HeGNsMmpwV2o3Yi1Fd0VsczZCMGQwSHdIMHdzUURYcDk4a0N2S3VaV29ROGpXc1QyMVZRM0RlZS1Sblhyc3ZERWg0cXlKVEI2ZHRpM19jSk9sLU9FTjUtcjdkeEN0V3p6N2wzUUs?oc=5",
      "also": [
-      "Samsung Galaxy S27 Ultra tipped to bring brighter, more comfortable Privacy Display (The Times of India)",
-      "The Galaxy S27 Ultra Has A Price Problem, Samsung’s S27 Pro Is The Answer (Forbes)",
-      "Will the Galaxy S27 bring back 128GB storage? Ice Universe says no (GSMArena.com)"
+      "OpenAI’s Skydive offers high-speed voice-controlled computer use (TechCrunch)",
+      "OpenAI launches AI tool allowing users to control their computer by voice (Al Jazeera)",
+      "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice (CNET)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by Forbes, GSMArena.com, The Times of India"
+     "hook": "Also covered by Al Jazeera, CNET, TechCrunch"
     },
     {
-     "h": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
-     "src": "Space",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVG8zeXcybWl5Vjc4V05vLU5fVkhzb2RvU2M5Ui1qLUoyVkxMYkNTSkNpMkJ4cVNmMTF3QXhwRmJqRjR2MXhJZjlZcDZGcnRzNGttQWtWOWh2MGhNTHkwcEFac0stbHgyNnlHdmJrMVJhbF9DMGcyUU5aQkVneGdMMWNmeVlOd0NBSWFMVGtRR3ZGTEpRSWNxQmlHcXIzQXNBT012SXEwc2Z5VUZIZkszODBFOHBBTWJCa0E?oc=5",
+     "h": "Geminid Meteor Shower 2026: Origin, Features and Facts",
+     "src": "INSIGHTS IAS",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMWFM2Rk1KNW15OWRveFdHV0x2dUhDTy1ydF91ZkQxVVRDN0ktRktPNHpXWEJ4SEFwajF2U253Y1pSNkRFTS1JUWtHUlZqTVJSVm15bnRZUmw4V3hKOTUxcFhlUVRkN1BQb19jSUxUSmxFRE0?oc=5",
      "also": [
-      "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids (NASA (.gov))",
       "The Sky Today on Monday, December 14: Catch the year’s best meteor shower (Astronomy Magazine)",
-      "Geminid Meteor Shower 2026: Best Viewing Tips And Schedule For India (NDTV)"
+      "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos) (Space)",
+      "Geminid Meteor Shower Streaks Across the Sky Before Ending its December Run | Vantage Shots (Firstpost)"
      ],
      "tag": "Science",
-     "hook": "Also covered by .gov, Astronomy Magazine, NDTV"
+     "hook": "Also covered by Astronomy Magazine, Firstpost, Space"
     },
     {
-     "h": "Losing momentum: Earth's rotation slows as climate change reshapes atmospheric dynamics",
-     "src": "Down To Earth",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWndlZWdSM1ExSFlNbVBiVTZQejBjTWR0Q2MwcENDOVF5cGZ6c05WQjdDQ3FaczZacExEbVVyUVlZTXk0aHV0UE5tY21RalZTWHljYmxXYzZoUmY0NHdtWFdZWlA0cFJYcEhCMkE5SUV5Z1FROWJpYnd6OHdPcTg5Nzg2aGJ3VUFic1hSdmI3SDU1OHoxNWUxN0E3UkRhOU5yRTg1c3ZqSnlsMG5YbG14bkpFMHpPT3lzQ192QmpQaVlQRF9wM0ZiMGgwZDk4Q2010gHeAUFVX3lxTE50ek1CZkI4SHN0WGlfZHR1b042RE5QeUFldkhrMGQ3ZWN5RXZjNDNKLVNfN0FOSFU2THkwNU52NkJUUlExV3BnN0VlTGFVNTBuTVo2WlIzYk4xMldqTmtPSV9ta19mbHVrR1U1SzRmY3FOUDNHU2tWaU5ZVWpOUnJ4OXVmRDgtYmFuNnZmcnphei11MFAyUEdqTVhXNWdGeWJWblJLcW5pcFNsSTZFLWdkZ2lxWDVkcU91N1Z3OUVkUnZmTVBrN0gwS3AxQ2ZNbUZiV2k5V3BSYUNLOFBQZw?oc=5",
-     "also": [],
-     "tag": "Science"
+     "h": "ALMA Detects Key Ingredient for Life’s Building Blocks in Titan’s Atmosphere",
+     "src": "Sci.News",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NTmJncFB5dno5dzZPWVJtSjNiSW11SXpEYWJWU0xyUjlScHpQODIxWWZqWHYxdEwxVUE1TjRhdEdyWU5OMEUyOVNTNkVHMnVJWl90d2swOVZxRkc0WWVnTjNPaG90SjZkUGUzUEpRaHhIZw?oc=5",
+     "also": [
+      "Stepping stone to amino acids discovered on Titan (Phys.org)",
+      "Molecule that could lead to amino acids detected on Saturn's moon Titan | The findings were published in 'ApJL' | Inshorts (Inshorts)",
+      "Titan’s atmosphere contains a key prebiotic molecule (Tech Explorist)"
+     ],
+     "tag": "Science",
+     "hook": "Also covered by Inshorts, Phys.org, Tech Explorist"
     }
    ]
   },
@@ -270,54 +265,64 @@
    "color": "#2f7d3f",
    "cards": [
     {
-     "h": "6 defeats in 7! Shubman Gill's worrying ODI captaincy record while defending totals",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPeHBDTjN4TWd1aXlYa2V6Y0V3ZEJld1FwWGdHOXZiNzhQeTFpRGtYdUNhX05KMnNuZEx5d2pQV2FCQnBBUjg1bThwTGhOdDFUa0tHTEJVWl9LNm9vNW42VGN6VTR1Z25QQmIwZDZmWDE1MXprbVZ0OWw5VHI0YWN2TmpUcDU4cmhIVDJ2R2l6dVNrSngyRUNSNndEemtlckp4WVJVSVh3Ti15TU9HV3I1VUFtUk5GRGZDem00SmVaWWdmdWV1WkJUMjYwWEZyeHRVbWd4OHd1R1EyWENESC1SRWV1YmhySzk1TjNTSUFZc0xBekUxczVqYmtMQnUwVk1kdUN1Qkl0cC0?oc=5",
+     "h": "IPL 2027 auction: Know time and where to watch live streaming and telecast in India",
+     "src": "Olympics",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1kzYnU2cDY4U0xXWE9uTjkzLWlqLW45ZXlSdlJpX3pmSFBoNm5iaFladzdKQTNteGhoT2xEbDVyZEg0ekx1YmE5V2pMNTQ4T2FTY24xenJXOTZselFjdE00a0xxTkdvY2NKQWxWT05aSGFlRDVka2VOTGlmOGNlVnBDQmV0dlM2eXpuek9RU2oyVElrcXNIX3JheFp1TFFyVHZpT2x2RlJaNkE?oc=5",
      "also": [
-      "India's World Cup check arrives in the unlikeliest of circumstances (Cricbuzz)",
-      "Sri Lanka trade blows with India beat for beat, and win (Cricinfo)",
-      "Can’t depend on Kohli and Rohit Sharma all the time; no excuse for collapse: Gavaskar (The Hindu)"
+      "IPL auction: who needs what (The Hindu)",
+      "Stokes, Chahar set to be big draws; uncapped Indians also eye windfall at IPL mini-auction (ThePrint)",
+      "Robin Minz, once bought for ₹3.6 crore, enters IPL auction at ₹30 lakh | Gujarat bid 18 times his base price for IPL 2024 | Inshorts (Inshorts)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Cricbuzz, Cricinfo, The Hindu"
+     "hook": "Also covered by Inshorts, The Hindu, ThePrint"
     },
     {
-     "h": "Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans",
+     "h": "IPL vs PSL: Who are the players to have switched leagues?",
      "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUtuWEVPN210d0lZQ1Ewd3NqZ0Zpd0VLQlRPSGd2Y05mOGdwTEtNdFI3Vm1kTnBXU0x3R3BNN3FsVU5hSTQyXzhCUE1xZGZrQ3VHX0dPX2o5b1BTV2lBaVFrVUUyZ2F1T3hfWEZZOVJkNzBzNUdzck10ZnB6Q01qc2I3SXBYSzJncHNqQm9wSjdpa3dRa2wySmJKbER2bkhjbklMSU5Fck9tUG5EamplclF3TUxUV1hVelp6c1kza9IB0AFBVV95cUxNXzlmYnh1cmI1WHV4VHg1MER0bU9tSEs3a3NQdGltUDR1TjVxUmtJdkJuT0xJTktaTWxpdE0yT084MkMzN0labFdmaXFKZDY3REF6b0xJM0VjUnkzOVBsTG43Y2VPcG01RGNZakhveng3R1NLd1A5blN2cHNyVEhvdndIR1NrX1dpbVZNOER1YWlvcE9kVC1aNjRKX3FudTNRQmYyQjl3eVVYRU1Rc05HVUo5ckI4SG85UVlQOTVQbGVQYkV0ZFlFY2FRS0E1b2pl?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYURvdGs4bDI5Rnk0WG5hd3M0R1VDa2t4am9mSVZSdHNJNlRCS2I1bmVrUHpFa0lWb2xhaGxBbFpyR0xRLV9MRGdSUnppbnJYYmlxUnJjZUxCX1NQQWdmQ2VnS1NlV2JyenBkLUFUQk1CZVowLVhINDdmVWJWWldLaE1aQzRhYlc5ZVBzOFhWQmo5S0hvRGV4NG9TcVh2cUZWcHBMdXB6VTBwbHJ5Q3BtUkNrTEdYWHh2OFNqc0JLc1B6a2ZIaUdOaFV2eFFuV0RvcmfSAeMBQVVfeXFMTjNYaFN1Tkt1ZXA5c2hSdktzbDZBeUpjZVhfaUQ4c0ZWRV96Tm0wUXhDZVpkYjBneDZSeDdNa1pGOWFqQ2JVZ3dWNTlYUVBEdmFJd01FaFpaYlNxSUVpUG14bUtKaUhBVHJLYmVCMWVJaE5mMHBfVlpXVE55ZWN0ME9UbktBeGVsaV9TbVRNS0RtU1BVZUNEN2Y4WWdLOTgtLVk5NTNuRVU2cEVDdFQ1bVRHbkZOeHUwNmFfaVpWRzROY21sUldCb0h6T3dvYmE1cm5OdHJCOGdUckVxTXBiN01ZajQ?oc=5",
      "also": [
-      "Jake Fraser-McGurk pulls out of IPL Auction (Cricbuzz)",
-      "Jake Fraser-McGurk pulls out of IPL 2027, will play in Pakistan Super League instead: Reports (Sportstar)",
-      "IPL 2027 auction list, better deals help PSL owners attract players (The New Indian Express)"
+      "'Make sure you're going to get your money': Michael Clarke's warning to players choosing PSL over IPL (The Times of India)",
+      "'Is It Sustainable?': Clarke Questions PSL's Big-Money Offers (Rediff.com)",
+      "Full list of IPL 2027 auction players who have signed deals with PSL franchises (Sportstar)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Cricbuzz, Sportstar, The New Indian Express"
+     "hook": "Also covered by Rediff.com, Sportstar, The Times of India"
     },
     {
-     "h": "Vijay Hazare Trophy: Sai Sudharsan smashes 231, Sooryavanshi responds with 42-ball 102",
-     "src": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWHVnZUYwRFZNMW9oNDBOUmk3OXpzYWRMZWNSbDFQQ0hBaXUwQmY2UlIzYmZwWG9TdkRIM1VaNjhsUzBhZW1kUXVPTVljMm1mOU9YSWVnemlrUFE0ZjJmbVRVMWkxQXVZY01HRUwzSEdYZHFEVlpoLUNVVkdHRDI1ekdkQWl5WVlTNmZmLTdwRUh3OV93WUdGQURBdVhoUzBnUnlZXzQ5dEdfaTBEcl8tUW5mUnE4Y29ESlA1MzdKQkk4V3RNYU5PNUxpVEpyYU9UaVhuNmhwbXVYXzZvMU41ZC15Zw?oc=5",
-     "also": [],
-     "tag": "Sports"
-    },
-    {
-     "h": "TIMELINE: The key moments of Vasseur’s stint as Ferrari team boss",
-     "src": "Formula 1",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPelNraEZzb3dFSUtpSXhCbnN6ZGZocnd5WXlOQy1IMlAwdGYtN2d3dmhWMlRZRlFTakd1Vng3bkdpbnhZa2t5U3JFc2MtUWhQRGZKc0xrQXgzcmI1MXhhcjA0TDd6czRlQlh1MlJUTENnSktYVDFCdW5KR3g4WUNCdGdEVmc2Z1BDZzlzUjVGc0Z3NDU1MlMyUlBqc3JGNFh5aG1kMGxiNTZRZ0xGNE5IQmdfVTduUFJTNnR2bk5HR2F0YTR2R3Riaw?oc=5",
+     "h": "Hockey on notice for 2032 Brisbane Olympics, cricket could be included",
+     "src": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOGNyb0trNWpCMUhzbXNaaDA3Z2Q0X2tNM185em1oUlBWS0xlaHVhTXNudVZybGdvbFVuMklDbXh0Y2RMQnR4TzM4QTY3Q21KWDJBV1NNdW1QX3NPUENDN2RiallFd3BnR19wZHBFVzBrenY0WHlRVGlfNEdjN3N0cF93REo3NnJyWno2TWtCUUtCN1VfWlJIRFRVU3ZzWUsxbDg2NHBWVi0taTVxLW5IZ0lEb0E1aXJRSFVPSmFFZEJoTnBhVUxQbDBTOVNLRGVTX2Ew0gHYAUFVX3lxTE1XZ1RlS3A2bHBWVkV0ZjNrTVdXSTkyazI5TFhlc2hQSnFJaEk4ck93XzQxc0FjYy05WUloSGlXeGVvRW5GQVFSUWVpMHNlYmxnbTkxbFJ5M1BOS0RIdjY0R3dBLXFJMU8tLTNkLUdKT2NDRDZCQWZrbDM2WWZvblowd0tiQXV1cTZDTnAzMk9jclBQbGdEMWpLa25VMEZnb0FGdFJiQTF3R2lzVkJOTGRWUVQtQWR4QVBFdi1ITVU2cHEtOGNBZFpZQXo3ZFB6ZEpUTFd0bFAzNw?oc=5",
      "also": [
-      "Fred Vasseur announces resignation as Ferrari team principal citing 'personal reasons' for sudden departure (Sky Sports)",
-      "Vasseur resigns as Ferrari F1 team principal (Autocar India)",
-      "The options Ferrari has to replace Vasseur (The Race)"
+      "Brisbane 2032 Olympic sports programme: IOC Executive Board confirms disciplines recommended for inclusion and those requiring further evaluation (Olympics)",
+      "Hockey, Cricket missing from initial IOC list for Brisbane 2032 Olympics (The Hindu)",
+      "IOC puts equestrian, golf and hockey to the Brisbane'32 test (Inside The Games)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Autocar India, Sky Sports, The Race"
+     "hook": "Also covered by Inside The Games, Olympics, The Hindu"
     },
     {
-     "h": "Delhi Capitals appoint KL Rahul as captain ahead of IPL 2027",
+     "h": "India train for the overs that cost them Vizag",
      "src": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHpKdVVyanBHOTctZGcyNjlMdmVORTFnQTJ3VlZRWXZlRmYzZkY2bklwbDZSODFKVWRLbFd5akVjaWtwS0owRjZaVVo4TkdSRHJHa1RzQlF6cHFSLWNZUmgtb250UWxud0pnM2E4M3BHVldraklMNVNIZzBMZWY2dnFFUUwzc1NqZjRQbUpVbjJiNWUzV2thcEd3ZVQyb3ZMWkVZSmdpT3RNVGN4ZGpCYWNwYnA5TWxC?oc=5",
-     "also": [],
-     "tag": "Sports"
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWFEaWN6Q0xjdmZQeS1tT25va1ZtVzZXZUJzNkJxVUtFSURLbl9OelR5ZXZfbUkybFl3WDBESGtCRkNwWnM5Q255cURkZkNEYmg2WmpSRVZERks0QWtKaUh2OFZaeUVsa2ctUTlHMUxoWC0xWmpNUVJFd05MYmJ6cTYyV05rdlNTTkt6a1BxTXJWa3lDaWc?oc=5",
+     "also": [
+      "Posers aplenty as attack leaks too many, too often: Dubious picks and low confidence hurt bowlers (Telegraph India)",
+      "India bowlers can’t keep falling flat on belters (The Hindu)",
+      "India bowling coach Morne Morkel speaks ahead of second ODI in Bengaluru (Cricket World)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by Cricket World, Telegraph India, The Hindu"
+    },
+    {
+     "h": "IND vs SL, 2nd ODI: Will Mohammed Siraj get a go at familiar Chinnaswamy?",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNXzRCYVY2bDRFMVNYWkdsNHlBdGFORHRvU19WdWJva1MxYTlucFNhc3Q2RWpzZEVvcERIMC1OdUNWcnBjZjRXdkFteDVCZ21WeXByMG9UN2NBRlV0MzJ5QkRlclJDTW44M2t3U24wNDdocVk1Y1dZb2k3LVVZaUhkSG84VnlWZnY2SGVCbG9YWmVvTjkzQ2dzM2VJUWhuSGxKNXBKV1NXbEdoQmhoWVlSSEZwNW9KY3ktbkVHZ1hidEl0VU5OdEp0MVhwTFFlcjF4VHVYdGZFMjRUcjk1SkF0cTU5aDJySkwzeXBBSFJjS25tbXJTZmtCZzJ3?oc=5",
+     "also": [
+      "Mohammed Siraj set for India return? Morkel drops big hint (Rediff.com)",
+      "Saba Karim surprised by Siraj's omission, says India need him alongside Bumrah (The New Indian Express)",
+      "Morne Morkel backs Gurnoor Brar to deliver, insists Siraj in selection plans (Sportstar)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by Rediff.com, Sportstar, The New Indian Express"
     }
    ]
   },
@@ -327,64 +332,64 @@
    "color": "#6a47c2",
    "cards": [
     {
-     "h": "Shah Rukh Khan's 'King' Trailer Drops Today with Suhana K...",
-     "src": "X",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sYnJMZXo5RFlZc3hScnJBWUR0V0gxeE5fOGVzSlczTWNnMGZCc3JOU196ci1vSjFTNkJrTXBDVXZZUHMyZnMzNHM5bmdaM19FSjc1UGxrRQ?oc=5",
-     "also": [
-      "Shah Rukh Khan’s King Trailer Delayed After Meta Outage, New Release Time Expected: Report (MissMalini)",
-      "Shah Rukh Khan's King Advance Bookings To Open On December 17, Ticket Prices To Be Higher: Report (NDTV)",
-      "5 things to expect from King trailer: SRK owns the show, but what else is in store? (India Today)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by India Today, MissMalini, NDTV"
-    },
-    {
-     "h": "Kabhi Khushi Kabhie Gham's Grand Raichand Mansion Exists In Real Life, And It's In The UK",
+     "h": "Firing Outside Ekta Kapoor's Office, Then A Claim From Lawrence Bishnoi Gang",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnAwd2pzQkZ0SlEtZDJSQURVYl9JdGRuMVNlcTljSVBZX0l6dVF4a2p0Um9HRkFYWjliSU5XMndDYlZ1bWZzNVJXaV96UEN5MS1iWHYzLWI1V196OW8ycHhwdE5KMFhuZjA1MUh1dWhTSFhMc1J6VXhJZ05FVVprXzMtb1lXLXNTTEZMVFpTNlFaNEZSYzVHTmlGVmgyc2lna2hZcmhMYkE1MW5xWmpxYU93UDQtTlZoY0Fpb2trLXdEdE9o0gHMAUFVX3lxTE9vNElmUmI2dWxXcmhWNTU4WXZXOERqNHRXZy1pWXkzdV9ZZlQxQWpBRXVzVVdNSFk3Sk14QmZhc1VJZ0gyNHVPVGx0OWo0VWRjd2dfdjRjWXg4NGhzTzJGaGdVOWlCNTdUM2ZoNDdlNGlUZ21iN3FoWWo1RWR6c3dFWjdQY3NNbDd3Z0tOb3pnRE5lZm4yMzc5MDJVNnFJM08wNkFGNnNacXhXTHc3d0Q0cjVjZFhUOVdOUGR5N1Fkal82Y09RT3RtOEZZdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQm5oSV8zNUdvYXd3VDVqQlBSSGxZVEFuRG16WmZpVDVyVFlOMTBMTTN0OFBZdGZYWlA4eGtTRWVHem5tQ2JIOVhBY0NhTm1NWjNpZ1BUdEVybHpXRWhxRlV6cFYtYU9iRDVnX0RHVWNRQWkxYUlUV1ltMERSamx4dFpPeU91YzhyNzR6dnB0MXo0YjJEeklOWEpraXQyMDJEVG1RbDc4enI1MjF1S1dGWThsdDcydzZWZ1FNekh2c3pJVHVMRU1Kc0tKeVFTa2dkeDJnWmVWdll5QmI2eWRmeFhUcTkyM2k0dmc2d2lKLVV6WHM?oc=5",
      "also": [
-      "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC)",
-      "Madame Tussauds London unveils ‘K3G at 25’, celebrating 25 years of ‘Kabhi Khushi Kabhie Gham’ (Telegraph India)",
-      "‘Kabhi Khushi Kabhie Gham’ at 25: When Karan Johar’s tearful portrait of family subservience meets the vapid age of memes (The Hindu)"
+      "Firing outside Ekta Kapoor’s Balaji Telefilms office in Mumbai; no injuries reported (The Hindu)",
+      "Breaking News Live Updates, December 16: Firing outside Ekta Kapoor’s office; Bishnoi gang-linked account claims responsibility (The Times of India)",
+      "Video shows the moment shooters opened fire at Ektaa Kapoor's office | Several bystanders were present around shooters | Inshorts (Inshorts)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by BBC, Telegraph India, The Hindu"
+     "hook": "Also covered by Inshorts, The Hindu, The Times of India"
     },
     {
-     "h": "Maatrubhumi Box Office: Salman Khan starrer collects Rs 1.15 crore on 2nd Saturday, nets Rs 30 crore in 9 days",
+     "h": "Shah Rukh Khan Unveils Action-Packed Trailer for ‘King’",
+     "src": "Variety",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFZmZibGtlclB4OHRweEU5NGNnTy1UbXRhMU5tZEI4QjR6YXprajNLT05VcEt1Y3I2bHhianFPVnRGYjZTRFljZzN1dFFHNTV4RU5UYkZPWnVlOVRZeUg5djhacHhrdTMyNjhKYWtHd0k5MGdLMEdBWFBrb3dhenc?oc=5",
+     "also": [
+      "Shah Rukh Khan’s Durga Puja moment steals the show in ‘King’ trailer, Suhana impresses fans (Telegraph India)",
+      "RFT Films Secures European Theatrical Distribution for Shah Rukh Khans King Ahead of December 24 Release (TheWire.in)",
+      "King Trailer: SRK-Suhana Promise Violent Action Ride (Rediff.com)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Rediff.com, Telegraph India, TheWire.in"
+    },
+    {
+     "h": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNalJHWXhjTEg4OTcxMzhFdHhDLXMtNmxaZy1PM0dQUWF1UGEtRl9Nc2tMVFpmcUpJSnBZMWdjYzVvTHlyMS1FTmJpb0JlVnBkYkdqNDlNb3lkYnBYa1licV9PQ0U3V0habTdoVWdMRHhEU3BQaXlyZ2VKNGdyV2ljSzg1NWtNVGtmYmpYWTBQa1lSNGI5cGxNbmFzMnQ4UTZGeFQ5czA5dUtCYno0U3pWbFo5Y29uQWYzZjRHTkNmcTVMaWNPQ1FraFRNU29lODliUmtFSmp30gHcAUFVX3lxTE5KcXNJVEkzb05nbTBqZnp4RGROVHpzUTJkNUluRm84ZnVoakM5MXBxek1ETV9WUS1NWmFDNnVER1FWd1R1QzBZSDdnNDhpT21ZaElrbmNTbDJzcEl1R3BrRThJMDhJOUlyMWhSZ2pfeXM2enF3YVFQRkp0RFFKOHhERy0xMFRqcEVNX0Z0VjNTWDJQd1NDVURPbVBwa2VHMTV2V2REWWdQVUw3dEhQVVR6eGZVcTN2MmE0eTZ6MlBKZ0RiUXhsY0FKbnJCbmxsTC0wek1zSDdGclpJN2w?oc=5",
+     "also": [
+      "Veena artiste Jayanthi Kumaresh on tradition, technology and Margazhi’s changing landscape (DT Next)",
+      "TN CM to launch Music Academy’s 100th Fest this evening: traffic movement may drag (MYLAPORE TIMES -)",
+      "Tamil Nadu Chief Minister Vijay opens music academy's 100th festival (NewsBytes)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by DT Next, MYLAPORE TIMES -, NewsBytes"
+    },
+    {
+     "h": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’",
+     "src": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFRkVvNDI2U1JJNENnTmhNb3RKUUtrbWlJYVhTSVVuend4d2hnQklaSTBQWTJNZTZlVW9LZmtPRnA4c1pmRTNtZ05uSlZtTmVsSHdaTGg1R2piVldtT3hQdG4zRVZ1QQ?oc=5",
+     "also": [
+      "‘Avengers: Doomsday’: First Reactions From the Premiere (The Hollywood Reporter)",
+      "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom (Variety)",
+      "'Avengers: Doomsday' is dividing critics. One calls it 'the worst movie in the MCU.' (Yahoo)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by The Hollywood Reporter, Variety, Yahoo"
+    },
+    {
+     "h": "Decoding Economics of Maatrubhumi: Salman Khan and Apoorva Lakhia's military drama faces massive loss",
      "src": "Pinkvilla",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZHo0LWNleElNUXVMUlB4ZWthWTlrX29qUzlaMk5FbXZtM09OcUdNOW5ZV0I3RVNxQi1oSko1NUs3cmFPVGJuMXRLYk5MazdZMnd6azlXaGZJd25MRGs1bGNBQXlURmRwNU5DbDlSRXdZOUdyaV93Y1J1UUFQYVRBOERpWTNjTDNTazRZS09ZNzM0TzhkM1AtaHg5XzZxNnNURUhJM2w2U19LREtCanNiOEZDdTQ1NXR4c0FURzR5dlB4ZjZYLVphSGl6NUZBTmtwTVBUUXkzVlRQekNaOFhHa1pNRGdXX1ZndjFvcFI3VU9EU0hJSkF4b0VqONIBgAJBVV95cUxNTElVNGp3dVdvUFVienlYaXZ6dUc1RGI0bF9FNDhxNkdnem9odlBLeFdSOFRCTTRVOGVrRWJKUy0tOFZqb0VwRmM2eGVZeV9BVmwzdmxuMVMwTzFqdzhBa2dQYnBIUTdISEdvdHBYRHMxSmZZZVBTTkNIWHNEMmY2X2JINkZaOEk2OC1nU003MVdOekI4YmZDYktIVHBWN2E2UDlKZ2k1cTBmY2tGczZZdS1CZUJJckxjV2xNWHR0X0hZazdvZnE1NmZXX0pDd0htem44UXRjamtZRlNvandRWFp1QnRrTDIxYzlXbFJIdGNIXzVtWFpWRnVIMzdaYjFR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclB5NGhqdTFiRFBPMHpYZVQ4TmNmVm5lb1lnczdDZXRxYXRSNk1FTkJ1OFMtLTUwYW1SeDhTVnJ2WUpMdHBIUHNKak1nbGlIYm1INUtySXcxTHBFazBXRFdiSnpleEZJTVdGSVJPZmFvX3NMU19uVEN3eGt1d1ExWk9OeloxY0ZqZ0ZIQnRzU3hyeGdiU2RVNFpxNVBVZHN1RVlWS3puMk9iVnRqQW9mZ2V5NlY0RlJnM25GWlZsNndreXNOUllqQnpqQm4wdVppRDUwLVc3RlNKRkJlNVBTZVhuQ0ZyWkhFTVRCc0lad9IB9AFBVV95cUxQaWpmT0NSNm01NTZ3TVBJWUlhdjZjMHpDZVI4b2JWNU13VVVwYzJXbFVsZnBpY2JOa0RBRktxWnN5Mk5ZT2UtUUhadGhMdkI5UWpWOV9Ja082UGtRcHdWTjVMSkFGdGRjUFpRYmkyS0Iwd1VoMDdOem1MQXFWdE5ZTnR3V1huZjhPN0RXZTVyTHBqVnUyMkVJWTNlZDJiZkpmSUJpa2tHTGR3MnZzTDVvQzFHb1I0RVc3NEZVZ2l0amVxRDFUVjZTS1puZWhlLVFBa1g4UDhxV3llWTgyanNEd1VxZXE4Z3lVYVNPVkJUcXdZZVZy?oc=5",
      "also": [
-      "Salman On Maatrubhumi Failure: 'I'm The King' (Rediff.com)",
-      "Salman Khan opens up on ‘Maatrubhumi’ box-office failure: ‘Did not get appreciated’ (Telegraph India)",
-      "As Maatrubhumi struggles at Rs 33 cr, Chitrangda Singh addresses its failure: ‘Didn’t get the response’ (The Indian Express)"
+      "Maatrubhumi Box Office Collection Day 10 (Sacnilk)",
+      "Salman Khan On Maatrubhumi's Failure: 'Everyone Wrote Me Off, And They're Doing It Again' (iDiva)",
+      "Maatrubhumi box office collection day 12: No takers for Salman Khan film in second week as it manages only ₹52 lakhs (Hindustan Times)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Rediff.com, Telegraph India, The Indian Express"
-    },
-    {
-     "h": "Bigg Boss 20: Kaira Anu takes an indirect dig at Gullu and Kanika Mann’s bond; says, ‘If I wanted this dr",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOTGpmMF9VcURjMXZkdlp4X1pab29kdXY0LXVNLWVMakJRQXoydXpXM00zcFd6U1JFM0RYSXI0ZndEc2lGemo3NkhxRWdVd1p6UFFmVkRpMmNsWHVVLXpCd0htdEUxTVdiT3NOekRBMXRPcENnTXppdmZMUzlyYVI2NmZWLUtrbm1XMERKVkpiMGlzWnJ3MVlLNFUxMXNPSHZ0N0dIX1ZtMHpENGl4VGV5QWR4RHVydlhGcHVZZlZTMnFXd1Z3RWFQZ3ZidnFKaURHMkcwYTJaX1JRdTNoQ3ozMkxTWDBndFlGMXJ0R3dhdURNOG1hY25iTG1zRGN2aE9oOC1RUXdPUUQ5eUxXTV9Gd0FjWWZxRkZJc2NSLWd3RGljOXZOaHd6WWJER1hrajl6R0tUUNIBugJBVV95cUxPbTNaZlpRQ3lBZ1VtZXJSZTJNd2hEOGlNQnlxS3dKRW95VHB1YmNQTkQwUHZKRDNiR2NLMVdybkJTTEMtY1FvcVR0dGV6X29zRGs2bmEzS0JCanlDcXJCOUF3Q2VLbHA3RTNJMm9yRnk4MEJkaU8yTFlvWGZuMXRLaTEyM2t0M0xPX243TEhxa2dJeWIxdjFKS1YzMFQ5MS04U2dkZ0VFYmtQVVZqT19FRy15RGNWWlV6TUFkUVF1NjlKajZndHZPV1p1aFk5eWthR01KODlZaFNIalJUSDJuNGM1T0VRT0xSUXBmNXh3cFBONnVxNDRCX1pOMGlIRkN4TTNxc2NNSXlKcE9pNzNkVDN1ajVmRnJVaTdzbmdiYlJOZ0pTVXNtUGhuSHQyU1pGSFdBN3BMUm9JZw?oc=5",
-     "also": [
-      "Reality Star Kaira Addresses Online Harassment from Fans of Ex-Boyfriend and Bigg Boss 20 Contestant Gullu (Zoom TV)",
-      "If I Wanted Drama, Wouldve Gone To Bigg Boss: Gullus Ex Kaira Clarifies She Has Moved On After Netizens (Free Press Journal)",
-      "Bigg Boss 20: Gullu's Ex-GF Kaira LASHES OUT At His Fans; Makes Big Post-Breakup Revelation (Filmibeat)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by Filmibeat, Free Press Journal, Zoom TV"
-    },
-    {
-     "h": "Pushpak Vimaan: All you need to know about Netflix series starring Jaideep Ahlawat",
-     "src": "Lifestyle Asia Hong Kong",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ3lDTmRzeHhraUpYNk5oOGdVQTF3bDRxZFlyVTRSekgySVlFNmVTbkZMTWRZdlhWa0tVM092MWRRMkhWNzVhSG1iaFMwa1N0UG1naDgyT0tneE1xZWlGMmVVTnFycFNPdHJuak1PRmIyZkNsbXZZZWZpZGNLSUVBdHVxaDZUTDJ6aU5HYm1MU1NDWE1CRGQzQjE1WmtzMjc1MVdDTFRjb0RuUWNJajVuWEFIdW1WRVdMUUJ2aXlYZGxZeDU5Ry1nZUl3NHBXRUl4NHAxMUlvXzNZQ21iZG4xddIB5gFBVV95cUxPOWhxVy1mMWJOX0VCTkhnX0lfZGxIN3kwWEx0dUJISzNZTno3SXJ1STNQQTJwSktNd01Ec1Bsb3NpY1I3VnJESEVQTjNfRlJaNHdsYVZKVWNnZ3M1dkcyZ283YlhaeDNqb2o3OWJpakt4MHVyV29Kb3lWN3puZkZwZENGc2dNa2Jla1RWZzBmaFhtdVhDVEZaMVlyVXdpdHgxV0luMWVjZDJDYjhTY3RyV3FvTG9VTldJdURLd0xwR0hxOEpfUGFkTGQ3NTVmXzZEOUJsNTEwZ180Z3RvNC1WanRaUmswZw?oc=5",
-     "also": [
-      "‘Pushpak Vimaan’ release date: When and where to watch Sudip Sharma’s dark comedy (Telegraph India)",
-      "Pushpak Vimaan Teaser: Sudip Sharma Brings Jaideep Ahlawat, Barun Sobti, And Abhishek Banerjee Together For A Crime Comedy (NDTV)",
-      "'Pushpak Vimaan': Sudip Sharma Finds Humour In Criminal Chaos With New Netflix Series Teaser (Filme Shilmy)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by Filme Shilmy, NDTV, Telegraph India"
+     "hook": "Also covered by Hindustan Times, Sacnilk, iDiva"
     }
    ]
   },
@@ -394,111 +399,111 @@
    "color": "#a5711a",
    "cards": [
     {
-     "h": "Woods + Dangaran embeds Moccasin Flats house into rugged desert site",
+     "h": "Architecture and design groups ask New York state to support AI transparency",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/",
+     "url": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york/",
      "also": [],
-     "what": "Woods + Dangaran has completed a desert residence in Utah composed of low boxes connected by glazed bridges and set against a rocky red mesa. The post Woods + Dangaran embeds Moccasin Flats house into rugged desert site appeared first on Dezeen",
+     "what": "A group of organisations, including the American Institute of Graphic Arts and Architectural Workers United, have signed a petition asking New York governor Kathy Hochul to ratify a series of legislation regarding AI in the state. The post Architecture and…",
      "tag": "Design"
     },
     {
-     "h": "New material combinations show promise for flexible electronics, self-powered sensors",
-     "src": "Revoi.in",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFpLUlAtMUVRRWh2eUtwcDB6U2lkWE5fWVdNOWJNY05lWUozNmcwU3BDbkc0c3p4TjFVZFFoZUFLLVdWRkN5TldRalN1am5nNlBrRDZ6VHJGR2xSV2FnaFdEeEhDdEx2YWpvbVowNzFXZFE2NXI0Q2JvdGhzcUY3LW96Z0tfanlUWEhDQkEtUDB0LUNIMGZXM1h3X2R1WVRhZ1lic0ZzYUdnc3lSOVhr?oc=5",
+     "h": "Nanya New Material Tech To Invest In Copper Clad Laminate Project",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdG11MGZXdTVnX05NdDZoVGYteUFpLTZvLUZSei1fMlpMNUlhSkg3ekI5UnlHTFUyLVBwN3BPWC15cllaWGJUVTFGU2VZbXdub0JYems0a2NOWDZOZTJZeWt2TFJqOFBBVDRId0xtNE5Fc25lcDZqZ0FzVzRub0JQdURpQUMyTWd2VHhkUzh4cnZacE5Oc3kxVnBMOTl4RzVoREdsWVNPQl9XM241Zmd6ZW1faE5oOHFMdThicXN2azIxQ3pBZFdSTGk2THJ3bzR4?oc=5",
      "also": [],
      "tag": "Materials"
     },
     {
-     "h": "PES Architects uses a palette of copper and spruce for concert hall in Finland",
+     "h": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+     "url": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper/",
      "also": [],
-     "what": "Finnish studio PES Architects has completed Music Centre Fuuga in Turku, contrasting a dark, copper-clad exterior with a bright concert hall lined in pale spruce. The post PES Architects uses a palette of copper and spruce for concert hall in Finland appeared…",
+     "what": "Architecture studio Pelli Clarke & Partners has completed The 74, a residential skyscraper in Manhattan's Upper East Side with a terracotta rainscreen facade that expands as it rises to match the city's differing urban scales. The post Pelli Clarke & Partners…",
      "tag": "Design"
     },
     {
-     "h": "Who is Kim Mupangilaï? Meet the designer Faye Toogood says will shape the next 20 years",
+     "h": "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/14/kim-mupangilai-faye-toogood-20x20-interview-series/",
+     "url": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration/",
      "also": [],
-     "what": "Faye Toogood helped usher in the idea that personal storytelling had a place in design. Now, she's picked Kim Mupangilaï to carry the torch. The post Who is Kim Mupangilaï? Meet the designer Faye Toogood says will shape the next 20 years appeared first on…",
+     "what": "German studio The Love Triangle has overhauled Dubai's Al Fahidi Fort museum, the city's oldest standing building, adding subterranean galleries crowned with a pool of water. The post Dubai's oldest standing building reopens after \"almost invisible\"…",
      "tag": "Design"
     },
     {
-     "h": "The best architecture of 2026",
+     "h": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review/",
+     "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview/",
      "also": [],
-     "what": "It's time for Dezeen's annual look back at the year in design and architecture. To kick off our review of 2026, here the editorial team picks their favourite building completed in the last 12 months. The post The best architecture of 2026 appeared first on…",
+     "what": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the recently opened Apple Music Hall in Battersea Power Station. The post \"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in…",
      "tag": "Design"
     },
     {
      "tag": "Design 101",
-     "h": "Flat design vs skeuomorphism",
+     "h": "Affordance",
      "hook": "Today's design idea, in a minute.",
-     "what": "Skeuomorphism imitates real materials (leather, paper); flat design drops the textures for simple shapes and colour.",
-     "why": "Where to spot it: Old phone apps had wood and leather; today's icons are flat.",
+     "what": "A design clue that shows how something is used, like a button that looks pressable or a handle that says 'pull'.",
+     "why": "Where to spot it: Notice doors with a flat plate (push) versus a handle (pull).",
      "src": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Skeuomorph"
+     "url": "https://en.wikipedia.org/wiki/Affordance"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Fill the gap: “Kabhi Khushi Kabhie Gham's Grand _____ Mansion Exists In Real Life, And It's In The UK”",
+   "q": "Fill the gap: “OpenAI’s _____ brings voice control to Mac apps”",
    "o": [
-    "Raichand",
-    "Moccasin",
-    "Maatrubhumi",
-    "Nifty"
+    "Shower",
+    "Skydive",
+    "Chinnaswamy?",
+    "Clarke"
+   ],
+   "a": 1,
+   "why": "The full headline: OpenAI’s Skydive brings voice control to Mac apps (The Rundown AI)."
+  },
+  {
+   "q": "Fill the gap: “SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of _____ Sapta Nidhi?”",
+   "o": [
+    "India’s",
+    "Ingredient",
+    "Meteor",
+    "Over"
    ],
    "a": 0,
-   "why": "The full headline: Kabhi Khushi Kabhie Gham's Grand Raichand Mansion Exists In Real Life, And It's In The UK (NDTV)."
+   "why": "The full headline: SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? (CNBC TV18)."
   },
   {
-   "q": "Fill the gap: “Woods + _____ embeds Moccasin Flats house into rugged desert site”",
+   "q": "Fill the gap: “Shah Rukh Khan Unveils _____ Trailer for ‘King’”",
    "o": [
-    "Cops",
-    "Sudharsan",
-    "Dangaran",
-    "Kanika"
+    "Gang",
+    "OEMs",
+    "Action-Packed",
+    "Praise"
    ],
    "a": 2,
-   "why": "The full headline: Woods + Dangaran embeds Moccasin Flats house into rugged desert site (Dezeen)."
+   "why": "The full headline: Shah Rukh Khan Unveils Action-Packed Trailer for ‘King’ (Variety)."
   },
   {
-   "q": "Fill the gap: “Microsoft outage hits _____ IndiGo, disrupting hundreds of flights”",
+   "q": "Fill the gap: “Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of _____, call records of officials”",
    "o": [
-    "Trailer",
-    "Saturday",
-    "India's",
-    "Display"
+    "SpiceJet",
+    "Chinnaswamy?",
+    "Prices",
+    "WhatsApp"
+   ],
+   "a": 3,
+   "why": "The full headline: Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials (Bar and Bench)."
+  },
+  {
+   "q": "Fill the gap: “Hockey on notice for 2032 _____ Olympics, cricket could be included”",
+   "o": [
+    "Music",
+    "Talk",
+    "Brisbane",
+    "Select"
    ],
    "a": 2,
-   "why": "The full headline: Microsoft outage hits India's IndiGo, disrupting hundreds of flights (Reuters)."
-  },
-  {
-   "q": "Fill the gap: “Samsung’s _____ Display could get 40% brighter on the Galaxy S27 Ultra”",
-   "o": [
-    "Kabhi",
-    "Privacy",
-    "Sooryavanshi",
-    "Pushpak"
-   ],
-   "a": 1,
-   "why": "The full headline: Samsung’s Privacy Display could get 40% brighter on the Galaxy S27 Ultra (Android Authority)."
-  },
-  {
-   "q": "Fill the gap: “Tensions over _____ war dominate opening of Trump's G20 summit”",
-   "o": [
-    "Answer",
-    "Ukraine",
-    "Wordle",
-    "Rukh"
-   ],
-   "a": 1,
-   "why": "The full headline: Tensions over Ukraine war dominate opening of Trump's G20 summit (Reuters)."
+   "why": "The full headline: Hockey on notice for 2032 Brisbane Olympics, cricket could be included (India Today)."
   }
  ]
 }
