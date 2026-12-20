@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "suits": [
   {
    "id": "india",
@@ -7,64 +7,64 @@
    "color": "#d9622b",
    "cards": [
     {
-     "h": "Hopes fade for survivors of India coal mine blast with 42 dead",
+     "h": "Army divers join India coal mine rescue, scant hope of survivors a week on",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
      "also": [
-      "Seven days after Bengal's Chinakuri blast, hopes of finding survivors fade; 34 of 42 bodies recovered (Telegraph India)",
-      "West Bengal mine explosion LIVE: Search continues for trapped miners, major areas of mine covered, says ECL (The Hindu)",
-      "At Asansol mine blast site, a group of young volunteers is feeding families through grief (ThePrint)"
+      "Man Arrested For Smashing CCTV After Asansol Mine Blast, 35 Bodies Recovered (NDTV)",
+      "West Bengal mine explosion LIVE: One more body recovered; 35 of 42 bodies brought to surface so far (The Hindu)",
+      "Battling gas and heat in death pit: Odds before 300 rescuers at blast-hit Chinakuri mine (Telegraph India)"
      ],
      "tag": "India",
-     "hook": "Also covered by Telegraph India, The Hindu, ThePrint"
+     "hook": "Also covered by NDTV, Telegraph India, The Hindu"
     },
     {
-     "h": "Will detect, deport every infiltrator from country, delete their names from voter lists: Amit Shah",
+     "h": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYm02dUZFUkdISGZITmxVXzcyajBpbDA3WWpsNmw4Mlo0OFdjZzRtOU54ek1WR2JUT3QtaFdsb09hZ05qcFB6aXJHWVZmdVlhWjdkd3dNcjJ3dWF6X19hRWg3MlBpWUFybU1ienVHaWo3YUNFbHlMQTlRdzViejNUbmh0NmVBQ1l0TllMOTI2MEtySlNaTU9ya2ttUEVFR25LMm5NRGlZY1dpbVdhZVIwd0FfbmNLbEp6MVBBQkxYaGt5R29iRjBIbGFPbGpGLW50aUl6UGZyc0NsYmlKQWZDb1ZTVTB0YjVZOXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn?oc=5",
      "also": [
-      "World now knows not to touch India's borders: Amit Shah draws US, Israel parallel (India Today)",
-      "Security, sovereignty essential for India’s progress and ability to contribute to global good: Shah (ThePrint)",
-      "'2014-26 golden chapter in India’s history’: Shah at World Hindu Congress (The New Indian Express)"
+      "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim (NDTV)",
+      "Pakistan calls BSF border firing 'unprovoked', disputes India's account of intruder's killing (Telegraph India)",
+      "‘He crossed over, opened fire’: BSF hits back at Pakistan over border killing (The Indian Express)"
      ],
      "tag": "India",
-     "hook": "Also covered by India Today, The New Indian Express, ThePrint"
+     "hook": "Also covered by NDTV, Telegraph India, The Indian Express"
     },
     {
-     "h": "Girl, 9, Dies After Neighbour Strikes Her Head On Ground In Gurugram",
+     "h": "Shots Fired At Delhi Fashion Designer's Home, US-Based Gangster Claims Responsibility",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYU1XSk5KRk1GcEpfOEVWdTgyOFlPcGhlaVB6ZEFOTFdWQ3dRaU9GcWZfdlpRTU9rSnBLaklIdmdkUlpEakxHMzlzUFc2ZXI5RVV2MDRsVlR2V3hlMXZULW5reEdpcUlGbWNkaWU2X285M09wOHdRZzRkdGtnMkZ4NklkX2RabUFRcnF3UXVTUnV4Wl9kcDZXYnoxVU45cjNIaU1LV0tTMjliMUE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRFgxOFFoLVoxNGpESkZiekdJTDVfVjBRVkhDRy1QdlpzWTlyc20zeEQ4TmJmQW9RQUtBdjNualVBTWRFMS1WcGNMc1NjVmhCT3FGMHlBclJHZ1FSRER2MjNDWjRFNHFmdTdIREQyeGNZdEtsdnlhZ0VySnBqeDRlNzMwajZNRFdTNUVidFRPV2hINXlQVktSak1nZWFITXdUQXZmX2ZMWEFnNU9HV0NTMGpXUU1DczNhem9xdjM4dm1fUWNMeGhpSmtIQlE3V3d5RTA4UU94VDI0M0ppM1VCODM5WUkwakd5MXAwNDZHaXFGeVNWcElpMUFsUEh4VklwUlE?oc=5",
      "also": [
-      "Gurgaon man slams 9-year-old girl headfirst onto road during walk with mother, child dies of injuries (The Times of India)",
-      "Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested (The Hindu)",
-      "Gurugram horror: 9-year-old dies after man snatches her from mother's hand, slams her head on road (Hindustan Times)"
+      "Firing outside businessman’s house in west Delhi, no injuries (ThePrint)",
+      "Shots fired at fashion designer Mayank Chawla's home (Inshorts)",
+      "Punjabi Bagh firing: Shots fired outside Delhi designer's home, wanted gangster claims responsibility (India Today)"
      ],
      "tag": "India",
-     "hook": "Also covered by Hindustan Times, The Hindu, The Times of India"
+     "hook": "Also covered by India Today, Inshorts, ThePrint"
     },
     {
-     "h": "Indian, Mauritius seize 360kg of drugs worth Rs 500cr at sea, 9 Pak & Iranian nationals caught; PM Ramgoo",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdkwxUlhFcVJSdDQxYmRLNzdiUHZkRzRDUW5pamdjVnFUNUs5ZVVGSVpMM0NBSTZUMXBSX0czZ0U5YjVIVW96QzBlVzdUTEprZ2l4WE81Y2l4V0VyUlgwQTJrY0lGN0VmaXByeWlLUGJBeHVyeVpiYjNUZDFCM3d2UGYzOExNYS00X1VhRWVtaHZsaWxEOExFUDBpX0xXNGJ4SFpOR09DYk1vWjlBbFAtenpGbnZUd08xeFdNOXRMX25VOUdRRVBNR1pmbDU1UzJXdTlBX1ByNlB6WU42OUVCTVVqeW1JSXhLZFFkQnp4eGNkZktnVUFpSEZPeVYzZkI5MVJtQmRyYlVpRDVteHMxaGlKUmp1LWJSeHd2SXI1Yw?oc=5",
+     "h": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+     "src": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
      "also": [
-      "India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat (NDTV)",
-      "Indian Navy, Mauritius Coast Guard seize drugs worth ₹540 crore in joint operation (The Hindu)",
-      "4 Pakistanis, 5 Iranians detained: How Indian Navy seized 360 kg of crystal meth worth Rs 1,050 cr in India... (Firstpost)"
+      "Bangladesh steps up security as fresh clashes kill five, injure 60 amid Hasina's return bid (Telegraph India)",
+      "Gopalganj Clashes: 7 die in clashes between Awami supporters & security personnel (The Times of India)",
+      "5 Killed In Clashes Between Sheikh Hasina Supporters, Bangladesh Security Forces (NDTV)"
      ],
      "tag": "India",
-     "hook": "Also covered by Firstpost, NDTV, The Hindu"
+     "hook": "Also covered by NDTV, Telegraph India, The Times of India"
     },
     {
-     "h": "Centre calls all-party meeting on December 20 ahead of Winter Parliament Session",
-     "src": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmQ2UGt5T1V1RW5VMGRtWWdqc29pRmpuX2xGQ3ltOE90N2w4alNiN0ZXRGFvUC1BRFdqTWx2ejdwaXVpS2x0anBoR012TEpobWZZNl9CNjlFa1AwX3RmMjBlVzZaaEEzQllmRURGYW80YmpZNDdDaS13R3lOQU95bzhQWjNNV3RDWE9Tc2FaeVBuZTQ5QXRCWS11Qy0yTlczdkY3MWZDck83MFV3M2JNckpCRHRuSHZieXZOTEcxQlBwY0E0Z3RhNDhJMA?oc=5",
+     "h": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
+     "src": "Live Law",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVVOU0xLUDV3UlliTVFJZVlXeEdZU2Q4bVYta1EzcWNnZnNkSVhmWU9RLVRSaUprWndmcHBRYk1lb05xTlRHMWdmbFpyTnBfSVRtR3ZJTE9lYnJuWGlJdUEyb3h1TEJVZHJiTXdCTml4U01ydlRnNGR3bjJQSnJjZUk4S2Z5U2NqcjIzMDZyenNvMEtlS1lpWmN0cnFXRkdybkZmX2dndXlTcjdEQXVERkZQRE1sLTg5aEdXNXIxTmR4bEtLYXR0V19Rb2FzRFhC0gHWAUFVX3lxTE5zSklJYzBjNGE0SnBIWDNnSFNWZEZ5SWVHb2FKcXQyN3B1TWtfN0JGVU5UYVlSd1RacFV2eEJWdTJmNGt6MkpPV3MyZ29SSEthU3dTTEZHall6ZXdNbF94c3Y2MUowYmFYeERELVNFajNoTlJIODNENjNqM25nNXFPVkZHSGQxLVBFWHk2cEJTUXBUX1l4UnJVel9ITjJjaTNUYUdmX0U1aUktcDQwR2xZcEo1aGswYkNKLVU5TTlObVBLbVVIUUV6TXhCeWREb18yNlJyUmc?oc=5",
      "also": [
-      "All-party meeting on Dec. 20 ahead of winter session of Parliament (The Hindu)",
-      "Govt to introduce Bill to align PSU banks' governance with modern global standards (cfo.economictimes.indiatimes.com)",
-      "Centre to introduce 3 GST amendment Bills to implement Council decisions (Business Standard)"
+      "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia (The Hindu)",
+      "What's In FIR On Sonia Gandhi: 'Serial No. 388 On A 1980 Voter Roll', And A Forgery Charge (NDTV)",
+      "Sonia Gandhi booked over alleged voter registration before acquiring citizenship (The News Minute)"
      ],
      "tag": "India",
-     "hook": "Also covered by Business Standard, The Hindu, cfo.economictimes.indiatimes.com"
+     "hook": "Also covered by NDTV, The Hindu, The News Minute"
     }
    ]
   },
@@ -74,64 +74,59 @@
    "color": "#2c5fc9",
    "cards": [
     {
-     "h": "US targets India-based firms in major Iran oil sanctions sweep across seven countries",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV?oc=5",
+     "h": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUDZDYjUzQk5LWDVqQmJkTmF3NGJVWlhGd0dXTFpkRzF2cDhOR1cwQ1hqdmQ4WHlCb3JUNWpMa19BaGxnRHRzQWJxRHhzQjZiVjlQeXU1UHJoREZTY3NXbGFMZm1aT0paTG5GcjJkcVZRQVBTMXlTZHNaeGRxYlB6WlVkNlMwaGZqZnBWVjc3bGk1a2tVcTJOUzVzTlZpbC1TLUJIdzBzNGVsZ3VDMUNHR0JzVDAwVDQtZWhhYllLaG43Mm5FdkpQRG0tQU9Kcm4wVWtUNVJKSzZVNjhQU1NKMjJ1VVNSOVE3b2fSAfABQVVfeXFMT24ybFRxVWNIeW0tMFZndERYVE5qZ1Y4amVFQVR5S1lTUjhuQ3B2M2s5ZUQyNENQekpaelZhNUNfMGtWYjd1b2pmcWx4TTR0RUdxeEtoemp4aDhGUGlYOVFkdnpQZF93UE5IYzRzejUzbUtFNldlRWpsb0FDUGNvRzZSdmZsejNLZ2huTndNZTZKLWUxeW1tSXNteU9iVTE3dUF1dHhfTGpJSllNNms2Z1F0SkJMcU1jSkV1dkZZT0xMZnRDYXRNUlpVLUxMdi0zbG5wY0VveWt2dVUybGpON2puTm1JekI2dVl4SFlMWjd5?oc=5",
      "also": [
-      "Two Indian companies, their three officials target of U.S. Iran-related sanctions (The Hindu)",
-      "US sanctions two Indian firms, three executives over Iran oil trade (Rediff.com)",
-      "US sanctions two Indian firms, three executives in fresh crackdown on Iran’s petrochemical trade (The Statesman)"
+      "Dozens injured as Israel anti-government protests turn violent (BBC)",
+      "Israel former PM Netanyahu urges supporters to keep demonstrating until they bring down Eisenkot's government (Telegraph India)",
+      "Violence in Tel Aviv during anti-govt protests; 29 cops hurt, 20 detained (Rediff.com)"
      ],
      "tag": "World",
-     "hook": "Also covered by Rediff.com, The Hindu, The Statesman"
+     "hook": "Also covered by BBC, Rediff.com, Telegraph India"
     },
     {
-     "h": "Luigi Mangione Sentenced To 35 Years In Jail For Killing Health Insurance CEO",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTBTY0prcFlTcmJvMWkwS1ZzUFBXeV9STzRicGI0clZXanlQOG5FbEhTY2c3eVhVSDMxZF9rNTRXNXhTdTRoczVKeFVRdzVRTmpfeVJnWngyMVFUdFFuWHRKcnNnSHE0VVV6TzZnMXJqWVRGSEZhYlNqNzYxenM1QVVsQ0g4ZXMwM0lJV09BcmpRYnhKZkVyZlV5ZUNqcjN1TGRic1ZTNlhYODZCZ2NzblBvOUdjdi1KSkE?oc=5",
-     "also": [
-      "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (BBC)",
-      "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson (The Hindu)",
-      "Brian Thompson's son writes emotional letter to judge ahead of Luigi Mangione sentencing: ‘I think of my dad every day’ (The Times of India)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by BBC, The Hindu, The Times of India"
+     "h": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQ1A5YTh3cDltczBmX2ZibVlIYzZkNXB5Vzc2bUdFNkVDTkY5R1Nsem5VUk5vdGVWMGhLQ2lSZ2x1dloybERPelBMSDdRb1F5Q1NTQTh4Ti1wV3BYdmpuaVVZVEhYaEFOWlNVR083SXlnSF9TenhB0gF8QVVfeXFMT19jencxUGlVSDV4TXJ3anN2R0k0ZzdUOWZTS1NXa1V6QzN2N09ULWhpSTNvMmtiVi1JNi05QmQ4REFCLU1ZLTBuajNFWjZXLVloMWtub0psWFhIbThtSTZDMGNOWlpmQkwwemZ4OEdSaU50Z0ZaT1RtY1NUVQ?oc=5",
+     "also": [],
+     "tag": "World"
     },
     {
-     "h": "'Pay for your own military': Trump threatens South Korea troop pullout, says to meet Kim in 2027",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGx6S2dVdUpiZVkycXQ0aDlYMFo5eG1hM1phdWZXa1pZREJQZkxTRXJRUVNZU3AzVXhMVkxhVW9TYWpYRXdKQUJ6c284MGR5VDdUTXpuTENtc0VuU1Q2eU9vbV93eXduNTZ5SWh0NHVEWXpHdTFPTzJ1d2RqRTd3UDVGd0dkVjM5NGI1Q2J2cE5fdDg3SVI0Y3ppR29EcEJYMGo5NnFkeUxMZldFZG9Makx6Z29HYkxEXzVmZTBMOFZIb1RMTml5WkV3WGozdGZXX0pWVGZfdnNaZU5NdG8yLU0wOWJTTVVGNFBPeUx4anRvS3RLaEE?oc=5",
+     "h": "U.S. approves $6 billion in arms sales to Israel",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlpocFhuNHE5SkYyMzlLdk5VeDBxVVhUTVpZcy1PLVFyNEE5eDdyeU9XdUtwMUtaOENuUjlsaThObGxLTU5nTDhwdXV1Tjd4QUh5dGw1SGtrOTc0NWlpRF9aVy1reEFDNGRQRGNhMWRqVllzZWUxRWJJMnpTTlF0ajZZc0RXRmpWR3ZsOHdNVVRPR3hPY3BLV1U0MzZOVU5TaVo2TjdBSWtVMHpSTDdPVVBYdFlPMk11VUNNdFE1TWIyS3V0MHJFYUhGa0JLQdIB1AFBVV95cUxQX0prTTFGX2k4QmxuZU5QNEJjT0RaTDZVVzV6OVlhbmlZN3NwbGVkUjE2VUNuRUM3SUpZdDhaX04xU3E4RDFqa28yZTVLNVp1YUlCMmpCRk5rWWpLQmNjbGZuR1h1SWM1Z255MjNsRHlBeDFJczJpVVJjcXpSYXJhLUlYc2t1UW82YVRKX2pMcjRNV2ZjRjlRVGxUWEhhR3JlaFpqNkpaM1ZNeGIxR0tKZm5YZEtFY0JPNWVmY2JpMzZwSHhGVm91cWhoZFdkUlpJVXhhcQ?oc=5",
      "also": [
-      "Trump tells South Korean president US troops will be pulled unless trade deficit reduced (The Guardian)",
-      "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade (The Hindu)",
-      "Trump says a meeting with North Korean leader will be scheduled next year (ThePrint)"
+      "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel (BBC)",
+      "Proposed $7bn US weapons deal for Israel: What we know (Al Jazeera)",
+      "Trump administration moves to send Israel nearly $7 billion in arms, officials say (Reuters)"
      ],
      "tag": "World",
-     "hook": "Also covered by The Guardian, The Hindu, ThePrint"
+     "hook": "Also covered by Al Jazeera, BBC, Reuters"
     },
     {
-     "h": "US planning possible military operation in Cuba, high-level meeting held: Report",
-     "src": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMlI1UzBUZU56NmpMYndET3ZzdjB6X3lJdElYQkRZa05xcmVpaHBSM3lXbUFpVmwxams4Uk83MUVteWl1ME9tRVY5cWluc0RNbDFSejYyczA1am9pZnVhRXhPTnlaVXlOMTQwcDk1WWE4MTllMDR1aFN5UlUtRzQ5SkluZU0zcXduWDBmdFU3c0hoRG4yM21qMjh5QkJ6akN5RHVpaEJhVmE3X2FvM2tLaGk1a1pnM0dXSmlNYmJpYjh3eG13ZEFxT2xId1JpV2V0QVYyTjVB0gHbAUFVX3lxTE1CYW5tVEg3UHhza3hNSWJNd0lLTGZHNjlJYm9kMk5BaDZrWm9xdi1oelgyZHhNS2hmTXBzRWdxZFMycmR0R3lCRFhScWdGb28wakxpT1NiOU1zY2YtNW1hU2k0dExHWHBnQnUyRS1RTGY5bWFTRXB5bDQ2V2VjYmZVdGFBVnV5RUROSG5JNlRMZkZrZGRnZUxaakR1cEJzeWhNVkJlakNlYUJvemxkYXZmSUNhREZBWVhTS19PQjkya1p4eGZ6WEhpb2ZRdVJXb1hWZFBULUpnRGdtSQ?oc=5",
+     "h": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League",
+     "src": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVGxqb09jbWUxcDBRaFV2OTJmVFNxbER2ZldHU2xxZ1ZiVy1zVEJEb3FjMVVfOXcxZllvQ1ZFaHhPRXNVcGtrYjctVzFDRVBDQmRFUHlUa0xNWV9aNGt0eWFLM1ljTDhPRU83dXVGR244UHdZVkVsbkowZzdYWFMyY3p2eDN3QUdVcjR3TUVfQm5oaXhBdmNrWG1QS19CS1I3V1V3d0tyNmM0VlA1NkFWVmJITUhycW1lMVRIcVo1QnpuendXN05hdkVBUEoxcm9DUnpCbEhsaW15Tk5mRlVZ0gHkAUFVX3lxTFBoNzdTVC11SzZfVVptZHByZUs1UlBTNTE4TVYxeDFWVnF3dmR1YVIwOWRlQW1NVFluWmNIeFJMdnA2a19malhFUzQ4c2FFSnpnTndoVC05b21XbjRwSWw0M1RJREJzS0ZZVmdhRXpEUWxCdUFHcjlOSTcxYVFuc3o2WWpEOHdLVlFXUWFYWkZmSkpSal95UzQ1c05lUkxaaGVTSjI2TUJXOEFuT1hnblBFZXJ5OXY0dVNua3Z4RThQeUNQOGk0RlBRQmhDTk1NVzY1bDJoMVVJaW9PSVNYd1dZQnZVdQ?oc=5",
      "also": [
-      "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana (WSJ)",
-      "‘Something very dramatic and positive will happen in Cuba’: Trump (The Hindu)",
-      "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report (NDTV)"
+      "Bangladesh Arrests 4 For Spying, 1 Linked To Sheikh Hasina's Party (NDTV)",
+      "Alleged foreign links draw scrutiny amid recent sabotage incidents (Dhaka Tribune)",
+      "Bangladesh detains four over ‘foreign intel’ links, ‘anti-state activities’ (ThePrint)"
      ],
      "tag": "World",
-     "hook": "Also covered by NDTV, The Hindu, WSJ"
+     "hook": "Also covered by Dhaka Tribune, NDTV, ThePrint"
     },
     {
-     "h": "US-Iran War : Iran’s IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz",
-     "src": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd3JWd0xGZEJTZVNqdzFFS2lyM1hWeHU0UkN6S1RWTGMzWjB5MDBtUDBZc0pHd2JKX3g5NzV0SnBXbTljWnJic09VazVkVU5GWHlydVZ0Rl9SQktUTzh3ZlhnWWQwSFJVYUNaY0xFLUJXWUQwT1N4OGhFN2UtM0VYNkluSkkydDdjOEpBU2RvVmFwejJzNkwxZ01KMUtqVllRYl9MZFd1dktwOFQ4VmtEbkdHYlhzRVA0UUt5UTB1VmZfd0l4TEdURnpMNllPbkE5OFc1dDF1N1VDeTFDSnVQaXZycjJQUHZKaWtKaHJqc2TSAfcBQVVfeXFMTWRXdjRYYmhxam84d1IxdExqc0l0Vkk3NUduNGpVXzctSVJ1RjFSeWUtVllKbnR5UTFmaTk0OTBUNW9aQ3cxc2hQUllza01oYUJ2RXJTNC0yUlF3VXZSVFZRbldTSEVESmY2Y0lRQ1NvQjVzSEszUU5VNHdEVjBFWnlEUDQ3UmNUcGtHNUlPdkU1NVZ4M0tCMXFpQndaT25VTzBKWm5nZU9nNDU5N2RaekN4dnZkbWUwM1E1dUtocl9uRlNPSmZFeHhmU3NBTzNGS2ltNzhvM1lLLWc4NzZqSUc3bEFJYjJ1UnowZjhOcDNoME5zRVlhSQ?oc=5",
+     "h": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+     "src": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9IRUZ4UWY4bXktSG5EaG9YWFdfUUJjcDJJNml0Z3RQREhqY0ZONmRDazhvY1RuRWtGZ1R6Q09NR3hoemtYRzZ4aWhBbjFUaXM5QW9nWWR5VFluanVNT24xYVczX19jSzZ0U3VIRHVHRWdwWXdPZkRnWHhBeE1NcFFYLTBRclQzbGc2akRoa0kzbVg5YkZaWXEwZXR4TXlEWFBXZNIBqgFBVV95cUxQNjNBakpWMnJDdHFXdWRsaHdnSXdEZGNxMnVxaE1UM183VmtHWXNzWG1qdlNTdUdQNllqdnlUdDc4Tm5VNXRGT09TRjVxSlZCMHFsN2E5MmVLSHZTYm5RZmd6VnlWTmZ4ZVFFb2JkWGNYNVY4VzlJTWlrc3pWZ1hJZkFUbTdHa2R2Nm5HdU1xN1JaRnlGbjB3UUFqUmhyWEQ0d0w4S2lNd3JUZw?oc=5",
      "also": [
-      "Singapore-flagged oil tanker targeted in Strait of Hormuz; all 15 Indian seafarers safe (The Hindu)",
-      "Iran says 4 oil tankers catch fire near Strait of Hormuz, US drone destroyed (CGTN)",
-      "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase (ThePrint)"
+      "Israeli forces kill 11 in Gaza, winter cold-related death toll increases (The Hindu)",
+      "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire (Al Arabiya English)",
+      "Eisenkot said planning to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza (The Times of Israel)"
      ],
      "tag": "World",
-     "hook": "Also covered by CGTN, The Hindu, ThePrint"
+     "hook": "Also covered by Al Arabiya English, The Hindu, The Times of Israel"
     }
    ]
   },
@@ -141,64 +136,64 @@
    "color": "#b8336a",
    "cards": [
     {
-     "h": "Govt. to bring Bill to raise FDI limit in public sector banks",
+     "h": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWE9PR1BseGpaaWdOMFI3aVgzb1VhVWlNdUdXcE01ZkdPTE1jQlpsVTJCZkg5OHhyeDFNcWFrLVBjZnhGUjFuOU9qaWlSZWtRMWFMOTRuVTA1X0FqenIxOGI1eUZocGRWWGR5bWNQVkk0SHF0dmJtczFNSlhMa0lmLWVCWWJRZWQtZmFkQXFaZTlqU1h4dmRzVHBhUlZ6T3pWZ1dWUnAyN29RYmYtM25sQ05iR3JmZExfY1hKdXhzY9IBxgFBVV95cUxNcmxuSUFTRjlpOEJ0Ym5sQ05PdHF4NjJGbWNSOGVMUTR6Q0p3cEMzUmhMbXh5NWd3U1ROU2g4RFEzZkp0VTQ2ZVZrWHU2VlNyTjVmZDY1S01HTklWc1F1S2xZN0tLaVd6SmZGZHh6TDhoX2FYYlJVSkpmelRyeWcxZldYN3FCc3RUUkktSGNQNGhlV2xZVnlhNVJQNTEwQ3FMZmZBczVnUEJqSkF6MFFSTUwyLWJkTzdEXzR5aE5rZnl6d0dkN3c?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVUJKWE8zTmp1M2gtMXg3YVhjczJ1UVY5QVJZV09mSWNqVHlNNWt2aVd5bVM0bWkxblFjei10OGxpcWNxaUZjb3U4cUVUVk1xZWVvZjNYcjNwZVFRT0MwRHU5RzdnaXpwUlNvdS1qeEpJWDJ1cnFxQUR6UWpTRzY0RjBQNUVkaXZySlJ1N2J5WUhfSXZCQUtLdTFPdU5PNEtNcjdDNW5hTzlUYUE2c1NoUThqbTlTQXZKaTVrZzdfWHBneEljRWpVRXFIQy1QUkQ0NVNRZ2J1eHlBZk5LdmwySmJ4LVB5ODVaZ2hGM0plMNIB9gFBVV95cUxNUGFPd1lUWnM1TEhId1pYbGc1dGVHYy00Y1BWRzMyWHY3QnZ1WUN0WWdhZXkySEVKV1NORXZwdVBHSFdROWVpMFZzS0twcG90bGxGbU0xT2lld3RHeDRiVTJWWXRSTXBHMDYtSHBacDRZN1p5VTVZSENOWE9VWTdDaWozLUFBN016VkVFcmIwRTJwYVJiRnJwWVNKN0hOdXEyRnZZQk8wUWtPeFFjZ3JGbGs1S0wzNUQ2b2dMS19CaGd3X2tZM05SVWpEYVdiWXItbXBPeDNhaEFpdGpqQTN6SUhkT3JXN09NLVVoVGx5N2djaFdKQ0E?oc=5",
      "also": [
-      "BFSI stocks this week: PSU banks swing on farm distress, FDI reform; NBFCs and FinTechs trade mixed (bfsi.economictimes.indiatimes.com)",
-      "Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors (BusinessLine)",
-      "Banking reforms bill a 'prelude to privatisation’: Congress vows to fight ‘tooth and nail’ (Telegraph India)"
+      "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked (The Indian Express)",
+      "Bank of Maharashtra cyber fraud: BCCI, Maharashtra accounts lose ₹92 crore; key lessons for bank customers explained (Livemint)",
+      "Bank of India suspends Kenya mobile app after unauthorised access attempt (ETLegalWorld)"
      ],
      "tag": "Business",
-     "hook": "Also covered by BusinessLine, Telegraph India, bfsi.economictimes.indiatimes.com"
+     "hook": "Also covered by ETLegalWorld, Livemint, The Indian Express"
     },
     {
-     "h": "Bitcoin investors face over $400 billion in paper losses as crypto selloff deepens",
-     "src": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUl9Kc1J3VjRCYlVhTERQWWY3Z1lHek02X0NuMW84alo4c3JsQkxnbUNQR2VOd0RDTWREVnhQQ2RSY2htamVWa0dJZUU4aUdqdDUyb3o3dDdpWl9iX2RlOXJrakNzb3BfLU4yTmdkTUVGUU9GVGRsU2hpZlZRd0hzSVNrUDVjMDdIaDlCTEloenJpNkhjMU9NM0loSXdhd0xINURaN0RWYW9XWDFsNFZYUDNhekJya2F0U0JaSFJKV19abVZveWFTQTFRS2dvUWFrNWZPbtIB2gFBVV95cUxOWUVmeDlIMkRnUzBndDZFRWZTQXQ0NDhRdlk1Y292Z3l3YUQ1QXpsYkdSaGxTTmNCQzB4dDd3Vi0zTHRBcldIeVFGVFp2QjJtVHlnWnAxNGw5cVl5TWIwYkpaWTZzWTVBNDJ2cTJDV2k1M19FYWxjRFJtVTh5VTRMdzN6TjVFNlJtQkpVY0xDTnc4M3NKMlBMTVJQbEl4ZDVZai1QTE82ZXd3YVlQU3hVRnRkSUdzNVVaTHlmWkI3alFtc1pscmQ4V2hLNG13Z2lUbTFKOUpkV0VQZw?oc=5",
+     "h": "IndiGo board approves agreements with CFM for 1,000+ LEAP-1A engines, dedicated MRO facility",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPN21MQlQyZlRxZWRPVU9KNkFtM3NNaE8xQ2V5bG12R2RkT2F6cFpreVBsdF9TbUlfNlpSa01nR2dSUHd3aVZYU0ZzYXVGWjI2N0tRdTl1SjRQbTBzVDliRGhDWTY0ZFNjYWFVNFo1cnJicExZWWM5UzRWXzR4OVdhMmtmVFJCN2ROdDZKaHJhU0xOd3dXX1phdFZYb2htaS1EbDkxYy10R2FXNTZQaHBpQmVfNFdtMXExcVU1cWxPdlU5bnB2LUdTWVo3OHFucWtjQ3c2dkttT2ZucWRzNEl3UmJGWTJ6OHNfWDhZZDVybTUydTMtUlBlbU5DWF92YlhuYnJWZ0p0N01SR0puamJQYmVuRV84Z9IBmwJBVV95cUxNVVpUdjA4V0FORUtIMFNTSWNBRDRHNGhpdXlFcGR5ZHFvcjJOc3JOY3NrNnJVQ2ZXWHhrblQ0Nm9sSGNRMXV2ZjBpTkVDWjZFRGVPSWV5a2hCbm50QUpYSEpTYnl3UWtuMUVtdzNNODRtQVBpS1QzZlZ2UXVZd0dEX3dJUnBzVEZZUnFWZkRWb04tMl9JcVpvcjc3M1pkYnY1enV0T2pkbGwxcEJBb1oxTGp5czVmWDE0Z3FONjNMdkJZYXdkaXlDSENTb2ZmR2JVaURabXlhUk1aMlVXZHFFdkt0NUtaT3VNa0M3WlozM2s3aGVtV1QzekZaUlpIUFJkbExTemxrS1hlcUZEbWU1UTRkQzVlMk9CcVNj?oc=5",
      "also": [
-      "Bitcoin investors are sitting on more than $400 billion in paper losses (Quartz)",
-      "Bitcoin's NUPL falls to its lowest level in nearly four years (TradingView)",
-      "Bitcoin’s MVRV Z-Score stayed negative for 14 d... (Pluang)"
+      "Days after US trade deal, IndiGo board approves execution of record CFM order (The Times of India)",
+      "IndiGo approves deal with CFM International for over 1,000 LEAP-1A engines, dedicated MRO facility in... (Moneycontrol.com)",
+      "IndiGo orders over 1,000 engines for 510 Airbus jets as fleet expansion gathers pace (Financial Express)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Pluang, Quartz, TradingView"
+     "hook": "Also covered by Financial Express, Moneycontrol.com, The Times of India"
     },
     {
-     "h": "PM Surya Ghar Muft Bijli Yojana: New applications paused, MNRE taking steps to remove stagnant applications to provide space for applicants",
-     "src": "Press Information Bureau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRExLQmxubW9kelZvb2kyVUMzcFNTNHdmNm1reFJyeGpUMW9pUVFBQnlFYmQxaXFJTHd3UXFDREo3N1RaRDlWQWJuM0o1RnhCa0szc1o4ZkNkaGZOTC1id2dXSXVrMHJ2RDcybFBNNDZrcUM5M1RTWDJudWlLMXpnRQ?oc=5",
+     "h": "'Explore Other Opportunities, Spend Time With Family': SpiceJet To Cabin Crew Amid Financial Crisis",
+     "src": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRDM1RFo0amZmY01lY0JYM3U3dGsxM2lLUjJZZ2dTN2llalV4eVNQOXMwSjVuWENWdXhkbTFfS0c4X1pNamlZZlFtQmJvVC1KUkx4SnJKRnBCNjJqTkRLYi1GeFhsa21rT3hQZFhUTnFHSXowVm5CSS1GWGhUQ1NSMzd5dDF6dWpRQzdfc1FtUzRMS0kyMzNSaWozZXhZRjZwOG4wcFlWNGk0R1o3REhUeldtT3o0a3ZXeXNESzlqVXN0V1o4Sk12U0tYUDc0aV9sZHBVbFB30gHbAUFVX3lxTFB3bHFYN3dfaDZlNzhmSG5TcWN4S1NDLWRGQ2VVMWdLMTM4SUo2WXZ4YmRMbHN3aVRXQ3k0cDluem43Vm9Mc1FBVXlHSjlZNUhCLU9ESXpWVFl1b0JvaGRJMHBNWkctNWpFeXdJZXJrUmloNm92VlVqWG5VLXNqRmJiSU9IVW9kZXk4eFV6QmpJcDRJazE1czVuVmNqcGNkRUVfeHBDTzd5cmxrRnJ5OXlDOUFPY0ppRGI5cHViTDRJeTJPS3p2aTJfblB3N0ZFaUN2Slhrc18xQU1zYw?oc=5",
      "also": [
-      "India halts subsidised rooftop solar applications after reaching target (Reuters)",
-      "PM Surya Ghar pauses fresh applications as one-crore target is reached (The Hindu)",
-      "India freezes fresh rooftop solar applications, solar panel makers' shares tumble (Telegraph India)"
+      "Market Concentration Without Mergers: SpiceJet Crisis And Limits Of Indian Competition Law (Live Law)",
+      "SpiceJet staff told to seek jobs elsewhere as crisis drags on (The New Indian Express)",
+      "SpiceJet's Bad Management Jumps Right In One's Face' (Rediff.com)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Reuters, Telegraph India, The Hindu"
+     "hook": "Also covered by Live Law, Rediff.com, The New Indian Express"
     },
     {
-     "h": "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
-     "src": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMFdrQmtRZzFraVNNSzhiOEhNdV9FRHNtUGNSVG5SMUdCeUhnbk93Y3pVRFZkdXpxVFY0Tjl6NzFPRzJ5Z2JOZ2hrYkY5cmVaR1pXVVBDT192Vk9raklYYVZ5WDRVbjU3NlVhdEh6eFJKcGUtSzVIVlc3WHN5eGN0WVJlUFlvQlB6U25QSmFMa0RlRVZBR1I4ZFVhNUpPbnJuUW1xdEl0X2JsT2FKVURBVlZxbVBJLTRwT29TTjhRX24xWm15cUZTUlBzbWd0WFhDQ1ZPM9IB3AFBVV95cUxNdnA0OTZtRVNzOEZOY2VTRE8zX1ZodHlKSXpQd085SXFMbzBsNktzMkhob2MtZUhwa0phLXhGV2FaMXlfUDhWbEx5c1FtR19qSnZ4UGFRY09CY0N4ZDBxb1FRc1hNUUkzWkF0b3QzUHBjRjVwTmhaV051VjFBMDlQc182c3VXRDFXN3B2NGlPZ3lSeXAwRW0zZ2tPZFV1dDQwRlZTWEt3TlVRbGhuSmlTSU52bmlqZWVhZ1NsejhXZGZ0a2lVcVFqNDdrWThzc0NSY0pENWR6YkhCQ0tO?oc=5",
+     "h": "Nvidia board consulted US national security officials before Huang's return",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
      "also": [
-      "India rate panel favoured forceful hike to anchor inflation expectations, minutes show (Reuters)",
-      "RBI minutes show inflation concerns drove majority support for 50-bps rate hike (Telegraph India)",
-      "MPC minutes: Resilient growth, broadening price pressures drove 50 bps hike (Business Standard)"
+      "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back (The New York Times)",
+      "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO (CNN)",
+      "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang (NBC News)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Business Standard, Reuters, Telegraph India"
+     "hook": "Also covered by CNN, NBC News, The New York Times"
     },
     {
-     "h": "WhatsApp rolls out SIM binding in India, warns of deactivation",
+     "h": "Mercedes-Benz cuts imported car prices by up to Rs 65 lakh",
      "src": "Rediff.com",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMlNtblFvMTZRTVRpWmR3ZFNMVXJwcHRRQW9nYXlaandSWEJnckRGRzhWNDFKSWpXeEduTDZJZDRKS3hGZ2czTFRjZHllSzF2ZzZzcEZFMXZ4OTlnbzE0eWUwYk5QTkdpWDdWenNWMk9WRERYdUVySW9sNFFQMXRjVktxTHVjelNDeEl4cmVYNS1xTXRwUkhqOEx1Zi1jNVEzYkRwemlmeGVZbTJIRjhBVDBES3ZvLTRSWXZvSUR0ckFuTnZBQ21jZWdza05Uc09MWU1ISS1aSE9QX28?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzk3MVNoMF84eUlwbmhTQnpOVF9HMnBuWFNnYVJzRk1zalVzN0kyWU42a2stOHVUT2VnZVBBTjE2LXBMYUN6ek1MZ3RuTWpKN1lMVU5qaUVzUzZhcVM0c3ZtQlE1S2E5RlRIX1cyWHpVT0x6QktTdlhWUl9RUE40QndpSGFMaE5XUW5nY0ozdHRoVEZjSGRoZW5YaXBZcUN0OTluM2tEaEl3aGNwcV9fdEpfRVlLNjFHWFFqVndfRHdXd9IBxwFBVV95cUxPb1pRRGg3SXgtZlVhTmNnc0xNUnJxb1lNQi04Rm5Yd1ViYWF1S3JnZ2tRV2h5OUdmWVNiRlo2RG93bXdqdDh1dDBBTUhSYngycm5BNzVab2M5VjFCUmQzbEpsVkRkLWtYZ0lFakJZTFlOaUZKUmg5SzlyLS1mdHdYaEt0azFwT19XWk5MbGFFWEFTUnIzcV9odWRNSmFVTkFVcVhNeDRyenV1UXlFTHpDQmNmeFJGdW5mbjl4blRURG1UTkh2VUw4?oc=5",
      "also": [
-      "How SIM-binding will change the way India messages (The Hindu)",
-      "SIM binding for apps like WhatsApp will stop cyber fraud, says govt. Experts don’t agree (Telegraph India)",
-      "Can India's SIM-binding rules curb messaging scams without disrupting users or weakening privacy? (ET Government)"
+      "Mercedes-Benz reveals post-India-EU FTA Car Prices (Autocar India)",
+      "Mercedes-Benz cuts prices of nine imported models by up to Rs 65 lakh in India (Telegraph India)",
+      "Mercedes-Benz G-Wagon Gets Rs 40 Lakh Price Cut! Massive Price Cuts After India-EU FTA Deal (CarDekho)"
      ],
      "tag": "Business",
-     "hook": "Also covered by ET Government, Telegraph India, The Hindu"
+     "hook": "Also covered by Autocar India, CarDekho, Telegraph India"
     }
    ]
   },
@@ -208,58 +203,62 @@
    "color": "#137f74",
    "cards": [
     {
-     "h": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
+     "h": "iPhone Air 2, 18 and 18e dummy units detail their design changes",
      "src": "GSMArena.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR0gGiAUFVX3lxTE10LTZkdXNiOFhKZ3hrRUs1OHJiSlU5U3VkNThNUnFPcmFCZFJuZ2JYYmJBenBiRnBqNVo0eTU1amNOYjhjaEMxVDJkWkVhWk5NQS05VWlTdDAyWlNTSElYekR3UjdxMWtCelVoakRJT2RuamtiNHpOMm9HcXBwNUZZZXlsaXpnaEpwLUlEYktqR1g5bDFYb0plQXBEUG5HV3hOdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR?oc=5",
      "also": [
-      "Alleged iPhone 18 Dummy Ditches the Camera Bump (MacRumors)",
-      "iPhone Air 2 Dummy Leak Points to Dual Cameras, Thicker Body, and Redesigned Visor (Beebom Gadgets)",
-      "Apple iPhone 18 Release Date Still Tipped For Early March, Reports Suggest (Forbes)"
+      "Apple Loop: iPhone 18 Release Date, MacBook Neo 2 Details, iPhone 20 Pro Leaks (Forbes)",
+      "iPhone 18 camera redesign suggests a Samsung Galaxy S23 approach (Notebookcheck)",
+      "iPhone 18 dummies – no camera pill, and 18e nearly identical (Meteora Web)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by Beebom Gadgets, Forbes, MacRumors"
+     "hook": "Also covered by Forbes, Meteora Web, Notebookcheck"
     },
     {
-     "h": "Vivo's new mid-range smartphone with Zeiss camera and 7,000 mAh battery gets wider release",
-     "src": "Notebookcheck",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWdVMzNfeDduRml5WnFDQXloempkSkRCeF9TcUUwSEloZ3lUWGx4b2dsVUs4WUFTQ1cyYUJMNDM0RGRkUW0yVzd3bWRrOG1aaXlqT3V2OVRhVnVoQU5WczBjTUQyaUdYY1JLZXQ1U3otamc1U2h1TF80b2FGTmlyY2FVSTdQemxjMHJWV3cyd19pakx4LXBEQWI1cWhVajh6eHdXME5kT09nUkJxRWNNcUlNYXVCT0JzRVNYQmZpbTh5b1RtTFdmODJma3VYajN5?oc=5",
+     "h": "Vivo V80 FE launches with ZEISS Cinematic Portrait, triple 50-megapixel cameras and 7,000mAh battery",
+     "src": "Gizmochina",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0FuM1U0ZUcyMkhwUzM1WGdwaG5iaVFVY1RjM3NjS3ZIOWRCNzRiMm90azkwN2VoS3dZLUpVQ2dmTjNkUHFRWThIdlFnRnhFX0xUX0NCM2JpTkJydUw0T2luZTUtOEVkY0dPNWxLMTRVYVRjZDNlR3lCLW41ZDFXOGN5TXQ2al8tS09ZSWtxMEVxWjFuQ2xJ?oc=5",
      "also": [
       "Vivo V80 FE vs Galaxy A57: India Price and Specs (TechRepublic)",
-      "vivo V80 FE Review: ZEISS Camera Experience in a Compact Package (MobiGyaan)",
-      "Vivo V80 FE vs Samsung Galaxy A37 5G: How the two smartphones compare (The Times of India)"
+      "Vivo V80 FE vs V70 FE: specs, features, and key differences compared (91Mobiles)",
+      "vivo V80 FE Launched in India: ZEISS Camera, Design, & More (vivo Newsroom India)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by MobiGyaan, TechRepublic, The Times of India"
+     "hook": "Also covered by 91Mobiles, TechRepublic, vivo Newsroom India"
     },
     {
-     "h": "Kriti Sanon highlights Cellecor's washing machine features in new ad",
-     "src": "afaqs!",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUtqUkljSFQ5SWlwODJBMTVHUHhQUzMyanJQdDBacXFIT1BjcV9kb3B2UGY5cE9UdkJHWlVSeV91dngtY05rWGFfOVBPd2R3djBYeUdGQWVzWHdVM0V5enYyQ0x0a0Zia2VENHhrWUkxY3IyOHdRaTRnN3BfSlE2VF95TkNWQVc5SGltZ2p3dEktQlo1MlVqR0ZwMTJneUZaNFlQVy01NVJvYzNTRHpTTmZVekNfUQ?oc=5",
-     "also": [],
-     "tag": "Tech"
+     "h": "Alice & Bob Lowers Quantum Resource Estimates for Factoring RSA-2048",
+     "src": "HPCwire",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWJKaGc4M2psQkxfNlhIRXMtTU5qc1M3WktIc3pDVTRyYkZPNFNpZkVLTmlXcmdXVjI2WFlWeUNFQVByWnRYLTJxMnJHZXR6TWg1MV85WkpEUlRDZXJSTVNVOFVMc1Q4a2kxSDJjV3VXNXVmS1dISGJwRF9PYUQyRDJnRnFVbGctZGtSZG9kWV9sc1NicXZmcW1BcVI3U0IwWVhuNW9PMA?oc=5",
+     "also": [
+      "How Alice & Bob Reduced The Cost Of Quantum Factoring (Quantum Zeitgeist)",
+      "Alice & Bob cuts the cost of factoring RSA-2048 with Shor’s algorithm (IndyStar)",
+      "Alice & Bob And CISPA Helmholtz Center Factor Numbers With 1200 Qubits (Quantum Zeitgeist)"
+     ],
+     "tag": "Tech",
+     "hook": "Also covered by IndyStar, Quantum Zeitgeist"
     },
     {
      "h": "A strange triple-star system that puzzled astronomers",
      "src": "Deccan Herald",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLU9FX1BYQmEteTl2c2Fua21TbWlON19TUGRlcFM1Q1lLejZ4ZzlKbVVVdEM1Z2RXQ19jZVBBd3hKZEJTTjJKSmpkMEtCMURvV3hoOTA1WTRfSWQzcXFEc0lCaHRHOXpWckptajRGeEVnZEhNYTFMOFFRQTdZTE9HZGMzamp2TlhtQnotdmcxMUV0Uzcxd2VDTWMxZWx6YXM?oc=5",
      "also": [
-      "Nearby triple-star system challenges theories of how stars form (NewsBytes)",
-      "This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (The New York Times)"
+      "Nearby triple-star system challenges theories of how stars form (NewsBytes)"
      ],
      "tag": "Science",
-     "hook": "Also covered by NewsBytes, The New York Times"
+     "hook": "Also covered by NewsBytes"
     },
     {
-     "h": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+     "h": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
      "src": "Space",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjhQZERUeHF4akNvbFZaRm5xVy1OMThBOE45S1pmRFJlbllhQ0kyaDZ3bzdHa09zMzUzX2ItLVpadjI0S1NaTVlWV1huMUhMUnlVLVBGM0hVZ2gtQ05mMTU1VkI3UTNzTGI3U0hLeC03Z3FTX1Nob0pDQWpNQlNuTGFQX2xvYmFleE9vWWt0bDR1TmwzSENfaU1MRnZvYzE0NHRUQkVaNWVFaG5yQmJNYkFwbTRPZjVGazNYWXl5YnFlcURMLUVIWWlBYlRMQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
      "also": [
-      "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing (NASA Science (.gov))",
-      "NASA tests 'SkyFall' Mars helicopters for autonomous surface landing (NewsBytes)",
-      "NASA Moves Closer To Landing Three Autonomous Helicopters On Mars (The Daily Galaxy)"
+      "Rocketing over Roslindale (Universal Hub)",
+      "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission (SpaceNews)",
+      "SpaceX Florida rocket launch: How to share photos of early morning liftoff (Florida Today)"
      ],
      "tag": "Science",
-     "hook": "Also covered by .gov, NewsBytes, The Daily Galaxy"
+     "hook": "Also covered by Florida Today, SpaceNews, Universal Hub"
     }
    ]
   },
@@ -269,64 +268,64 @@
    "color": "#2f7d3f",
    "cards": [
     {
-     "h": "Match Predictions: Sri Lanka Tour of India 2026 - 3rd ODI Match - India vs Sri Lanka - December 19th",
-     "src": "Cricket World",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUsyUVIxTHhtZ2tMSHJyQWI4U20zb251LWlRdE9ZbEdhb0RJSWpDSlVub3YwYVNENnRiVjFCT19IWFR6QXdwSC1pZi1nUHpYNGFwUUhZaGl5bXZUM09ad24wZS1xa1BpTjJHWUs0RHRab2RpLWp3Q1V5Wmt4eHFyU2RrVmVHZ1Q4MjIzajYtYVBDdElwWFBUOS03Wmg3T0pEUXJseHRvYWNTRW9zLUtaaElfcVZ3c2FtMjlTR2FSSDNuUjhCRk9Ic294SlNkUQ?oc=5",
+     "h": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "src": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlJERFlwa3oyWU1HLWtnaUQ5TUVWbFRXcTRpWEdrQ3dpcTBvb3VDMkt4ZnZWeHZkNWpmTE1jYkkzV2pIRVh5NExxV21NVTlRZWxMYkRScjRKQ0J3SHgyVkpQcUI5Q19KZW9aNHU2ZnZIU1BITDFTa3N4aUdaZnlkNV9GeEJBclY2TG05QmRxQ3QwZXdzb0FBRi1vSQ?oc=5",
      "also": [
-      "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider (Cricinfo)",
-      "Series on the line, bowling attack on trial as India gear up for Ahmedabad clash (Telegraph India)",
-      "IND vs SRI: India vs Sri Lanka, 2nd ODI, 16 Dec 2026 – Photos | Sri Lanka in India 2026/27 | Match Centre (BCCI)"
+      "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory (Cricinfo)",
+      "South Africa Women vs India Women 2026 (BCCI)",
+      "Harmanpreet’s purple patch continues as India crush South Africa, seal series (The Hindu)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by BCCI, Cricinfo, Telegraph India"
+     "hook": "Also covered by BCCI, Cricinfo, The Hindu"
     },
     {
-     "h": "Virat Kohli Gets Rs 462 Crore Offer To Play In PSL: \"Entire Amount Upfront\"",
-     "src": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNVdmSEdfOVd1QkNzYkdNZkVhLTF1bmE2YmhPMmNNR0k3YW5sNkVIMEE0dHAzRVBTNlFMRlNvNDYyTW1kUHlTUWlpVEw1d0I1M3dGeVJWVWx2cW5GSW0ya1RDbUc3eUl5VVVRTHhDank0WDhFcE5XQ01GZTZGdXJrWEpoWVJ2VEo4Q3ppb3NHaU10aVRfRkFHd0o0bUE5dTlkNXhkNzI1UHlILXB2TVZ4bS1Zd292M2owSE4zcGJR?oc=5",
+     "h": "Like King, like Prince? Gill and Kohli in perfect sync in Ahmedabad double act",
+     "src": "Cricinfo",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1VPWm5BRzRBM0xtSGNydjVLQTBBVkNtcFFxdzdadHpxYjQ2LUg1bTFUMjEwT1p5MDZEU3Q3SEFkbDZ1U2M5c3ZtYlhKZ0lRMVd0WFROU3dFLUpnVVRUMDg0dkxSZ1dwYjRPUmFCeVNoS2VjRU41SFVUQTI4dTIxU0ZPN3NyLVk1eEZGdERSSVAwM3BZbnV4Zm9sUThtVlNBNlBwUGtiZlliTHpqbWdsMWRWNWJwMEdSNFhCbk5wZnFrdUxtWXhUcdIB2gFBVV95cUxOWV9MMlNtc2E3NkF6X0xNbEN1RjhzZjJELXVGUVJvYW1VWGZ6bndnbjl0RzRHcDI4d3R6YV81WkdvY19TbUR1eUpvM1RlN0FxQ2RMWXladDNWRlFSQlc4TWtscVlaaUVLbGtCU1hFSDNoY1BlZGh4Z1JUZkJReUtuX2lQc05NbDlmRVFYTzQ2UkFQTFZKNElRNFRwSGU0UzEzRDUyc1FzaEUtd3FLSEVXYXJOdzJuMEFhYXJsU2YxYjY5dGdYUVIxYXRMOWtmNlVPbTZDQ0hHM05lUQ?oc=5",
      "also": [
-      "'I Am Ready To Pay Virat Kohli $50 Million To Play In PSL If...': Hyderabad Kingsmen Owner's Shocking Offer (Rediff.com)",
-      "\"Rs 475 Crore, Paid Upfront\": Pakistan Team Owner's Offer To Virat Kohli Goes Viral PSL Fawad Sarwar (NDTV Profit)",
-      "Pakistan franchise dangles Rs 462 crore offer for Virat Kohli's PSL move, Lalit Modi has a sharp response (The Economic Times)"
-     ],
-     "tag": "Sports",
-     "hook": "Also covered by NDTV Profit, Rediff.com, The Economic Times"
-    },
-    {
-     "h": "‘A period to assess’: Mohammed Siraj in World Cup plans, Ishan Kishan gets No. 4 backing as India continu",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNeXJxbk5nNERhTUxRVHpVTUlHS3hlaDZFeG91WWVxLW9IQWx6c0xTcnZicTVBVDZMU1BfWDdVbm9sSFpaQVFSZFJEWEtleHJyV2VjQTFjSU45OEItaDY3ZFJSTUY5d0tvNnhMVzk4ZV9PSU1fQlhpRWpMd2FQQTBwc29PSkZWV1dzN1N6d1g2bWxlNTVIOTVsY0VvdUhWWmVveEQtNWhWUTJiWDVaUU9ZSEhyejI3Uk44LXRPc2JxamlmaGdDWGdvZEJoX3I0Uk1SYXBnSHN2bkZEV0IzZndJV21YS0Y2aFdGVTgtTWQybUlNdGZlblEtX2hVWmEyeE5JVmhrTU9KRF9lb2tDWURKcmdsWVR3X3JaRWluTFM5WWp0TkR2Wlg3eUJUaUNNUG1CUjBUOC05Mms?oc=5",
-     "also": [
-      "India's selection questions remain in focus ahead of series decider (Cricbuzz)",
-      "Team India set to test resources, find 'right combination' on road to ODI World Cup (Telegraph India)",
-      "Siraj firmly in contention for CWC27, says India coach (ICC)"
+      "Gill wants India to finish better with bat and ball (Cricbuzz)",
+      "Gill hails Kohli's mature knock after series triumph (ICC)",
+      "Point proven, Ro-Ko reflect on series after India's top-order delivers three centuries (Telegraph India)"
      ],
      "tag": "Sports",
      "hook": "Also covered by Cricbuzz, ICC, Telegraph India"
     },
     {
-     "h": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-     "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTdpM3M5akhJcVZ2ZnkyZjEzai1FVjB1cm1ZSks2aVl4WGdKSmFPRGhQeUpZUFM0MHpvSUdNaXBoMjFQWEhQTVhHcHdjVW9KaW1hWXlURUVlck1mbnhkZml6bHNxYjlyMTBNem1RQmlsdzFpVDVDZVZOUWV1LVhzZ3ZqOXJjSHk1b05SZ1JRbmRmWVNnMkp5YlRnX3BZMlllOEFvQXBCSlZ3d3ZsSHVEWUJFQzZQRGpDZ0w1SF9tLUJya1Jn0gHWAUFVX3lxTE9XTVo1QWxON3JVTEtNZFZreFJtYWtUNDd1akFYT3RqbmlNamxUdGYwam91V3NVQ1VKMzczT2ZfWHdlTDlHNnF4SjYyMEFKc2JpbU9OeDdhNUR3VjM0cHZwUmloWXE0WHBiYnExcV9UQjZya3NPRi10MVl1SFdhYTkwbVMzSGs0MkFBLVdvV04yc1VYb0NfN0JXNGFwbnZ2Q2puNllXdnFmbHJqc0Y3NThrRUZkMEIzdjlBWWdyZ2VBazN0cmlTRDVDc3RZenpVZHE5V0RPc0E?oc=5",
+     "h": "Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNERHOVZSUVM4Y3lkbnpkMWp3RlhFVU5QSlRJWHhlWTNOVmx1MWRjN09HcnJuc1VfSmJNMkd1eEVIdEpFRTlHc0c3dWYwRUFOWDhIeUtkSlBHb3JfbUw3RE8yblkwb3hpUDFqY3NCdjNfSnJ3OGVCYVh6RW9xV0tCLU55aHVweVBudDFjaEp6a3lJaTZPT2NjZE40RnpnUFJjNEQ3UTNQaWh6aHdNazF1M0d3dmlHak5vY1pIcWpCZzFSQlJ2Rm1Rbl9ybVkyYnBfQS1LSi1sb2xGNE1DblAzWEllME84RkVjeDFQcUZveW5OY0tBQ19LcXZ3TQ?oc=5",
      "also": [
-      "PSL chief plays down concerns of financial sustainability amid bumper player deals (Cricbuzz)",
-      "PSL confident of financial sustainability after record deals for Marsh, Livingstone (ESPN India)",
-      "PSL's Shock Raid On IPL Stars Raise Serious Money Questions (Rediff.com)"
+      "Head: No franchise cricket for next ten months (Cricinfo)",
+      "Rs 69 crore per year: PSL team makes Travis Head an outrageous offer (India Today)",
+      "Travis Head Offered $15 Million By PSL Team, Australia Star Makes Stance Clear (NDTV Sports)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Cricbuzz, ESPN India, Rediff.com"
+     "hook": "Also covered by Cricinfo, India Today, NDTV Sports"
     },
     {
-     "h": "Axar Patel is 'not ahead', but for how long? The battle threatening Ravindra Jadeja’s ODI future",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUnk4ay1oYmhHeGttMWhGTTJkUDlzWnA1S2h6Wm9NOHlpWllkZS1aajQ1dVZWN0FqbzUwbHZ1dFZPTkRHZHJxZHgwMUlfdE43NHlYNVZzSDhfc3VIOUZ0NmFvYjFsbTdPMkdWVFllRUI3b3NPM215c3BLX0ZwcFlSeEpzSFVvZXhIWmVRUTl0dUZCQnlqNml2blRRWjl5NDhVWVlLNDlUanIwT1ppU19hMjRacmluWDJzQlBPWG9XQzBKNXl3M3E0U1M5ODVrU3VNTDZ1US1WOGgwWndwZWlORlBHSFJnSEQ2ZDl5VS00S2VYYWctR2RoWXFKRkl4OVNwOE1OUVQ2emp4RjFKNVQtMGU2V0VpUQ?oc=5",
+     "h": "SLC plans new rules to prevent players from hopping between franchise leagues",
+     "src": "Cricbuzz",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMVF5a1ZyYjRsTFZIUjdWazJSbFRUa2REUHRjYW9DRVlJQklCVV91VDItc09Bel8xb1VPOHBCd0pTOGd1Um81VmUxRVZublNFVGs3SU1LV1pwSnN1VFR6REh5X25LMHBBb0k1QnJhV3hGVVZIT2R0ZEYxenNYUUNYaE81T05UOWpXRXcydWd4LV96MVBHTDRYNnlfQ0ZhVW5qNE81cjlSS1psR2JLQnhfNmxxMzNnRnl1Z1BuSTZkc2JsbFBiekZodk9yQTBjeFE?oc=5",
      "also": [
-      "No one 'ahead' in all-rounders' race to World Cup, Jadeja, Axar get one ODI series each (Telegraph India)",
-      "Jadeja now, Axar next: Gill says India will rotate both before choosing one ahead 2027 WI series (ThePrint)",
-      "Shubman-speak: Jadeja-Axar Debate and Rohit’s Form (Revsportz)"
+      "No NOC request yet from Sri Lankan players to participate in PSL, says SLC (Sportstar)",
+      "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi (Cricinfo)",
+      "IPL-PSL tussle: Sri Lanka Cricket plans new rule to stop players from withdrawing from auctions (Hindustan Times)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Revsportz, Telegraph India, ThePrint"
+     "hook": "Also covered by Cricinfo, Hindustan Times, Sportstar"
+    },
+    {
+     "h": "Carey and Starc head for scans as Australia injury worries mount",
+     "src": "Cricinfo",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVZIS19UcTVyWkNoSlJ3MzRuNi14cVQwM0M3aVF1TVZldmFLbUlGNmJ3UGhhSmNlSWY1dWpNNXRHazYtMFJjQVB5a3Nic1QxOFZzVVdNNEQ1ZXdXel91LUhwVW5aeEduTkVCRlVWSFF6SEtiVkdnbUdpUVpyRzZGSmlSTTBvakU5ZHBSOWVWSDk5R1AwdWd3WHVjcmxOYzUtT3hqNnJwOERkVFHSAbwBQVVfeXFMT01MRS12OXJiZzdwRTNpRVZpcGFsY3h6Tm5NcWJGVmxJaE5Dc3pQNGRxRHpHbnBJeWczb0NQZmxSUklseEZyd092eXNkZGFraDN2ZzFneTFSQ0phN0ZMelNjRHh5Mjd2SUhGaGJvZzNKRC1PUUlER05nWG95VlI4cDZYLTVQQnJDazIwMVB3Z2hONlVlUy02bXQ3WDBodndSY1AzVlJ2SHF1My1DSDNTSDJjVFlOVFZ4OExDUU0?oc=5",
+     "also": [
+      "Inglis replaces Carey as Aussies reel from another finger blow (cricket.com.au)",
+      "A century, a celebration and a city that belongs to Travis Head (Cricbuzz)",
+      "Black Caps grip control in Adelaide Test against Australia (ICC)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by Cricbuzz, ICC, cricket.com.au"
     }
    ]
   },
@@ -336,64 +335,64 @@
    "color": "#6a47c2",
    "cards": [
     {
-     "h": "Avengers Doomsday Collection Day 2 Live Updates: Lowest-rated Avengers film grosses Rs 232 cr in India, earns $318.4 mn worldwide",
+     "h": "Bigg Boss 20 Grand Finale: Date, Winner Announcement Time, Finalists, Prize Money and Guest List",
      "src": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbHdFby1XWlkwOExGYkF6STJpZWpMLTZQSUlUTWtjbEI0X3hyQlluRTVXNGlVYm51WXBrYmdtZURyMHZJYlg5NS1kUlctaFNpeTFEa2xCaW9oNVhjRUtCYUZvcmc4NVVrQXo5bWVBeFZUd3JuSWpxU1VEV3o0MnNST1NEbXJ2UDJQTWIzZjVoQW5WZVZvaWVJVi1mYURVbkpuV2twN2Y3dHJadjhsUW1kLWktVFQ4R1daNzh4dGJmUmZiV3V5ZUZKSVRROVhXZDF3TDJfdGcxd3JGZ9IB4AFBVV95cUxOQ2thd2xpa3FmZU1xaG1Gb24wMDZHQXFnOFhvY05VQnloaVJ1UWE1SFJzLVFFQ0NGLXhxNkZTbS0yR1dQZU1pbHAtbUhPUHRvQWVoVTRhd3NxakFxUUdDZHNNTENsejd6TGVfMi1MSzh1WW1PMEJHZG5vRWZBYnVuSTJiSlh2NGt5UHdfc2s1YUMycUFKVTd3c085dG1pVmFuaDF3TlZtbEljUm90VzkxaGxyR2lHQ3kwWnY2YTcxbmp1N1V6SzVOQndTUTZkWnVmQmREM1V0ZE1RcFFkWWpxcA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDJVMWtKMk5kcjJwUE5xYWZkYlNiR2g0NkZBa08zWFJMX25FN1N6MEZfVU95blM4MlhST2kxVXN2NlVabHYzWXlid2QzLTMxZ1VFYV9TQWNkbmtoR2ZKSmNyZkQ5UnU1VVY4REY5LXhTSVByRTl5dmJxS1B2d3JlMVJ5a3hHNjBzQ3NiQ3lZS1RoN1JPQnhVQXNVOFdNX3BMZWZ2UVFfcGhqc0J2YUZnT3NIRDNyenhhQW9HbWY4MEpwVmNFOHfSAcwBQVVfeXFMTmNfRzloTUpuNHptSml0SnpZT29rTUNKd05KYkpIUm02eTNoclY2MGhwOTZJbE1ETlF4ejVEakRic2xxS1hKU2xWOS05dDg4aEhHSlVmRDhIRFlqeFBfYV94aF9jYnhIbkZjRFBHZWRSV1llVmFzYlNaV0ZiSVdiZjZvcTAwQVVGMjdPZm9fV1pDWjROUFliQkY5YjVPcE5xVy0tWGFuNWtxWGVGRldJaE9VcFRBRmlsZy0zYkQ0cWhFWWd0OXRVZWp1Y0hV?oc=5",
      "also": [
-      "‘Avengers: Doomsday’ draws over 1 million admissions at PVR INOX in single day (Telegraph India)",
-      "Avengers: Doomsday box office day 2: Marvel film continues strong run (Business Standard)",
-      "Avengers: Doomsday Day 1 Box Office — RDJ Film Makes History; Beats Dhurandhar 2 and Baahubali 2 Records (iDiva)"
+      "‘Bigg Boss 20’: When and where to watch grand finale of Salman Khan-hosted reality show (Telegraph India)",
+      "Bigg Boss 20 Finale Voting: How to Vote Online for Your Favourite Contestant (Business Standard)",
+      "Bigg Boss 20 Grand Finale: Finalists, Voting Details, When, Where To Watch — All You Need To Know (NDTV Profit)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Business Standard, Telegraph India, iDiva"
+     "hook": "Also covered by Business Standard, NDTV Profit, Telegraph India"
     },
     {
-     "h": "‘Who are they to speculate about my family?’ Nagarjuna recalls the pain of Naga Chaitanya and Samantha Ru",
+     "h": "Vrushakarma Box Office Collection Day 16",
+     "src": "Sacnilk",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDBYcWhUZzVCdXlSV3JmdWdWVHk5bDBuN3BzRWoyY1dmRHFMS292bHMwdVdIQlVPYUdkQVR4X0ZPZ19hZ0dtZzNGZmNwWXFOUXdka200dmJzNVR4R3Fwb0FvZG1TclQ3NEJjWVNYaWQtY3ZZZ05nWkp4WFNIQVhNX0JCT2FSZw?oc=5",
+     "also": [
+      "'Vrushakarma' vs 'Train' box office collections day 15: Naga Chaitanya Akkineni film Nets Rs. 50.70 cr in India; Vijay Sethupathi starrer drops 83.3% (The Times of India)",
+      "Even Super Hit Films Are Giving Losses to Producers (Tupaki English)",
+      "Vrushakarma Box Office: Naga Chaitanya’s Film Surpasses Akhil Akkineni’s Lenin In India (Koimoi)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Koimoi, The Times of India, Tupaki English"
+    },
+    {
+     "h": "Avengers: Doomsday Box Office Collection Day 3: Marvel Film Crosses Rs 200 Crore Net in India, English Version Leads",
+     "src": "Dadasaheb Phalke International Film Festival | DPIFF",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40ak1UajN3WmtQQU9vYXNEV0h0am9QZm9DZXo5RzJqTXJXd0NoRG1UNHZLeDlLLTJQeVMwVEJWRzVNYzRBOGtiZW1xUmZXUzZtQ0p4ZHYtaGpHZUk0WDVIdmN5YUc4WE5mV21Lakx6LVhyVEhhWVA0?oc=5",
+     "also": [
+      "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $370M+ (Deadline)",
+      "‘Avengers: Doomsday’ crosses Rs 300-crore mark in India in record three days (Telegraph India)",
+      "When did India's single screens fall for the Avengers? The Marvel story (India Today)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Deadline, India Today, Telegraph India"
+    },
+    {
+     "h": "China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
+     "src": "Japan Today",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWVZNkhwaHJQUHRIdENVcFZGU0NQdFNVOVFZYlY2WnVnSEVKTU9kcVpvSlNkT21mdENWdXNjRFpYWEozQ2JvOVd6V0dzMjNHMXFtdS1jRDU5M3ZZLURsZWdJQU84b0RUN3RFbmRodXhqVmtUQ2FQS0NYUmhtMndpYWdNM3Y1dHpmM1p1NlhhTkxjTnpGX0xUNzA5N1hnUFR2dkM4bmctbnBTZw?oc=5",
+     "also": [
+      "Chinese premiere of Dune: Part Three cancelled (BBC)",
+      "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment (The Guardian)",
+      "‘Dune 3’ screenings are being canceled in China. Is it because of the costume designer’s Dalai Lama remark? (CNN)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by BBC, CNN, The Guardian"
+    },
+    {
+     "h": "From Chris Hemsworth’s beekeeping hobby to Florence Pugh jumping off skyscraper, here are some fun facts about your favorite stars from ‘Avengers: Doomsday'",
      "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaURaQV81OWJCcDJuRk5tWXBLX25iTWpSdllHV2JxOEwtZDNLcUM1TGJfU2V6WFNYVkRFZDBTR0ZHZ1Jid21DTUx3RHJVWTY5d09Hd1hpaFQ3MkE2OS05OEMzcTVhRUNKcFZLbVhQQ3ZmNE9ZWnROeUlsNnhmNl92OXNUN01pRXVrWEtjX3FGbDNHd1hsLUJpUVZtTHJpcDBwc183czctUTVyWS1MWTU5NVpJMTVHR3owRE0yZldvaGNTTWRCOTVjVF9Ddk0weENkTFBPN2JHRjNQS2tKeTg3U3diZDZzZ3BYTlBfV2NlT0JhbnRORVFmN1h2ZXNvQ2YzTENzWWtKTENXbGI4Y2pCcWcyUEs5ZndHX2wyZmJheHpXMkZLcU9HM0hyNWpfSVVwVjZybU5zV2pvcFd1SC1OdkdoUkNrVjcyYklVSGp5SDdJWlNUSFM5Y00wMm9uaWVuaXhLUmxpRDk2cVkzUWdEUGp5b0ZSZVU?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNTnVmeHVrSnFHR0JuUW1jcHgtWUJDYkZFZHR6aElWa0lzTk1PbVlMVFlMcWlwT2xHUlhxUU5MYkpvQURLNWVYVTFydTZKa1JuRnczU1ZLc2tPTG5DLWFRQWNvWmsteHZGX0xuTkVoTFlWX3AweFN2MDBFVGp0OTBjVGNaM09FbGctTnpsX3lhWTdMODBpdWRfRy05VEU2U1JiZDlWMXJFM3pYVmdVSEI4MjZ1QVhmVU95UzV2eHBoYkE2VnFDNEUzRi03SHQ3anl6Q0I2MWQ1TWpIaVliOXJzSWdJWlFfOFRFeUN2dFRRRGlJenE4MjV0VmVtQVlGUGtoX1VMQ2FSaUZYek1kVlBXMzhXQ0h4bzF6Mmdyc082V2FQYkVjczR1NjQ1SC1sNU1zZkE4WTM3ZVA1TkhVRWpkX0NTaC1XNFZISHVrNmxCb1lzaGg5WWlCSDdMMWxMbzNoakRNQUJCNEnSAfACQVVfeXFMTjBQajNfSmViWWw2MVF0TDZmQkxoeHJkLWRKS1pYdVF6VG14Zm42NWxEM3FQR1lpQlF6LUZpTWlUeFBkU1p5U0xTQzdsNUw4NnVQNlF6Y09HYTNnNTdxRG1tTmRBdXROOUFzUWR3Ml9PcnFMaWdzVXBkZUdIMmJ4ZnJMWjNja1Q4NldYLWZrMkxscnNJbzUyWGRQbUZqaWUxcTJrYi1EUkRRUl9PZnNwN1pXRGVEM2dDQWpXVUpSUlpKYlB0N3djdWZTSEdKT01CbXE3SDg5b1A5SGRrSkw0N2piODY3QncteVJiNkRyUktFLVppUmMxQ2F2Q1FDeXNNRHAtM1BrRnhINHZSZlJpa1pQSHdiVnBIZGpnOGszNGhqZUdGMzRvOG56cHlwR2tubE5mSGJ0T3hHYVlBbDd6aWk4azBkNHpJZjUwZDhwQk9FV2J3Y0daUWhRaUx5anZscTk2UlpQLW1LVFJmZkpFbXY?oc=5",
      "also": [
-      "Nagarjuna was ‘deeply hurt’ after son Naga Chaitanya’s divorce from Samantha: ‘She was like a daughter’ (The Indian Express)",
-      "Chiranjeevi’s Megaverse Opens With Akkineni Trio; Kamal Haasan Teased Next (Deccan Chronicle)",
-      "Nagarjuna's Stunning Revelation: 'I Bought A House For Tabu' (Rediff.com)"
+      "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men (Marvel.com)",
+      "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse (Rotten Tomatoes)",
+      "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe (The Hollywood Reporter)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Deccan Chronicle, Rediff.com, The Indian Express"
-    },
-    {
-     "h": "Aishwarya Rai-Abhishek Bachchan Twin In Black At Daughter Aaradhya's School Annual Day",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOempTemxTSXF1U3g2OEhZN1VZSnpNdm50T0piUnJLLUZhc0RfbEs0eGNKdnFEd1dmdmY1cVpwSC1FR3VERDdNT0NDYkthVTRBWnVTVEN0QkJOWHctWE1kZW40YVpJa3kzOENsdDhUZnJtLXZwZW9sT2JiNmZfSzlXbDk0ZFV1SzJ1NWNTRmxvWVloS3JmWUIxMWVoOEx6S24zWkNCc3pmaURFdU5KQUNDWHc0eHpTcV9yUE1IWlBTNEhXMDlxWC1GWdIB0AFBVV95cUxNTGtWM1RtZDJyaVc4WVR0RUpyNzlaS3RuWGFvYVkzb0N1ZmlkbWVwbi1hQlFJNmx3dTMtci0zRjBDZVFFTW1mWGJGMlhDUlctaW1oTDBWeTBRTWlLV1U4M2Nhem8xLURIc1c2eXp5ZFVXLWN4cHh2RkpFY2xtdGVOWXFoMUZ0aGpvSTJGYm41MHFncXFPSVMxNzlNTkF2Zi14R3FQcF9NRDNZNTJ5dFh3d2w3TXptT1lwSWl6ZXV2LVRvSkd5OG9fa0xpZGJwaXNQ?oc=5",
-     "also": [
-      "Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend (The Indian Express)",
-      "B-town stars arrive at Dhirubhai Ambani International School annual function (The Shillong Times)",
-      "Kareena Kapoor, Shahid attend children’s annual day (Telangana Today)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by Telangana Today, The Indian Express, The Shillong Times"
-    },
-    {
-     "h": "Shah Rukh Khan says he does not fear King clashing at the box office with Avengers Doomsday, wants to watch film with fans on release day | Bollywood",
-     "src": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPckpaQWktOWg5SXlKZnBRZkJ1R3RTcW5oc3lwbTJ1OXZKNi1FQ0dmSU1IZWNGbWYwZmtBU2U1TjdkQVV4RkdKRDVHUkVoODdtZjMyeFZGYldUNGJ3ZjJ0UUk0NXJPV1E1YVRxNzdUNDFJV3IwSkppTGRVVHBxME5GWFZ2QnVfWWVMVjMtWHE5a2lCc2VjNVlrLTdudGduZEVpUXowNlhvZnlMdl9tdFloVFlzNktNQXJYMEY5SXNYcjlMMUZsTkxMdEJaUzVOWUo5Qm1nYXhuWmV4V3RKdGZGalZ3LWZrR003bHRZZjNwMWVPV05admZ4SjZjYS16bjRSMjBRVVIwd3U4ZVExNllZOU53eHBoLXpqRXBnVUtORV9rMHl0ZVZHMGFjdGp1cFhyaDAxY0RhQdIBvAJBVV95cUxPaWdQQ1NEdGRhTHBJUHZBbVBiSUdlbi1lSlo5MFRacUpQMFBvdWNzY2Y1S1JtZWFmdGtpazN3QjJ1cDJBbF9QdHZGb3RBd1pBZllvLUlWdXRkUVVjMER5aGl0WXRsUEZhMDdDWjhIZmNXTk9DTVRaWXp3ZVJ4Q3VkallZVm1sanl1Snh2WjdWcnpFSnpKZi01M1hRWFhDWkNjbkh3Wlg4WUlKYmwteV9QRk02eHlKMUdBMHVpcXVINmVzV0lKRVY5a2lRbDR5aTRrT0sxOE1EOS0tTTNUSDFUeHNlVlFCUlphWXdpUF9CN1RPMXQ3VTJ3eW5MUWk2b2U4MkxjcWFHQzUtZEFiejNDbVhxMHB2cWFtYXlHN3Q1TGtKTjNQTkVtRms2Q212TVpiZG9ucklDMzJ6WnlY?oc=5",
-     "also": [
-      "Very proud and happy as a parent: SRK on Aryan’s Filmfare win, Suhana receiving praise for ‘King’ trailer (ThePrint)",
-      "Shah Rukh Khan’s Sassy Response To King-Avengers: Doomsday Clash: ‘Main Darr Nahi, Dehshat Hoon' (iDiva)",
-      "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song (The Indian Express)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by The Indian Express, ThePrint, iDiva"
-    },
-    {
-     "h": "Audiences are crossing borders: Pak actor Mahira Khan on India's ban on her show",
-     "src": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSVdIVm1mY2dpQ0hSNnlnaWxrLTN5eVl1Q2EteDlPendpRU5zM1RMZVJZb3BxMGRXMUcxNVVhUm8tZ0xKOW0wMzB0Q1FZUTY2V2dwMjY1M3RaeG5scG9yLXJ6NDBGclZxcG94eGpYZE5IOTZJMy1PMW0wVlRRYm9KcmZBOURwSW1VMnNvckJaeXVTQm5xaGVGZHAteXZDck1yTFQybkU2aVFudVZrUXZPZ09JcmlkV29jY0I0T0pWdjlyV1JTUHdfaTFSb0xsQ2hxNW5fTXdzUjk3LXl4S0YtT21ZeTByTlhBTm1j0gHwAUFVX3lxTFBBcmRQdGltRUV1ZnUxZEp5bC02RWM4a0UxUEpWUmlBa2JxMmlWVVFKd2J2bm9ZbFNCWG04T1RZOWt3OFBWdmtRWlhtRkJWQmowVVRMVHpMUmlSNG5heFFrbUVwWG02czNXaHRqRGU4dGNoanhKOGZ6aUg2b2dQbkVDaTQwbXNidERaalB3ZlhPeTZRYTZnQ2lXVXpEa3lHRGc1ckZRYS1uZk02bEVnMjhrY1dPb1ByQmhkZnNOT2QzdDJkSzV1TFc5MjlXNkZGWklMYVM1UzVWTnc0aERJVVNwUkpURFZkVXlMNmUwOW9fLQ?oc=5",
-     "also": [
-      "‘Audiences are consistently crossing borders’: Mahira Khan on India ban on Pakistani shows (Telegraph India)",
-      "'Support India In A War': Swara Bhasker Hits Back At Trolls Over VPN Remark (NDTV)",
-      "EXCLUSIVE: Pakistani Superstar Mahira Khan On Her New Netflix Drama, Which India Just Banned (Zeteo | Substack)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by NDTV, Telegraph India, Zeteo | Substack"
+     "hook": "Also covered by Marvel.com, Rotten Tomatoes, The Hollywood Reporter"
     }
    ]
   },
@@ -403,111 +402,111 @@
    "color": "#a5711a",
    "cards": [
     {
-     "h": "This week we launched our review of 2026",
+     "h": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026/",
+     "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
      "also": [],
-     "what": "This week on Dezeen, we started rounding up all the best stories and projects on Dezeen this year for our 2026 review. The post This week we launched our review of 2026 appeared first on Dezeen",
+     "what": "Local studio Batek Architekten has overhauled a \"gutted space\" in Berlin, creating a tactile, contemporary interior with touches that nod to historic apartments in the city. The post Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin…",
      "tag": "Design"
     },
     {
-     "h": "ASI certifies Shandong Phoenix New Material Technology Co., Ltd. against chain of custody standard V2",
-     "src": "AL Circle",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdURUbk0yaHk2dDlld2dpeGsxNkVoSldHa3hEX3kycHVEZWp1czZlbTRQN0hkZzdLSFVwek9wcko0M2dISExISnB6TEVtdUU0ajNwS0JFRzlLOExSV2ZJbUhHWEVtZnIwZ3VZZFNGaXdmckYyYVJ0bHpuNGRLelNZREJrdjd3R3RGMjRvaDRIUFBIYWlDaGFSWUsxSG8teDBaVHRWTXFLaHdzRklnUkJRdWZqRjNrYTJtRTNDb1BmSGw2NVA1YzY5ZkNsVzhWRDVhNFVCc0dOY0pJR1VDZGM4amN0Zw?oc=5",
+     "h": "Discontinued operations of SSI New Material (Zhenjiang) Co., Ltd. Class H – HKEX:3707",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOW05S3Zoc21qVVpiWG54ZjFPWnl1ajNEUEJCMjU3dE94VXBUYV9LQ0QwdTBNS3A0OWlTbWZNbVRrcjViVnZac2lERDNjOTgteGlaVmhseTVWbThnNklDV0YxR0xHUm1kUDFTUTNUN2JDN2JPMnJFMG51WG4tQlNlVzRxdE5nZFpBWW91S081QS03WXdnNjBRZ3I2TkhuYU0?oc=5",
      "also": [],
      "tag": "Materials"
     },
     {
-     "h": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
+     "h": "Newkid's Toronto office features a 24-foot-long table",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/",
+     "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
      "also": [],
-     "what": "International natural stone, tile and wood brand Arca has launched The Woodshop, its new brand dedicated to architectural wood, offering a curated selection of hardwoods from leading international flooring brands. According to Arca, The Woodshop is dedicated…",
+     "what": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney. The post Newkid's Toronto office features a 24-foot-long table appeared first on Dezeen",
      "tag": "Design"
     },
     {
-     "h": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
+     "h": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo/",
+     "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
      "also": [],
-     "what": "JPG.Arq has completed a lake house using timber and corrugated metal on the shores of the Itupararanga Reservoir in Ibiúna, São Paulo, Brazil. The post JPG.Arq clads compact lake house with corrugated metal in São Paulo appeared first on Dezeen",
+     "what": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre. The post Street bisects limestone-clad conference centre in Nîmes by 3XN appeared first…",
      "tag": "Design"
     },
     {
-     "h": "Complete our 2026 audience survey for the chance to win a cash prize",
+     "h": "The top 10 home interiors of 2026",
      "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/18/2026-audience-survey/",
+     "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
      "also": [],
-     "what": "We want to hear from our readers! Take part in our 2026 audience survey for the chance to win a cash prize of £250. The post Complete our 2026 audience survey for the chance to win a cash prize appeared first on Dezeen",
+     "what": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen",
      "tag": "Design"
     },
     {
      "tag": "Design 101",
-     "h": "Bioplastics",
+     "h": "Mycelium materials",
      "hook": "Today's design idea, in a minute.",
-     "what": "Plastics made from renewable sources such as corn starch, sugarcane or algae instead of petroleum.",
-     "why": "Where to spot it: Some cafes now use cups and cutlery labelled 'compostable' or 'PLA'.",
+     "what": "Mushroom root networks grown into moulds to make packaging, leather-like sheets and insulation.",
+     "why": "Where to spot it: Some brands ship products in mushroom-based packaging instead of foam.",
      "src": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Bioplastic"
+     "url": "https://en.wikipedia.org/wiki/Fungus#Industrial_uses"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Fill the gap: “Match _____: Sri Lanka Tour of India 2026 - 3rd ODI Match - India vs Sri Lanka - December 19th”",
+   "q": "Fill the gap: “Police arrest hundreds as anti-government protests erupt across France amid _____ rush”",
    "o": [
-    "Predictions",
-    "Marsh",
-    "School",
-    "Aishwarya"
+    "Film",
+    "Christmas",
+    "Awami",
+    "Berlin"
+   ],
+   "a": 1,
+   "why": "The full headline: Police arrest hundreds as anti-government protests erupt across France amid Christmas rush (CNBC)."
+  },
+  {
+   "q": "Fill the gap: “Vivo V80 FE launches with ZEISS _____ Portrait, triple 50-megapixel cameras and 7,000mAh battery”",
+   "o": [
+    "Cinematic",
+    "Police",
+    "Guest",
+    "Head"
    ],
    "a": 0,
-   "why": "The full headline: Match Predictions: Sri Lanka Tour of India 2026 - 3rd ODI Match - India vs Sri Lanka - December 19th (Cricket World)."
+   "why": "The full headline: Vivo V80 FE launches with ZEISS Cinematic Portrait, triple 50-megapixel cameras and 7,000mAh battery (Gizmochina)."
   },
   {
-   "q": "Fill the gap: “‘A period to assess’: Mohammed Siraj in World Cup plans, Ishan _____ gets No. 4 backing as India continu”",
+   "q": "Fill the gap: “Nvidia board consulted US national security officials before _____ return”",
    "o": [
-    "Hike",
-    "Only",
-    "Kishan",
-    "Nagarjuna"
+    "Mercedes-Benz",
+    "Designer's",
+    "Finalists",
+    "Huang's"
    ],
-   "a": 2,
-   "why": "The full headline: ‘A period to assess’: Mohammed Siraj in World Cup plans, Ishan Kishan gets No. 4 backing as India continu (The Times of India)."
+   "a": 3,
+   "why": "The full headline: Nvidia board consulted US national security officials before Huang's return (Reuters)."
   },
   {
-   "q": "Fill the gap: “US-Iran War : _____ IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz”",
+   "q": "Fill the gap: “Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan _____”",
    "o": [
-    "Will",
-    "Avengers",
-    "Iran’s",
-    "Annual"
+    "Israeli",
+    "Awami",
+    "Seven",
+    "Sultans"
    ],
-   "a": 2,
-   "why": "The full headline: US-Iran War : Iran’s IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz (The Indian Express)."
+   "a": 3,
+   "why": "The full headline: Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans (The Times of India)."
   },
   {
-   "q": "Fill the gap: “CA chief offers support to _____ amid IPL vs PSL power struggle”",
+   "q": "Fill the gap: “Cybercriminals siphon off ₹92 cr from Bank of _____; BCCI, State scheme accounts hit”",
    "o": [
-    "Marsh",
-    "Ghar",
-    "Girl",
-    "Kohli"
-   ],
-   "a": 0,
-   "why": "The full headline: CA chief offers support to Marsh amid IPL vs PSL power struggle (Cricinfo)."
-  },
-  {
-   "q": "Fill the gap: “Virat Kohli Gets Rs 462 Crore Offer To Play In PSL: \"Entire Amount _____\"”",
-   "o": [
-    "Upfront",
-    "Surya",
-    "King",
-    "Sentenced"
+    "Maharashtra",
+    "Fired",
+    "Travis",
+    "Citizenship"
    ],
    "a": 0,
-   "why": "The full headline: Virat Kohli Gets Rs 462 Crore Offer To Play In PSL: \"Entire Amount Upfront\" (NDTV Sports)."
+   "why": "The full headline: Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit (The Hindu)."
   }
  ]
 }
