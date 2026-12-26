@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "suits": [
   {
    "id": "india",
@@ -7,64 +7,64 @@
    "color": "#d9622b",
    "cards": [
     {
-     "h": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajhDSUxLTVF3MU45TllrZGd2NDdtZUhSdHNNSWdEMkkzRVJOS0RoaElrZWhxZHlPeUFWcl93ZXRiMU9MLUZDWWRPdTk1dl9WUzRZS0pZUlk2dHlnQ2ZIRVpjSEMwNUpXekFYUWF0MVNsU2hyVDd0dUpHMy1teDZBNlpVeUZvRmRYeVp5UU4yOEtsM1h6al9WTEFET0pDc3hJQVNYOUJDRWlmaTdkdlJVTTFqeUVDRHI2cVhiWEl5N3Y3LW9fTTlIRHozcndXVU1fZ0E2VXp3?oc=5",
+     "h": "Three killed, 7-year-old girl missing as avalanche hits village in J&K",
+     "src": "The New Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUlBWWVfdXlXQ1Uwakh3dUFPY3FDeFJkSU5Tbk5jRGh3bXB3SFhhdVZQZ3Q0WDlOQ1JKNW9ySk5tRUlDYWlVLUdxX3JvTEtDbExEVFZ0eHNFcmpMZXJaM2pPak5FdWdtaGZkT1EydWlzakNZUlpFa3NsZGFMZEtlY0tkaklLa2hhVUFWdlNic3NDZEZORzBxSlFEUC15NzNlelNmNjV2TnA5aHZObkp0N2o1eXZHMlJKOVBr0gHIAUFVX3lxTE91Mk1rLWgyUXZESk1lZHBBN1BYQ0t6S1NOOHdBX0xtaHhwYk9lTVJPVFBfeUVlVGI3Vkx0N3ptNVFybGNBWWdJMF9DckJ4ZXBsNlk4ZFV4aXdQYm5NQXZuOGpjdW5CcVN1OWswcTJvSkVkeU9PMXdrR3Rqd3NkTXZqRThzN0FyTXpGUk55YWEzNjFWd0xVSkUzVlFkRS1VM05HZzlXZnlBMXBuZ1pRU0V4SXNMV2h6Rm9Bcmg0SVRVOXlSamptTHRY?oc=5",
      "also": [
-      "Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai (The Hindu)",
-      "CBI Brings Back Key Mahadev Betting Case Accused Anil Agrawal From Dubai (NDTV)",
-      "Mahadev betting case: CBI brings back ₹6,000 crore scam accused from Dubai (CNBC TV18)"
+      "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway (The Hindu)",
+      "Woman, 5-Year-Old Son Among 3 Killed In J&K Avalanche, 1 Missing (NDTV)",
+      "\"Deeply anguished\": LG Sinha Expresses Grief Over Ramban Road Accident (Rising Kashmir)"
      ],
      "tag": "India",
-     "hook": "Also covered by CNBC TV18, NDTV, The Hindu"
+     "hook": "Also covered by NDTV, Rising Kashmir, The Hindu"
     },
     {
-     "h": "J&K: Fire breaks out near Srinagar's Dal Lake, several huts gutted",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2d3RkNKRi01QjJQdHJFQUJRZUZfS2lueGI3VXVVYjdlUWJJa0xTajlEc0p6UlJOaGNhVjhPd3Y4V3A1X1ZjUHI4ck80ZF8wZzdQVmVDYzB3MGJGc1hMY1pnUjNqWk9lenE2X1RnUzY1WGVJTFM1NThGNFNOTTFlX1g4R2c0bmpWVlZOaEpvdUJhZGszbFBVdVdWV3l0Y0hVWWVLam9oOG5ybmwyWXVXcW42MnR4d0NGd1ZtVk9BUHExOHk1N05EaXNn?oc=5",
-     "also": [
-      "Major Fire Destroys Several Houseboats, Huts On Dal Lake In Jammu And Kashmir (NDTV)",
-      "Fire Breaks Out in Houseboats, Huts at Dal Lake; All Tourists Rescued (Kashmir Life)",
-      "Fire damages 7 houseboats, 8 sheds in Srinagar's Dal Lake, no casualties (Business Standard)"
-     ],
-     "tag": "India",
-     "hook": "Also covered by Business Standard, Kashmir Life, NDTV"
-    },
-    {
-     "h": "Bengal school van crash: Accused truck driver killed in police encounter",
+     "h": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
      "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFVrOHJoWExJQ1JhZnhhUmtuUzV5SHVsLTJsVGZ3X1BVZnZYMVZBZFhsanh0YWRZTzRfYnphN3RObmVDeDQ1bGZQMnhhRnZtUkNtXzF5U21kNlVRLVc5LXY5V3hZeXl0X0ViTGZJVVF0RHhpQ0JlWWFjRlVxNWxaMVdYZm4xcjE2RHZPNnE3djJfTGk5MnVNcEJsYkdtUlRJQVNnRDF0TEl4bFRLZG55ZkRnWXFEMi1iakQzOFE2OXNpbXdYbExNVHBOVDZ5VmJ6OUxySFdFVWJGUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEo4Nmo0X0JEQnBJZnVqbjdRRGxsZG1jUXhoREc5ODdrR3dyUVpqZDVMajJZU1F3dXRXM1Q4SlY2M1FYYmJicGg2OFFBWUgtZ1dkQnJSY2UwMWZHWU9sMWtDZVBIWUt3bEJYTDBSU0FGWTAxcXlMTVRzN2tRU3MtMkJFMXRRZldjcllVOGxjd1NFY1BOMzAzVk8xckVodTJhVjg4eDFPNUJoamg2Y0E?oc=5",
      "also": [
-      "Truck driver held over Nadia school van deaths killed in alleged police firing while fleeing custody (The New Indian Express)",
-      "Nadia school van accident: CM Suvendu Adhikari visits AIIMS-Kalyani, announces Rs 12 lakh aid for victims' families (Telegraph India)",
-      "Truck driver involved in fatal school van crash shot dead in 7th encounter in Bengal BJP regime (The Indian Express)"
+      "At least eight killed in illegal rat-hole mine blast in Meghalaya, several feared trapped; SDRF deployed (The New Indian Express)",
+      "Illegal rat-hole coal mine blast in Meghalaya: SDRF begins search for miners feared trapped underground (Telegraph India)",
+      "Meghalaya's Rat-Hole Mines: Livelihood Or Death Trap? (Rediff.com)"
      ],
      "tag": "India",
-     "hook": "Also covered by Telegraph India, The Indian Express, The New Indian Express"
+     "hook": "Also covered by Rediff.com, Telegraph India, The New Indian Express"
     },
     {
-     "h": "Coimbatore murder case: Police release suspect’s photo, woman’s head not found",
-     "src": "The News Minute",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVU1SzlBaDNYbmJuMW1hSS15eF9vWkxEZ0U4VW84M1dqdzFyOFBRWVl5V3h6SnlkZ1dVeElvSGxoaTVNdjVQa3VRWmxxQXQ3enc2ZmZYQWdNMWt1ZTQ4MVl1UVlyc19JaEFHUHRDZ0Z5QnRvcmhjbzdTMTFXSDZURkZxdWhBT21Db0JZQnpMbFFNazJqd2w5STdYWEpjSmdHakFOYzdRQkM3LXpCalh5WlRvYlpQUQ?oc=5",
+     "h": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+     "src": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
      "also": [
-      "Coimbatore Techie Found Beheaded On Birthday Eve Wanted To End Relationship (NDTV)",
-      "Woman’s torso found in Kovai burial ground (The New Indian Express)",
-      "Birthday cake, 2 knives, beheading, CCTV trail: Mystery shrouds murder of Coimbatore techie Swathi (The Times of India)"
+      "\"Political Bluff\": Bangladesh PM's Aide On Sheikh Hasina's New Return Date (NDTV)",
+      "Sheikh Hasina to return to Bangladesh via Bengal route on December 28: Awami League (Telegraph India)",
+      "Bangladesh adopts three-pronged security approach ahead of Sheikh Hasina’s planned return: Report (The Times of India)"
      ],
      "tag": "India",
-     "hook": "Also covered by NDTV, The New Indian Express, The Times of India"
+     "hook": "Also covered by NDTV, Telegraph India, The Times of India"
     },
     {
-     "h": "High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch ...",
-     "src": "Live Law",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSGJpbkhkY3hRaGN0STNYN2R4UjJaQ2JrWTJCZl9XRERjVnFpbGZkbTBQOUNEY3dtdnM0cXV4eUlHUDJuMjgzNUtqVXBoZU0tNjdzekozR2RnZm1MVnp4eGZmNlpBTmd3azdsY2tXRGc1WkZFUW5pWXJ4OVJ6M29CY3ZHWWFtVWFGVTRhc2FvVENyVC1qdnRnSWptT3dVbndFemRBSFdsNEZmV3BVUGl2VkdHc1F1V2lXMXRKSFBQWWF1cFpBV1MyNWQ0REIxNjh6VG5yLWRrSWtJYWtS0gHiAUFVX3lxTFBiVU13b2RWb0k3Wmo4Yjhmek4xRzFGd2Fzc2ZpcEZHaUwydTNTOFZSeVFLVFg2d1BENHRnTXp4THNVdDNxRnFJeGFkeV9yb0tRS0hhMmJQYmVWeC1PNVpRU3BFSkhSN2xDOW1ob3BEOFlCejFMNHRuY3dnQjlNdHlQbHlQZy1nbmUxcU0xVFBvbHZCa3BGbnlWWXloRnd3bG9rNE5CWTJ6R3NLdGlRTGtORnRjTlhOT1JSeUJaamJLdmZncERJZGdudkhfSTJvaGM4a2xabXljTnBERWYyS0U1alE?oc=5",
+     "h": "Illegal Arms Unit Busted In Uttarakhand, Notorious Criminal Arrested: Cops",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEhOdzF6TTR4c1A4dlNWb2Izd1JUbGFmejl4TUNRVTJOaTBSVzdfUWRSSUhLWU1WUGx4R3JnUlV5bEp4Qk1rYjd5b1d3SkpySXdyRzFSYno0UGU1ZkdqS2lRUDJWdXl0YW43SkU5eVR2LWpIWHh0b2RqTWF5QWdoR3hQRERxYndzSUc4cElNM29HLWRIVVlydUZyS056ZV83Y0FvZWZoLXlRWFZSY1FnRFA3ONIBuwFBVV95cUxPUmdSekxQbVBzZzN4eFdhcVoxNkY2eS1Sb1IxRHVLZHdwRURlLTA4aFhyaEI4VlE3blF5bW1PZHc3WlpHTUtiNzFuNEY0VzliSEdqRmRHN1daYno4cXluUkptSlgxZWNqLTNPRU1Fc0pYR2x0b0lTTG0zMFVwbDlmYlBaNm5OdGVEcWZxWkIweWoxN0l1cG1qMWNHSWllUlJuY0xCdnVJY0YtUDc4NWRHeG1VUXpHc2Ztd2h3?oc=5",
      "also": [
-      "Punjab & Haryana High Court stays AAP government's financial assistance scheme for women (Bar and Bench)",
-      "High Court Halts Bhagwant Mann Government's Flagship Cash Scheme For Women Ahead Of Punjab Polls (NDTV)",
-      "Punjab HC stays AAP government's women aid scheme and publicity contest over Rs 12,000-crore outlay (The New Indian Express)"
+      "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police (The Hindu)",
+      "Police Bust Illegal Arms Unit In Uttarakhand Forest (Rediff.com)",
+      "Pakistani father, 3 sons caught red-handed at Delhi airport, Indian passport racket busted? (DNA India)"
      ],
      "tag": "India",
-     "hook": "Also covered by Bar and Bench, NDTV, The New Indian Express"
+     "hook": "Also covered by DNA India, Rediff.com, The Hindu"
+    },
+    {
+     "h": "IT minister Ashwini Vaishnaw on growing cybersecurity threats: 'It's time to regulate AI...",
+     "src": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWUJabWo3ZHE3QWhOcW1na2Z2VUJwQzZfZkdfTTY4XzRWMWFPZVQtNlM1OUIxWUl0cW5sN3A4NkwzVEFvbjdRV1NxSjRvM1ZSMWk3N0liaUxrb0ZDM3lZb1lxTEVaS3FaZkhsellmTGszZWhTZ1VjRURSYW5admk2NEdiUGtvWTVfMmpreUNkakJxNUpwOG5uZFZtXzRPeGRwdDVsbGh3bTRmMXdCMWxfcFVjOUg5dG5mM1Z0bVVxRF9ZVGcyNWo3aVdrUVhBbmJkVlRReUI2Y3VPR0XSAeABQVVfeXFMTjNBd19Ha2pKTnJQYXkzUTB1ZFhzUklRUGlXQnZNS3pHQUUtR2JrRHJqWVVqX0tvQU5GXzhkTlhRWkpTVWwtaUtGM3dWdDVFZ2d5ajFqMTFXTElsNW5uUHdrOHVxZUstcDl5a25Ya0F6c0ppTlZzeTZadjdKY0I5SV9YTkZkT0hhTmRXbVVXQ3lPYm1Yc2NEeFV4RWlWakFBWGU4Wndac0paZ2VvYURRYnZxWnVwVEc2TF91b3NpZWo4LTZTZ0ZNTTFmT201X0M1UFBWVDFhd0ZpY2xTTVBaaTk?oc=5",
+     "also": [
+      "Onus on platforms to create redress system for online harm: Vaishnaw (Business Standard)",
+      "Govt proposes messaging app interoperability, user verification to curb fake accounts (ET Government)",
+      "The Hindu Morning Digest: December 25, 2026 (The Hindu)"
+     ],
+     "tag": "India",
+     "hook": "Also covered by Business Standard, ET Government, The Hindu"
     }
    ]
   },
@@ -74,64 +74,64 @@
    "color": "#2c5fc9",
    "cards": [
     {
-     "h": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News",
-     "src": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUUZ4ZHJRMF9wVnozNENEdzhydVhXTWpYZThIYjl1TnlkSDAwbFhVbVdkaUJkd3RYUnNFRjhOZnVEMDRHMnQwcnJ6UUR3NkpyQXExUXRFRDc1NmVndURQWVlfc0YwR3VBaGJNY1NsUWhfOUxDbkY4XzJLMlJlX3MwNFRoM1pqdmthT09nOVlNZFFKVDkyYW5XZ0ljT0R5M1NSVmRzazN3MUg0U3dzX0FGYlVHRXNkZnVoWTB2dHB0TGxFLUZraHMzOXdtX3BiUHU0akVPT0x3YThQWkt3WTBBbnhfV2tTYkdlcU5tcTRNLTZvRE9UNzBRVkFYdng4RFJ6Y3dPblFyYjdrX1pHQVVIcXNGdzJKSWsxeVRDSy1iQ3BJc0Z5N2N3?oc=5",
-     "also": [
-      "Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile (Gulf News)",
-      "US-Iran War Live Updates: Trump says Nvidia chips in Iran’s drones ‘aren’t very good’ (The Indian Express)",
-      "\"Iran Won't Be Around Unless They Behave\": Trump's Christmas Eve Warning (NDTV)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by Gulf News, NDTV, The Indian Express"
-    },
-    {
-     "h": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQ3BtaFVhU2ktTHJNbk1xRzc3MnlOTkdvRkVCbkdGM2JlSmY0bVhPVFNoMXI4d3BGLXF6dHpNdThESnQ4S05zZm5hMXJ3SnhTYVVKSEtMRk00VnpYaExfRUhOaFhwTGQwRzZrT2VfZXk3ajFBQUVqdEFrZ2dSdkJxOE0ycFZrV0FaU0FfaHA0WkdrT3lNTzlrVzJ4WDh0QmE3SVpYOHBleEZyREFDajBadllyM0NvekhaUVB3X09iSjVkVFpSUnRScy1QVXVDQU1pNWF2cmpYYnVVQzRnbENRSml0dlpjOWM4a21KdVYzQ29xakFmT0VqbC0tYzMzVjRFYnpIR9IBigJBVV95cUxQM0NmR2s5MjNiRDY0WGJTRVl2Tm5KV295aU9pVnQzWlc5d3Rqc0NmN0g1a1Z4ZHBucXlGOGp6R1haX1ZBVGUwczVWZk5CY2UzUnltbWRtSlZvSllFTU9mRjFVc1F6NnROaEVHcl9ldW41WFRWc3pyMk5uSnZXOHJ4U2pXZDVyQmRvV2pJdVl5VEM3Rl9Jd0xxS2dfSGl4dnVyQTlTQWNxRXRfOTRMQXMwYVJMdzBpZTNoYl9xdnV1UjFLMUU4OW1kVnpXeEcwNGNEbUhKUWVJejdnREJiQnlzNS1pLVdZTmZMeFdZdGlpbEF2Y19RYmxWQy1VRFpFMDJKRGpIN21UZ3FZZw?oc=5",
-     "also": [
-      "'Contrary To Islamic Faith': Maldives Imposes Nationwide Ban On Christmas Festivities | World News (News18)",
-      "Maldives bans Christmas in crackdown on non-Islamic festivals (Firstpost)",
-      "No Santa, no Christmas trees? Maldives moves to stop public Christmas celebrations, warns of legal action (Moneycontrol.com)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by Firstpost, Moneycontrol.com, News18"
-    },
-    {
-     "h": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-     "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5",
-     "also": [
-      "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' (Reuters)",
-      "Trump says Cuba is in ‘very weakened state’ amid fears of possible US military action (Telegraph India)",
-      "Trump issues new Cuba warning after Christmas calls to children (Yahoo)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by Reuters, Telegraph India, Yahoo"
-    },
-    {
-     "h": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-     "also": [
-      "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC)",
-      "Pope: Christ’s birth answers the longing of men and women in every age and place (Vatican News)",
-      "Pope Calls for Peace During Christmas Eve Mass (The New York Times)"
-     ],
-     "tag": "World",
-     "hook": "Also covered by BBC, The New York Times, Vatican News"
-    },
-    {
-     "h": "Indian Bus Driver Shot Dead By Cops In Singapore Wanted To \"See Aliens\"",
+     "h": "Indian-Origin Woman Shoots Father, Siblings At US Home. Brother Dies",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2dvV19vX2taSmxGeU1yUHdHZHpQdzJxa2IzUHQwR0lQY1VRSGtBNXprRk9VRm43WktNNkhscXZhOXdMZUhfdThIM0FjXzY3MVB4NjFTbWxKZDAyeDBFWmI0eS1mc2JoVFBuZG02QnFNaXpOdllmRnpjN0xIQnYwX01DeWI3WnltUllxRDhLUDVfNDZ0MC1UTzBXSDgtQWc0MEJyMXBFVkRZQklWMk1J?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZEJZV1pfMlQ1WEFNbFNaNDMzOHJ0R243ZE10SDhkcjZ5ejBxekhSRFYwcFptZHVUc3ZlamppTXJqcWtOUFpvWVNuSGN5ODRIbFprRWRKQ1FlMXY3aTB4ZnFEZ0R6SmJxMGwzak5MQ3hCbkNNQXVrNmtmZ20wRDJZT0FocDZDRm8yQk8tY1ZJLUVVMS0zTm56WU5RbVgyTzZEWG5UWkFMN3hPSFlIVmpTV21ia3J2QWxDRzVBZHU4UzV0VWE4WmdJOW1jWkF5Zw?oc=5",
      "also": [
-      "Indian national shot dead by police after two-hour bus chase, 21 injured (The Hindu)",
-      "Singapore police shoot dead bus driver after 21 injured by dangerous driving (ThePrint)",
-      "Indian National Killed After He Rams Bus Into 45 Vehicles, Injuring 21 People | Vantage (Firstpost)"
+      "Indian-origin woman fatally shoots brother, injures sister and father during domestic dispute at Kansas home (Hindustan Times)",
+      "Indian-origin woman charged with murder after shooting siblings | Tap to know more | Inshorts (Inshorts)",
+      "NRI family tragedy: 21-year-old Indian-origin woman Neha Thakur shoots brother, sister and father in Kansas apartment, brother dies (The Times of India)"
      ],
      "tag": "World",
-     "hook": "Also covered by Firstpost, The Hindu, ThePrint"
+     "hook": "Also covered by Hindustan Times, Inshorts, The Times of India"
+    },
+    {
+     "h": "US warship spotted off Cuba, aerial tanker movements detected: Report",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmVPR2NvYjJMQ05IU2Zna3U1Nkk1aHpWQ2RyRDJCNHZCdDBuZ1p5QzN0TlZuTE5FNmM1V1h6bmF0VS1qUjc4VWcwMnRGb2pqQWhZOHFvclFCaFgzRzVwVlgyZkY0OGI1VjRnWDh5bHpWejNCVWNlWWdHSUE2b24wWk05b1Vxc0Fsc2UteWVvd1lhUUdqMVJTQUxvdEpKZHJYSEk4RDRkS215OGVBQVkwZlg3YzBULVNWMTllam9IN015bUJ1U1JNS21mRFJIY21GVkRxZg?oc=5",
+     "also": [
+      "US warship spotted off Cuban coast as fears of strike grow (Al Jazeera)",
+      "US warship spotted off Cuba as fears of military strike mount (Reuters)",
+      "Trump says weighing whether Cuba military action necessary: reports (The Hindu)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by Al Jazeera, Reuters, The Hindu"
+    },
+    {
+     "h": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+     "src": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOW5LMHgzZGkxWHpxd0J4RFRWNHZhTWk5Ui1sVFRaMlNZcFdLRlQzWnZzUTVjNlRUUnk1c3JPUlRvNXR0VFFZVWhkOXoyU21MWkRsNlJtazQ3dmxDa1hja0J0M04xTE1DcmQwZkVoY0puS1N0dTlfVFRJQTRnUzFtQWxSci1tSGJ2eW1lckRjQzJYZkViNDFWSGljZDJZczhRYkROQnNPVDlzZ3Ywa1HSAbMBQVVfeXFMTVRCeERROFJMcWl0dU5wZVAtSlNxbW90MHd3WjMwWGFVa1U3YW5wcTR6V0JGMjZXWXdzTHl0cGNRMmxjcC1xR2VRNnRDQW40T3N4cGJlZVZZSnBzR1hGNEpLYnFIV0tmZXgwalY1QUFjV0ZVZWdCNnlfSEdnODNrc1ZwWm1qbGJfWEgzUzlGbGphNm1LVmRIZnJ1Rl9wYU53RTBLdGNYRWRIS0lWV2FqZFcyU00?oc=5",
+     "also": [
+      "Israel PM says will reinstate regular briefings for opposition head (Gulf News)",
+      "Expert: Eisenkot's push to reset US ties faces tests from Iran to Gaza (CGTN)",
+      "Eisenkot calls special meeting to tackle racist violence amid wave of anti-Arab attacks, incitement (The Times of Israel)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by CGTN, Gulf News, The Times of Israel"
+    },
+    {
+     "h": "US military says no major long-range attacks reported during Ukraine ceasefire",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+     "also": [
+      "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor (The Guardian)",
+      "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations (The Hindu)",
+      "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end (DW.com)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by DW.com, The Guardian, The Hindu"
+    },
+    {
+     "h": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3F1M091amxJWERMbkZnVmtkaGZLOXlQT1o1eVNaQ1VNOHByWVN6Y3RiU0s5MWVPRTczeWp6SW4zN2x0T1dtOXpxRXRZeDJ1MFZrMWIxcWV5cnRqampZOHVmVFpiWW9rRG9VRXhGWXhWdGx0R0ZuOEFvWEZrVVB3RC11TXE1NEVBc0hLY2hWaldmT3hENmNDa1lNS1JaMjI1MWs40gGrAUFVX3lxTE1RM2xJa205M3JxWmxXclROSmkwMzN2SGE3a3JrdldKb0xLS0xPQlcyMWRlenVGS0xWZ0d5UlpYYVh5aGEyYS1hUWtBUGdXOEdLNXlMdHlKcUpNYXQzZ0lxT3RoYTRGdDlBSk9NbUJKYjNkaUxqeXZVX0NwbXJ1aDlKb2paUEdLUl9mUEFhTzNKYTEycThxWU1fZFBtTWNjcVB5RWlfR3dicU54cw?oc=5",
+     "also": [
+      "Trump shares Christmas message on crime, midterm losses (The Hill)",
+      "'Sickos': Trump's Christmas message targets crime in US cities, illegal immigrants (The Times of India)",
+      "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration (Al Jazeera)"
+     ],
+     "tag": "World",
+     "hook": "Also covered by Al Jazeera, The Hill, The Times of India"
     }
    ]
   },
@@ -141,64 +141,64 @@
    "color": "#b8336a",
    "cards": [
     {
-     "h": "Trump orders review of offshoring of American jobs through GCCs",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWZaMHYzUXVoLTB3SXhvdEVGLU1BSWVLUXBXNGp3aEM5eEk3dkhGZ2pvUUtwMy1tcFZ3ZXBDU08tTFZIOHVmQzJzdnc5Qm1JbkwxNWVyN3ZIR1FJYzQxYnB2cWNha3hPS1pMSFdTVWVXRU1WSkl4NWNtSWdBTF9qY1VQOTFyZGhtNTM4TGtfYjlhTWJCQXBIZFFsNlRENHNkZG0xc19BeDBQbUJVZlc0dl90ZDg2NUR4LW4zM21uUjA4akNlSVHSAcwBQVVfeXFMUEM4MUt6NzRta2k0bldiMmFTY0RnNkx1OWxuUW1XcEs4Y3BPLS1VSHhTcHNCZEx4NGIxZFZBWDhDb0E0T0NWQU1nalZrZm5vbWVTQUZjNmlRQm54R2JrMHlTb0gyVXV6bDBWb3V6Y3VHRk81aHcyREEzek05aWlGdU4yaDlxLXVHakRHQnpNNE9JU2pqNzVFUTdtUDFUYkx4U2xLQk1DdlNaMm5JTXpCRUN0b1U0c3Rua1A5ZkdBZ0M0MFIxSE05LVdTZEk5?oc=5",
+     "h": "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjYyd05YR2duR2RPbW5EV25WS2ZjZE5HWUtray0tM192cjUzOFdrNkZwRnZ0S1Zsc0RraGlMT2N6cl9lQkUtd19XWHdlR1JGSjR5LWpueHBOak5RLWtrMXhwdTA0VklZZmpIUTI3WDBTSDFyV0hVNFBMUTRZb1pFZVB2WVIzUkd0OGFkdnZIVFlNejNIMGRZeW00VGlEcXFUQmxhMXBpQnVqWno5UUtSdlB1MGU4RWVaUlVpUjIzWnprVWt1amc?oc=5",
      "also": [
-      "Trump's Offshoring Review Rings Alarm Bells For India's $100-Billion Industry (NDTV)",
-      "Trump’s offshoring alarm rings for India’s $100-billion GCC industry (The Economic Times)",
-      "Trump targets white-collar job offshoring: What does it mean for India? (Business Standard)"
+      "No payment, no space: AAI tells cash-strapped SpiceJet to vacate several airport offices (Telegraph India)",
+      "Erez+israeli+to+step+down | Tag | hr (ETHRWorld)",
+      "SpiceJet's financial crisis deepens as AAI asks airline to vacate airport offices (National Herald)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Business Standard, NDTV, The Economic Times"
+     "hook": "Also covered by ETHRWorld, National Herald, Telegraph India"
     },
     {
-     "h": "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards",
-     "src": "Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQVF3R214ZE9kMUVpajVaTUw0LXFzYUhfWGNDN1BJckV4eU56VFpFX1NlSnZROUlnQ2FTQWtWMzZjNDhuT29NT2wyTlhPZ0lpOWs0eVp1bVc1ZkI4SDloaTdKNWIyRzdhb01DTXZrRGVzbnh5Wnp6bzJiTEtacEltN2lKc0ppLUNXR2lTNWwweU44clpHNC1KVmN6OHlRdHduVEpvN1BoZ2hOUzJ1WXlNQ0dQWExHU1BXU2R5WUNfa1BULXhGVDI1bHZSSUptV2tQNEViNGlIbTh2RXgwVFZNX2FySk5BOG51SV95cGFpYmpLQdIB9wFBVV95cUxOZWM5bGtoNEJHOHlfM3NoeVdSMkQ5c25mdjFRM2N1bnMtR2pLdDg1bjNyWW53bmFjTS0xNDBuYmFDTXdlVXljSlRNd3dVaFlJdHVHbk1GTUs2U2Z0V1d4Sm5lejFjTWlTYnVZZVdRZFBYQmlLUkdtQW1ja2c4X2Vqb2ZiVnJhdHo4Um14eGozdmI3ZEVqS0xYdXF1Y29kdVByaDh0SW9raHJhN1QtX180WEdwbUVCVUtzQVJrS2pLeGZKSHNIOTZtcWZuSFYyUkxGR2FDSTE5N3ZzVFh1aklMTVR6eXF6VjlKTENQX0JuLWIxSnJTVEtN?oc=5",
+     "h": "Gold Rate Today December 25: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+     "src": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLXY2VC1WQ3ZsSVlxX0ZmTmJBSUIxelBzam1YSXp1b20yNkE1OTZrcEZkV3hsWTZOMkgyRk9wbGR0QkhFaTZ3VGk4WTlsZ0NhTkFqd2p0eHFwdDhnc1V3TllMUzJxVzBOYnh5ek1CQ3cyQjlMMlRJWFRhUExZLXZXenR5REo0eGlFdzR0TVcxU3ZNREo0TkZGU0htdFlsU2dWWTBVMWc1VmpqcHREMS1vMmJYR2NtTmNZaEJ2MGphbTlJS2pSbTc5UTRqYWh6RFFqV1AweHJHdG9uclZWVFVqSzFMbmZCVkJUSHZqUjVZclZrSWFjQkNkVE1pX1pCUDNoVzJZRVhwc1U4a2ZRMXN6MThOSEpVQdIBnAJBVV95cUxOcVlhNkhFR1RUdmpFX1diMkY1OXo3dWhGcUJOaXo2dHNOb3FEUlNFdlBKRWlMQ0tBRHNUTDItZi1RTDQxeU1sSVBDNHlGREsyYVNkWnF1T2lfSVhYWjlQd0w4SnRoWWhaUEk4ZlhkTjBaY2M4Qlk2S0lDQkxxeV9RWVBGWTJWbGNlLU1vZWliSVV1dFktb3R6S2NvbmE3bWsyb0tkUHZpQUNEOTZQWnl1SGtHRWtvMFo1VWZyeXdvSk5GZXktNHFickIxXzEtb3ZsR2Y5cXlJcUw2X0lGeExrRXI4V2VzMWZYMFVVSWppR3J1ajhNNFNEeG9iOTVxTlBnUDBfUVJxVllSdURuREluejB6RVR2aGdKaTV2Mg?oc=5",
      "also": [
-      "IT Ministry puts out AI regulation consultation paper (The Hindu)",
-      "MeitY proposes AI framework to extend accountability across lifecycle (Business Standard)",
-      "Govt weighs new law to regulate AI amid concerns over deepfakes, privacy (The New Indian Express)"
+      "Gold rate today Noida, Greater Noida, 26 December: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams (Livemint)",
+      "Gold, Silver Rates Live Updates On Dec 26: Check City-wise 18K, 22K, 24K Prices In Delhi, Mumbai, Hyderabad, Bengaluru, Kochi & More (NDTV Profit)",
+      "Gold rate today (December 26, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq (The Economic Times)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Business Standard, The Hindu, The New Indian Express"
+     "hook": "Also covered by Livemint, NDTV Profit, The Economic Times"
     },
     {
-     "h": "From Bank of India to CSB Bank: Cyber incidents put banks’ digital security under scanner",
-     "src": "Fortune India",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUY4dFZ2cER2eV9QYWJBQlVEaG0tUjRUMDZkWkRyam5nR2N0c0VZWERIem5YUXdFTFdNYUZpSU9WZmJ6cGVmOExKcnN6RHloWktmZDB4d0pFVDdNN0wwaWgxMGRLSjRwX1ByTnRpY04td1FTbGhjeUZyd09GWkpyS1VWZWdJQTZLUG8xUWZydmNROHpjQ3FDWHRRbW4xN1RnUllIeWFRb3VaTS0ybklBRDN2WmtzaXNmTldhVWFjR29YM1RMU3d6VWtSZWhfSzQ5M0NsdDliLTRWMEs4WThqSnRB0gHvAUFVX3lxTFAtTVdFZ3hRaTNQMGtKaVk3RkdsMUFfenMzRkVEXy1Kd0ZITUcwZ09Cbm9XSU1EZ3FRY2NNb0tudE1GZnpkZVFURG1wekdHaXFORUFiMmxrVjFsaXpyN0dNQjJaaXRlcld3OWhpRVR5a3VGYkMtNGJXekNPNXF6M0ZtQzZ6aUxISVo0Vl9uUkd5c05oZkhUcDdMX3FGZGhwWVpfOTN6U3kwUUh2Y1hRSU4yT3A5UzZRdVMzM3hvY3BRR3pWVXUxaXV0bkdvdk5xUmdOQW00TUdMb0JoejlQYm5DRXRPNGtWQU1IVUF2SWZJ?oc=5",
+     "h": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
+     "src": "bfsi.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5",
      "also": [
       "Banking cyberattacks mount as BoI, CSB Bank report security breaches (The Hindu)",
-      "Bank of India suspends digital banking services after cyber incident; CSB Bank reports unauthorised transact.. (bfsi.economictimes.indiatimes.com)",
-      "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event (The New Indian Express)"
+      "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money (NDTV)",
+      "BOI halts fund transfers after cyber scare; SBI Life flags security event (Business Standard)"
      ],
      "tag": "Business",
-     "hook": "Also covered by The Hindu, The New Indian Express, bfsi.economictimes.indiatimes.com"
+     "hook": "Also covered by Business Standard, NDTV, The Hindu"
     },
     {
-     "h": "iPhones may ring at lower volume in India for first time as smartphone sales expected to dip 10-12%",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObkJGcWhwU0M5OW9NUTE3Z2FDVWllMWx0T0NTNXNNeVdIMEtpV0RoX3hYbW0waHUxWDVhNjlOQWpibzdhYTZTM3JXQ0NUcG5NdG5mdFNYWEhZU256STJ0alh3bFkzOUxkeS1RNlZwZmVueUkxQzFGbS1TOEdCekRqdFh4Z2MyRGdDVXNYUjJCV0NXM1JkUmhHeTE3cDVBcEZHd1VhNW5CMlZPTWI3UW9EWTBSQ0UtNnFCLWIwdWxLbjUtSFZLS1Jfb3dJcU1lRFBWdnpaM1MyOXFwakttd3F2YnVqdGZJbXplVktwNlYyZVNLbkdvWWgyOFlQVUN0clppcHZZVXhGUjFqMEh6Y2FnWGJUZjZsZw?oc=5",
+     "h": "Trump plans to sign bill restricting China's access to AI chips, risking fresh trade tensions",
+     "src": "Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLWh6dURTMlNzTk9lNUVsaENkcmdLb19YbnF4UTV0eDgtZ0dGZkpnTDFkNG1GMDVOd09JVkwxbGtIQXcxNlM3RTdTX2E3bzQ4eGhJNFlwbmk5MkJnZ0NwLVVmRWFvV2t0YVMzWkVlQzZucDFYWkNKOFh4NE9SZHF1cVhjTFZQeDc1RzZVd01nOFVYQS00clpWZFBERm0zREpFaHRtZzBCbHJBVEE2T1J1QlVLUllINHZFTE54ZFpJdE93VlhKd0ZZbkZicG9xcFl0OGdrTVJ2cU5LOEJRQlNRdkRoY9IB6AFBVV95cUxOSHZkTGxHVFpvUnY0Q0MtYnZnbWpaUFJmbklVWTdhbk1NcTFZbzYwZkVYZWN4STgzRnBLd3lkU05mWUtxSEJPcXU1bkpTZUVzamQ0Ul91OElzU3Juc245UWlKZVBGMjJnRjB2RGtONVhSRWFYOXZ3Q0JxN0pNTEZSME0xdkNLNHFlS0MtZHczRGRaRDIyUDRLZUtjdUtSbWVXTkdnbjdsdjhWclZRQ2MzWjVKaE45WGo4OWlZUkw5b3Q1bkhsa1A2ZXNibVlJRGhxdWlzV0x1OUN4TDY1b2IzRmxoWEdMdTlp?oc=5",
      "also": [
-      "India’s smartphone market forecast to decline 4% in 2027 (The Hindu)",
-      "‘Price of entry-level smartphones to hit Rs 20k in 2027 on RISING costs’ (The New Indian Express)",
-      "Budget phones may disappear as India faces another year of shipment decline (Business Standard)"
+      "China warns of global economic chaos over US chip law (BBC)",
+      "Beyond chips: A new chapter in global technology governance (CGTN)",
+      "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Reuters)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Business Standard, The Hindu, The New Indian Express"
+     "hook": "Also covered by BBC, CGTN, Reuters"
     },
     {
-     "h": "FM introduces banking reforms bill in LS to raise FDI limit in state-owned banks; referred to Standing Committee",
-     "src": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQnhvSmVmVkJQQ1Y5d1VCLWRYMk9ibnhTSTF5M2p4clRiQkQzLUVuOGJWdFFGV2hhZEhUV3E3c1VwMU1lWTcyeFBNQ24ySDdHMUNiM0k2WWItYjBhV01HZm5mVGZmWjFncTNxMzczQV83VjJ1anNFSzZuYmJEQ1VpbDdNb0t3d3ItM05DeGFVV0VkQkYxelhDemhseF82LUVJYlFORmJ3NXBQam0zMUxSLTBadGVzWVhwLVdpUXoyT05oYWw2dVNrYjhWZEpSTlpReFNPOHBrNzZWYmVCRGhUSXpOSUF1MTJmaDlEcjVWRTBOUXhf0gGCAkFVX3lxTE9UWjNFMWxKN2I4VktMX2hjZmtqRWpKR0U1R0tsekUwSkZ2eXdJYnF2b2l5NnQxZ1RKdnNsZnVEUnRGZEFQZ241QUVvOTRhUnh3dENNaEFCc1RXY05tUHZmOFZVQXBLQlpRa1dfMW1weHQ5bC1ldnM4N1JYR01RQkpLU2tkZzk5ZTFMTkRESjhWcWlDellmN2FzdGgxUG1XY0szRmxkVmlVdXBOQ2ZFcWJ4Y3lGTE16ejRRMmNsX29obDdVYk1qVFI3VDBvWEpHZjFfOGlkSTZnLWFZVkRHTHdPTXZEQWx1dnc3cllWTlNUMFR5OUlqcThBa3lXMDRrakZRUQ?oc=5",
+     "h": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG1idHlVVFZBYkJxeGFlanh4R0lYdTM4OUk5WFUtVW9tV0RLNWtUdDBPRVZlcl9SM19CV1NWcnpWSm41c2sxZk1tamktaGw0WTIwTzRyX192SkVQNy13Ujl5YlYtWFR4bDhtdjVvbWJaTHBIemNLcUl4V3h4MXR5QjFLVmplZ0dJWVYzSHRnUnRUbjJRQnpyWVIzUG5kYlhMTW02YVgtcGkyZmpFZHM4?oc=5",
      "also": [
-      "Banking reform Bill: Can higher foreign investment strengthen India’s public sector banks? (ET Government)",
-      "Panel lens on plan to raise bank FDI limit amid fears of public bank privatisation drive (Telegraph India)",
-      "Banking Corporate Governance Reforms Bill 2026: Raising FDI Limit in PSBs (Drishti IAS)"
+      "Centre mulls cap on airlines’ bilateral flying rights (BusinessLine)",
+      "Government mulls easing pilot notice periods, relaxing international flying rules: Report (The Times of India)",
+      "Govt plans to shorten pilot notice period (The Economic Times)"
      ],
      "tag": "Business",
-     "hook": "Also covered by Drishti IAS, ET Government, Telegraph India"
+     "hook": "Also covered by BusinessLine, The Economic Times, The Times of India"
     }
    ]
   },
@@ -208,64 +208,64 @@
    "color": "#137f74",
    "cards": [
     {
-     "h": "Optimistic leak says iPhone 20 will be lighter and have better battery life",
-     "src": "AppleInsider",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUY2dFhDRnd6QWh0WVNBU0hNTlRTRlZDeExacF90a0EwQnlnMGU4eG44LVBBVGwwcHpvQ0FCUlVYVHRKLTdxZnNVSTllMVNGZUtfR2dqb0FLQmJDSzJVTWFLcU9kUEprbTBXV0hianNic21SMjgtbHNRc3dBZGd6WEF4TUJValM2TTdkWS1MSTNVMFdmRVJTY2NsR0xzXzV3TVZGVnB6M3QtMXgyenNGUWc2OXlTZ2RMY2c?oc=5",
+     "h": "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news",
+     "src": "GSMArena.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B0gGiAUFVX3lxTE5UQjlLTzQ5ZkRldWE1RzZqZFNadkdSUWNzTGlhQlZITkdFV1pkbjRmUGg5S0JnOHdDbEhZNFdnUDIwVzNCdnl4WDFoZHNIU1d5dDNEQ0RFX1ZacDg3dHY2ZGR1Rm91NVZURzRaMmh6Yk1SbHFoc2hCclJLU1JzOFhhM2U2ZTFJc3BEa2dkZm9rS3c4eTFYOUE5NVVKZzNaUU5kZw?oc=5",
      "also": [
-      "Why Apple Scaled Back Its iPhone 20 Pro Redesign (MacRumors)",
-      "iPhone 20 could be thinner and lighter than iPhone 18 (Firstpost)",
-      "Apple eyes mega 2027 launch for iPhone's 20th birthday (The Economic Times)"
+      "Apple manufacturer leaks iPhone 20 Pro (PhoneArena)",
+      "iPhone 20 tipped to pack a larger battery than iPhone 18 despite being thinner and lighter (Gizmochina)",
+      "Apple’s apparently final iPhone 20 Pro display design leaks on Christmas (Notebookcheck)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by Firstpost, MacRumors, The Economic Times"
+     "hook": "Also covered by Gizmochina, Notebookcheck, PhoneArena"
     },
     {
-     "h": "Nothing Phone (4c) drops the transparent back and Glyph lights ahead of 28 December launch",
-     "src": "Arageek",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM19iampfb0RwSFA3bUt0eUFJZUlMaVZ4VjFhQ0ZuOEVSb3FRQnFEWkducmJXdE5LS2lSY1hfNW15X0ZBTVFnUTljb3BrNU14dDFPSl9PWHFxMXNOb1owYWdtazVvTE5ybUhWT21UX2RqcHdjRlR0OURmZjluV19DTXRCWEd4Y1JVNFRaRlRLQ256OElldGlkT0hXaGxITnZGcDZXNFU1T3hocVBNTGhsTm9Nc25UUQ?oc=5",
+     "h": "Oppo launches 5G phone with huge 12,000 mAh battery, dual 50 MP cameras and up to 512 GB storage",
+     "src": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXFhSFlQQkpmTlllcExMS2VaeDRvRGlsbzVBYXd5dkJIQXY2NndzTDRueXpnSjBUa0g0VU03VUhGbldab3BGMWl1TS1yZDEyTXpFaEp6WTJGS3hjRXdjems0Nk5wbFRnZGlFWTMtajhWeWtYZWxhQ3prSkVrbmQ3ajlRZjFWRnVfTXVWc2JWM2IxckxFdGFiTEloZ0ltaHpTS0VyUHVvWTNFcjFaem1DQmtWaXhOVkl4ZWowdEZqck9vVEo2ZjdRV0ptZ05VSG5sQjl5RnBObw?oc=5",
      "also": [
-      "Nothing Phone (4c) to launch next week, design teased (GSMArena.com)",
-      "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28 (The Hindu)",
-      "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet (PhoneArena)"
+      "Oppo A7 Ultra goes official with a 12,000mAh battery (GSMArena.com)",
+      "Oppo's latest mid-ranger is precisely two leaps ahead of the Galaxy S27 Ultra (PhoneArena)",
+      "OPPO A7 Ultra to launch in China on December 24 with a 12,000mAh battery, Ultra Drop-Resistant Glass (91Mobiles)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by GSMArena.com, PhoneArena, The Hindu"
+     "hook": "Also covered by 91Mobiles, GSMArena.com, PhoneArena"
     },
     {
-     "h": "CERT-In Warns iPhone Users in India: iOS 27.3.1 Is the Safer Update",
-     "src": "Beebom Gadgets",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbll5WWZ3SFNWYTdFYzNPS0lxeFZqZFM1anVQRHZEakNNbF8wYWdWY1liQTlmd2ZtX2hDcjhuejVMTzlHXzVFbGtSMDBENW5paVpFYWpxZllfTURWVFBnNVV1MFFMODZPOG5zeFV1bmluUV9RV2c?oc=5",
+     "h": "Do the Zeiss cameras make this one of the best Android phones for video?",
+     "src": "Notebookcheck",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkNyM1BuTkVGLVN1TElidmJmWjJlVXBPVmtYVVU4ODNqLW85TmtHbTVQOEtyQkw3bnVEQ1RjSVpJYVdIUGZCS1V0QjB4WHl4M2I0YnRRMnNTMmxvay14dnVidlRfbndwZGh6N1dOS19UU19HUzBEdmoyQXR3Wk45Q183aUNxTEFzYnJ5M0JPYzFZY2VYTDlYVjlRSFJKMENBOEhmN2liUGp1RWUtLXBKNWtRd1VWNlk?oc=5",
      "also": [
-      "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know (The Indian Express)",
-      "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks (LinkedIn)",
-      "Security alerts for Apple devices, Google Chrome users (The Times of India)"
+      "Vivo X500 Pro Max vs Pixel 11 Pro XL: Is the Zoom Kit Worth It in Malaysia? (TechRepublic)",
+      "vivo X500 Pro Max Review: Feature-packed flagship for creators (FoneArena.com)",
+      "vivo X500 Ultra Could Be a Camera Monster With 200MP Zoom and Gimbal-Level OIS (Nokiapoweruser)"
      ],
      "tag": "Tech",
-     "hook": "Also covered by LinkedIn, The Indian Express, The Times of India"
+     "hook": "Also covered by FoneArena.com, Nokiapoweruser, TechRepublic"
     },
     {
-     "h": "Astronauts spacewalk to fix International Space Station cooling equipment",
-     "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVZ3OFNqcEgzaDlVaGZGOG1JdE9ubXlJZ2tYTTdjNlFQc2wyYlVfem51UlBybm5MUHd3V3MtcnJ4TnBwMnA3R2tVVVNPT29tYWp3QjFsZXhnU3F0Si1wN3UyS2NkUENoQVNIeE4xbUFGMVB5bFNaVUVPc2xtUXA2S0EyM2I3RGF1SzFDTk85NHNxc3JJQUh2TGJKRzVCRlVqZHFodU10VFhoSENKQjRUUmFRdnM1QdIBuwFBVV95cUxPNFAzOXd0alVqQXRYMVAtc1BoU0ozUXBLaDItLWdzMW5qeTBSZmtRNTlDSjJ4QzFlaW9KUFZ5ek82d3k5V0lGMzg5SlJ0N2JGbkR1YmJRcDlFZElydTlNbnI1V05NeVNiVk5Hdl9oeS1oX3RQc05KRXFHWnkwcDk4WFMyQmJRSGtRTE0yb09ReTVxSXFFN1BEa1dtbWI4aGRQSEgxS0V4SklYcXR2YkRFLS1TbXdXUWN2WlJz?oc=5",
+     "h": "Astronauts conduct 6-hour spacewalk in bid to repair critical space station cooling system",
+     "src": "CGTN",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVZqZEJfdm5Dbjc5NWdfdHlYekNxWTVuRk02bnBOSFotZjhxSnQtaHNUUktpVFlqRXZWYXdIV3AyVjZpR05HSnMwVTJETDJ2MkVHanhkclM1QXZCN2VER2hUVGxhS0U1R3pEWlh5QkU5UFU0VGhtWEZoNjJyMnJhMVg2U282Mjc5R2kxcnl2bDE3ODNmQXhPZElaai1idWlCOUdRd1hHQ3ZGQ3N3LUdQemlSdE8zVkV4ZUZ3U3Q2NUhoTDdu?oc=5",
      "also": [
-      "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system (Reuters)",
       "NASA Updates Spacewalk Dates to Replace Space Station Pump Module (NASA (.gov))",
-      "Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure (CNN)"
+      "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC)",
+      "Indian-origin NASA astronaut Anil Menon worked as an emergency doctor before going into space; on Christmas Eve, he stepped outside the ISS on a seven-hour mission to help restore its failed cooling system (The Times of India)"
      ],
      "tag": "Science",
-     "hook": "Also covered by .gov, CNN, Reuters"
+     "hook": "Also covered by .gov, BBC, The Times of India"
     },
     {
-     "h": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the sky",
-     "src": "Space",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTZEc3lmUDZENGdJMzl0UGpuYjVsdUxLdEp2OUJmZmxvV082Z0VUQnMzZlBsUGRZeloyWUdxUVIweUU0ZDctd0VlMUVzTVdGeW14YlBqemctZnFXN196RnZNNTBqb2FqaDUxOGFDS0NyRDE5cHVmbTlKMWNPUmlXdE05bHZlZ18ycDNldjZ5VnZaejZyME1NR1I3U0x1b1pWRENtd2Vxb1RHM3lKODZJZnpyYnBGcHpVRlVJalBDcGk3bnBTYmJBSk9CMk5lZw?oc=5",
+     "h": "A Cosmic Reveal: NASA Shares Image Of Christmas Tree Star Cluster",
+     "src": "Sarawak Tribune",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUF9uTjFLemF4U2xpS2syMUtaZE02SHhuOHNkcXZESDN6WjZDdVN0WDdRVVRlM09MZExsRVVBaWFoLVVEdmRldUdFV0UwQ2NfR1hXVDlmVERWaFBWRWpVYkxJdExpN09nU21iWWU3ckh1elRvcEhXVDFmWXV3VFhheHZkODVLcUx4dnJGSUNfYWV2OEhyWlpoVmhzNFU?oc=5",
      "also": [
-      "Supermoon and Christmas Eve: photos of the day – Thursday (The Guardian)",
-      "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines (Astronomy Magazine)",
-      "The Final Supermoon Of 2026 (Rediff.com)"
+      "Nasa shares image of 'Christmas Tree' star cluster on holiday eve (BBC)",
+      "'Merry Christmas from universe': Nasa shares image of star cluster 2,500 light-years from Earth (The Times of India)",
+      "Space News: The Christmas Tree Star Cluster in x-rays (Lake County News,California)"
      ],
      "tag": "Science",
-     "hook": "Also covered by Astronomy Magazine, Rediff.com, The Guardian"
+     "hook": "Also covered by BBC, Lake County News,California, The Times of India"
     }
    ]
   },
@@ -275,59 +275,64 @@
    "color": "#2f7d3f",
    "cards": [
     {
-     "h": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
+     "h": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
      "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOC10RlVraXgzSzl0NU50UFp4NlgtLWhwMEFSdVZtZHZuSFRoVDU5MnVzNE9RckRVbi1GdDNZa2h6cDFnMFE0QUpkV3VBU2xDYURfMHFodWtialBNMTE0LWtvU3g5dl8wN3hvYTNKOFpTSHBVQmxBeDQ2d1JuYmFxNTdWZ0J5aV9zeXFnQUhVVnhJYTVsQ2o2aFlVV1J1dGRyQlA2QU5XNWhXYmt6S0lCOXhwTdIBxAFBVV95cUxNWXhqMF8zaUE1Z09MbFlhMU84OEVvSTFQWlhwZy1HRk94NG9OM3V6NFQyRUx1dGlLcVl6ODcxOE9lYXVNRWpSZnRpUG1CbHVaZy1XeVRvN3lNcS1fbE1sNHE2RjZxbzl3ZVM2b2dnVUhPVU1tRVVHeS1GWXppUjVha0R4TmY1bmdsYmRGRkQ2UHlBbGpIQlJOcmFhbXk3d3B2TUZCV2Z6WDdBbW5FWldmazV6b2thVjdDeXlSZlZZdVB6dkRG?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkxSQ0VSdEtsVEVwTUZzUXg5b0ZDNmxBZ3VoX3UxNUhYel9KczI0RXloazBpc1ZnTFU2bUt4Q3FoUDVFcVdIZTEzS0VXZGdEUXlsd29VRkFfcWU4RXFzNl9sNHUtaWdXSmp4bVQ5TTZSMHp6eEdIMkJ2Mm1hRXlfd3E0NDRpdFhMOFlaTm0yaUxkZTZxeHMzZHp6NEJ1UdIBrwFBVV95cUxQbEJ1amZGWmVIWEhfcURTNDJWNUgwQUt6UDJKYmY4ZFJieHBWRXBYczJGa3ZQWlFzVzVUaG5HWjlrRS1kQkdWZXBncHh1QnZyb0J4V0p3RGlyZ1hLTTd5MFM1V1ItS0xlRHRJcEctSlpxX2tFWWhIQ3lMR2JKemdqS0d3clYxLTBwSzNia0haWDRSWldMWGpLaF81eU1TbnJzZzdsV215WXZWU0swUjZr?oc=5",
      "also": [
+      "Starc provides update on injured hamstring ahead of SCG Test (ICC)",
       "Renshaw ruled out of Boxing Day Test; Konstas added to squad (Cricbuzz)",
-      "Australia shake up playing XI for Boxing Day Test (ICC)",
-      "Murphy awaits debut at home with Australia weighing spin options for Boxing Day Test (Telegraph India)"
+      "Cummins and Hazlewood bolster hungry Australia ahead of Boxing Day Test against New Zealand (Cricket World)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by Cricbuzz, ICC, Telegraph India"
+     "hook": "Also covered by Cricbuzz, Cricket World, ICC"
     },
     {
-     "h": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "h": "These are the kind of matches where you learn to adapt: Ishan Kishan",
      "src": "Cricbuzz",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObW04cDktRElmajRPZ3VLSkttbi1UWExibk1sbXpGTTlpR05FWFZSSGJQQkNKMl9DakVzNThnZEUyWG1kWEJfVnMtS3N0VlVuN1lSQmdqYTlpd3VCYWxwT3hiYWdvTXYyb1c5ZmlzVFJzcWNLdlJSOUdFSHJaSmV6eHEzSDRIcE43?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2xWRFFYZXdaYlJ6X3ZnTmhYaGtIQjZteUN0aEZyaHpKdGdKV0hKc0lGLS0xS2d1T0NxYWNwektHNGdQZVk0cENDMzFkZkRTSmx5eDVNZzFDR20tTVFrWWh0alN3Sm1SSHJlRDl5TFp6SUMxRXVNenRBQ2lwNWN1U25XUGNtTUVWeDNYcG5rRTF0ZDVXdG05dWpXRDdBeWlYM0xDR01TazExdGhPUWNLeGl5TmtQR3lUdkpWWG1HRzFlQQ?oc=5",
      "also": [
-      "Kishan's adaptability shines in record-breaking knock (ICC)",
-      "IND vs SL 2nd T20: Ishan Kishan Creates History, Breaks Rizwan's T20I Runs Record (Rediff.com)",
-      "Ishan & Arshdeep star to seal series for India with 30-run win over Sri Lanka (Telegraph India)"
+      "Showman Ishan’s restraint pays off as he breaks Rizwan's record with 82 against Sri Lanka (Telegraph India)",
+      "Kishan shines with his street-smartness in a prolific T20I year (Cricinfo)",
+      "Kishan's adaptability shines in record-breaking knock (ICC)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by ICC, Rediff.com, Telegraph India"
+     "hook": "Also covered by Cricinfo, ICC, Telegraph India"
     },
     {
-     "h": "‘Tough on Surya’: Ajit Agarkar opens up on decision to remove Suryakumar Yadav after T20 World Cup triump",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLWlKWV9vNUFLY3lFMWFFTFJQVlkyWXI5TGVJQzJjX3dlSmQyQlZQRmI3a1dIeDZKWW1Ra0t2MzNoNDBTa3Vqd19rM29iLVVGMWxrakh6dDg0T2JlYmotU3ktaTA2bFd3NE1mODEyVjU1dXJwYS1LT0RmN3VFNDNNdGt5MjBzbkpMcE1zZXl3VjJSUWhKYVotRVBmQmwyQTdfdTZwWjRnUFE4cGVzSXNvUDBKek5EcHJveTAwR01jNWtmWkZjbnFCUXpfanFHeTdqY0l0MGQ1clRfWnFsZ014SE1UX3NLeG1nVUlIMGY1ZjJWYm5RNGgwV1FqWnp3THdBdzJtREw2dnNMWkpxZ0NZMGVBNNIBmAJBVV95cUxQbzlfMzRON2t2SldZN0Yzdkp4anNROEhMb0lNa3JIeUU1Y1VuWkFyVklmOUVrajUtalBqcng5elg4SUV2bG9GRkgzaWNUZWhVQVlyVDRyNGxNUTNBQXhTQ1V0TWxBT1JVYmE2QnpxTUh1OWJEUm5KRWtNeVpSUExVVm5NSDFVdHlCWDd4V1BxYTgwLUZZaV94di1lczJIUHVHWjFxMWtzTmQ2anpYV3BnNHg2TWJqelUybEFOWk9kY0VmdkEwQlV1QmJnNmE3VV9qX2h5WG1VRS02akUtRmc0THdrbDdqcnM1c3hFV20telJ1ZkswQUhXaHR0ZHZEaHV5TEtnLXI0eUhXXzI1bG5BWUZhS1ZpTDdM?oc=5",
-     "also": [
-      "Removing Suryakumar Yadav As Captain After T20 World Cup Win Was Not An Easy Decision: Ajit Agarkar (Rediff.com)",
-      "Captaincy change post T20 World Cup win never easy, it was tough on Suryakumar: Agarkar (ThePrint)",
-      "Agarkar reveals why Suryakumar was removed as India T20I captain despite 2026 WC triumph: 'Have to think ab... (Firstpost)"
-     ],
-     "tag": "Sports",
-     "hook": "Also covered by Firstpost, Rediff.com, ThePrint"
-    },
-    {
-     "h": "Abhishek Sharma Equals World Record, On Verge Of Achieving Stunning Feat",
+     "h": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka",
      "src": "NDTV Sports",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTg1alpYcDEwa3JBWUswZGk1MHpTTG5aSFJmcjZ3MkEwVWppU1JBdkRnRlZvT3dkVllBNjltVUNMSVVoaXNJQkFmOE05OW1oTlByaU1KN01hWXkwSFRTZWtUaFNKM1hKeF9xQmdabUp3Rml1TTBvRXNPUnVxbUJVYkNfa0MzLUllTkJIRzJqbXRqZ1JyODR1dUFrWERwLTBlQjY5UkdyemJMZEFJcUNMTUI0cHlRREc0d2lFRmxmaTBlX1Axak05VXpvbw?oc=5",
-     "also": [],
-     "tag": "Sports"
-    },
-    {
-     "h": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
-     "src": "Cricinfo",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUQ1WERXTklFMVBXa1Y0NnZFOXREcTVwOHJsRXNLc1FlSlBrRW41SExmM3ByLVFmNEtuU2p4eElpTkpGRk1pOExMdnhmN25KeFlQYjAtc3JYUS1OVVZRNW1tNFpralFZMzREank5eWNrV1VaTWpGVEYwZzZ3OUE1U0RoSzZ5SGdRdjFZNHNTWmlkcVlhNWNaMHYxV3VEMnFmbjRDdWZzYlNaVkdi0gG-AUFVX3lxTFBNUUpUaFFjb3A3VV91b3JXS2JWWWFsOVBWZnE4SHVycmNQbklwWmZ0QVF1VGw4REhEenhvSFJXWmpSU3JvWkpKajZvVE1odkU1clZPdkZRdWVDbWgyc1V5anp1VDdvVnBwNnFDZHN1bVMyZV9lTTRiX3M4TDV0RDZZcDZLU3JnRGJORXVLU2lrZFJOS255Y1B5TWhBNFByWVdEWmg5UzZ6OGJ1djBKbmdZaGlHbEtnLXk2cUtjV1E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
      "also": [
-      "‘Amazing captain’ grabs limelight: Aussies plug gaps, New Zealand hail skipper’s ton (Telegraph India)",
-      "Ravindra lauds ‘super calm’ Latham ahead of Melbourne milestone (ICC)",
-      "AUS vs NZ third Test: ‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests (The Hindu)"
+      "Live Cricket Score, Schedule, Latest News, Stats & Videos (Cricbuzz)",
+      "'I am not worried at all' - Aakash Chopra's huge remark on Vaibhav Sooryavanshi's knocks in IND vs SL T20Is (CricTracker)",
+      "IND vs SL: Vaibhav Sooryavanshi's struggles against spin comes to fore once again during India's 2000th int'l in Cuttack (Livemint)"
      ],
      "tag": "Sports",
-     "hook": "Also covered by ICC, Telegraph India, The Hindu"
+     "hook": "Also covered by CricTracker, Cricbuzz, Livemint"
+    },
+    {
+     "h": "Wasim Akram breaks silence on Imran Khan's jail stint, says 'cases against him are wrong'",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdTZnVzlTWEZrVU1oUk0xOU16bXB5dFBQazN0QUdkY1k4YzlZUEdpMlZoWFZDS0RnUTBXUmR6WEIwSHBtc2d2WlhuYUhPWW9UQ2N4WE4xLWFkc0dPajNPNVZTWjR4RWRqck9ZSFA0bVM1b0NkNU8zSXZYODFDRnBBN2tkM0YxWldZNkR6QXpENUZ2czdHZFRxNVlSWXFGcnZqQUVwZHRkbXlzc1VUTkJmWmZQSXRlbWRTZTI3bXpBX3dMakc5enRPV0FqWHNpbVMyMnI3MndEN1ptUW9uODFIa0VYbF9jNldxcU90bUR4b09WVkpnaU5hRnE5aw?oc=5",
+     "also": [
+      "Wasim Akram Comes Out In Support Of Imran Khan: 'Hume Pata Hai Galat Cases Hai' (News18)",
+      "'Kabhi Toh Skipper Bahar Aayenge': Wasim Akram Makes Heartfelt Plea For Imran Khan (Outlook India)",
+      "'Cases Against Him Are Wrong': Wasim Akram Breaks Silence On Imran Khan's Jail Ordeal (Times Now)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by News18, Outlook India, Times Now"
+    },
+    {
+     "h": "'Bhaiya Wapas Le Lo Mujhe': Parth Jindal Reveals How Rishabh Pant Returned To Delhi Capitals",
+     "src": "News18",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzZfWUtsc0RIc09NRUJUTklYc0dEbEppcER4bW9nbGNYSEJjR1N6aWtkbGVLU2pqamRNcGRUa0pVTTFtTFlHZW0xTGlub09la0VTS2IwT3dhMXpxbmtUelRld1NfVjQwUy04X2wxalk3VXo0WV9nRmFjSGpWdzZTQXJ6TXE3LTRNWU91bmVlcjZLY2FFSFZXSGpnbmt5TkNQdXBwaVYzeXg2bW9mbkp2WG5CcExRd3h1dnNvSE1tNl94S1VYTDk1OFc5WExVV01WM0dpb01B0gHbAUFVX3lxTE96eU9FTFJJS3MxTFZvU1d5SDNlZFEtZEVYNnBEUDJGblREWS1SYzZsZDVBdW8zcWlfbFJXenRBWGFQNC10dXJmTkcwZkRWSVpJcmwxRFZFQXgzWXVzTU9pTFIycE11U3dFS2I2U0VUSWhCNWlLMWZUZVRRSk8yRzZjLXQ5b2E4WWt0c0stMWRNY0xVa1ZfWF91eHA5cURDRVNyVmFvMlExSWtwVTZzTU9ja3BINzd0VFFQNTFpQjhHUzlkTng0NVFvMFpzX3ViVjJFdnhCN2hxWE5pYw?oc=5",
+     "also": [
+      "Rishabh Pant Himself Requested Delhi Capitals Return, Parth Jindal Makes Big Revelation (NDTV Sports)",
+      "'Bhaiya, call me back to DC': Delhi Capitals co-owner reveals conversation with Rishabh Pant... (Moneycontrol.com)",
+      "'Bhaiya Wapas Le Lo Mujhe': Parth Jindal Reveals How Rishabh Pant Made His Way Back To Delhi Capitals (Outlook India)"
+     ],
+     "tag": "Sports",
+     "hook": "Also covered by Moneycontrol.com, NDTV Sports, Outlook India"
     }
    ]
   },
@@ -337,64 +342,64 @@
    "color": "#6a47c2",
    "cards": [
     {
-     "h": "King Day 1 worldwide box office: Shah Rukh Khan film nears Rs 1 billion, trails Ramayana, Drishyam 3 in India",
-     "src": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeUk0Y05KOVl2QjM4WGhSNWtZSGlIeDVUZVdwT2RhWDVOMDItQnJIRXh6dFMzWTMzd255elFYQUFDTnpqMFROeEhCWXM3eFdFa0xzeWZfdGhydjFkb2dsM3BMbkJ0cGFPUFV4clkzWVpTQjI2UXpDNm9UWmQxbXpGOFdBTmRoelJvQVEzY0hhWWRrdXN1LS0wZUx1a293Wk5Gb0VPSXRsdERSX00tYmtKckRwaWkxcGtMWjJ4WTkyc21LYWp0OFN2SFVHbW9JTllxblZuVzBSMnZvemFVYVo3VWpkbi1yRzRE0gH4AUFVX3lxTE1ocWJXUFlXNGdMU3hxVnBhejJ1TmNmVGZxV3NaQ19yVGYtQWZGRlBsWURCNzJkN2gzbVpKTWhMSmtvTlIwdThzdzFkMGNnS1FvYy1ERGRKM19pbzRYMmhwWUxHYS1ZRHBINm5JbTRYXzdDSkVvZDEzMGJ0U1dGWTRsek8xZHJqU3AycENtckFhd0ZXT19hZEFpd3ZjLXQxWTBoQ2podkpXYmRhUEkyc2ctdE1SMU05c3o2U19iRWZDVlg3bnVXYnM4eUpESjhqRHl5Tnp2cVlPZUc5RWJnM3Q2SFhQLTdlbUF2cWJJRGFFdTdyZVhIUDR1?oc=5",
+     "h": "King Early Box Office Trends: Shah Rukh Khan film seeing a drop on second day in India despite Christmas",
+     "src": "Pinkvilla",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPX3NxZktOSVZEMERwZGlxazdjMmlseml0emNUUkxLRVJTaFpiWVhCQzVRcFVDUS14MXhrdWVaWVo3c1dpTWxqQVBqX3o4SjhDYWJqNWdsamluNS10cDJkYjlpMjh2TnprWGY4SWdFR1FVeVhiajRGX0lUSWJWTm1UTnRFekF2TnM4aVowQTBhRUR4Qi13b2ZyV3hQcmxJQkRVMzdyMUpsbDRJWmhjX1RlNUpYZV9Kc0duUnE2bkFWRE1yQWhGTTZ0emN5RkZSbjQ5ZnRIUEpZSS1Cc1RuR0RNeG5pNXdWb0RNZWpkVHVXUnhUWFdx0gH6AUFVX3lxTFBFREczeVBjUlJ6MWFqQ2NndHlRVG1mSUtCM2l1b0owV1AtUWRzWjQwSUhYRHNkWnhQQmE2MVRGUmJTamlkMzByX1htRzNDLVVrcmVFc3hjcFZtZzFLOUZwSU1DNnpmOVFzV3ROOE5TWjJiaFEtOFMxZ0NScFNySmZZbVg1bm5EMHlrVWgwNDZtaTUxRzJ0YjgxTGRUZS1lZERqbklDcWl2NXRXbFNOQlVEbEhKSmpnUHNXVVFRT0NGMUltVUk4M3FTTElkR2hITFlvNFlnT3dVS0ttVTRzQldGdHAyd3dRdFdmckdueV9yMkpRMnpNQTdkRXc?oc=5",
      "also": [
-      "SRK remains King. The ensemble expands his court (ThePrint)",
-      "Shah Rukh Khan’s ‘King’ crosses Rs 50-crore mark on Day 1, third-biggest Hindi opener of 2026 (Telegraph India)",
-      "‘King’ Review: Sizzling SRK Star Worship Lost in a Bloated Blockbuster Blur (The Quint)"
+      "'Films Fail. Shah Rukh Khan Doesn't Fail' (Rediff.com)",
+      "‘King’ box office collection Day 2: Shah Rukh Khan’s film crosses Rs 100 crore mark in two days (Telegraph India)",
+      "King: The Shah Rukh Khan Starrer is a Long and Expensive Monument To Nothing (TheWire.in)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Telegraph India, The Quint, ThePrint"
+     "hook": "Also covered by Rediff.com, Telegraph India, TheWire.in"
     },
     {
-     "h": "Dada Box Office Day 1 (Early Trends): Nandamuri Balakrishna Delivers 7th Biggest Telugu Opener Of 2026!",
-     "src": "Koimoi",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLUZiZHJpLU40akF5YUN4R25NaXBOSzAxMzRSX0FOUnU1RVFTXzVLMjVHbmlTX0VUU3NyS3gxZG5xdXlic1NqUlVVaGxZYjMtdlhLSTJCQlNVQ0pycWVzWDBGSm5iSElwMzdvbEZBR2gtSVZGYTl2S1d3VV8tR0hEUnlQX2R0cEExakp4RlJDQlJMY2h5cmk5bXR5NkxZWVlKR2l6Q29ZRk8zdU5FaWprNE5qNEI4VXU1U2hyR3FTSkhkOGdOX2twOEQ0SHdqU1E?oc=5",
-     "also": [
-      "‘Dada’ movie review: Balakrishna’s Telugu action film is weighed down by endless action (The Hindu)",
-      "Dada Review: Routine Balayya Entertainer (Rediff.com)",
-      "Dada box office Day 1: Balakrishna film can’t surpass Akhanda 2, Daaku Maharaaj; earns Rs 22 cr (The Indian Express)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by Rediff.com, The Hindu, The Indian Express"
-    },
-    {
-     "h": "What Time Does ‘Harry Potter’ Premiere on HBO on Christmas Day? Full 8-Episode Release Schedule",
-     "src": "IMDb",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nYzVnNUpVSFV6OXB2R2sxemh6VW1kclVhTkJ5a3d0QThZMWpIWVZHWS1iTlU0dXRQNGp5QmpHWFFPMVJlTE5Ba0lsOXdGczlaOWhUNWUzZTZtWGNRTVZrQWxn?oc=5",
-     "also": [
-      "Expensive new Harry Potter series debuts on Christmas Day (Morning Brew)",
-      "Harry Potter fans in Bridgnorth share excitement over new TV series (BBC)",
-      "'Harry Potter' release time in India: Where to watch and full 8-episode schedule (The Times of India)"
-     ],
-     "tag": "Entertainment",
-     "hook": "Also covered by BBC, Morning Brew, The Times of India"
-    },
-    {
-     "h": "'Your Time Is Here': Kangana Ranaut Praises Shraddha Kapoor As Eetha Enters Rs 100 Crore Club",
+     "h": "Harry Potter Series X Reactions: Some Call It 'Visually Stunning', Others Say It 'Won't Be Close To Films'",
      "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNm53WnhnZzZBZk9fWHZHNzYyNmR2SGVKUHVVOFhlV2ltbXdpN1h3QWYtbUp1SlN0azdrd2RlUERyYklXemFBeEw4QlF1RzZITDJhRDRtQUtGdzFtR0tQTUl5WENYSmFNcFFlT3dULTBTQ0lGanRZaUVmam9LQW0yaEExQms1cEdLcUtkS1NFRUtMaWlIb0RzdFY4YlV2Y0tYOHF6ZlJDY3RVcTdUTFJYZUlFVFdtWXBCaEZ5dVZybzRNbDFlNkFnczVQelJ5VEXSAdcBQVVfeXFMUGg3Tm8waGh4SWR6TDhLVl9TVzQxM21zWGxBcEJnRFZEdHRwR0VzVndCcmVLRUtNNDc0Vk16Sy13cVJoUFBncUhGY1dFMV9jSDFhcnJ3S0ZiQnBwZFlkUkRSZnQ2OUxwZ0JyMnJhaDZPQW5tSDRBb1doRktSWmZoalVCT0R0VW05ZjZ0Z19IWjUxMGg3dWNIT25uR2RRaWRoVGtyS3RyLTkzUTZFVHZKMWJhOGZMNWlDRGRqZjJSbHJ1N2JzSEgya3E4OXhxR1hadl94b1loTG8?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT0lpbFpuQUN0VE1wLTUwbVNIQ1IyeE5tbnJ4NEJiMUg0WTVDb3dJalZmQV9ITmxvUDZqMDBvT3JZN2JlMk1tLUs3MVA3dEsxVWNPdmFIZmN5ejBRdlo0cG9sdXdsQ2kzYm5RVmdqWTFzTUhpbVVhQ2JGNV9xR28wczVBMG9yTjF1T3k0cXBZTlZ4Mm5PQWdnWkpOUGE0eEJ6SzYxOFRMZEJvX2hKVk55MkJnZDNzMlRzX0daRGhiamZhUV9UcDY2cjl5a3JMU2d1WDYyYm04SVYwLXPSAeMBQVVfeXFMT0wyTnhpNWpyN0w3Mzlfd2VuWVowMmJKcGNCWVltVFkzR1M4LXNJWFA1VlJLRkJZc05CMXIzSlBrbHg0VVRGQUFWNC1MV2RKOFhDT3BPczRjTjhCS0RJdmlHdjMwR1Y4aTlwTVpXUHZjQ2VkSFRqaHVjZ3NBNlRrU3B3czNxa1dub2VZMU9Cam5HbjJFMGdZSVROUXBVc0NPOUthYjY0VEoya3JjVGVhdWFTcmFmUndIeVNoaUdzMkF1c3VRdTZ6QTQ5a1UyMTduRWl0NG9fUHZ1YloyQTE5NGZMbEk?oc=5",
      "also": [
-      "Kangana Ranaut calls Shraddha Kapoor ‘gorgeous’, praises her performance in ‘Eetha’ (Telegraph India)",
-      "‘Eetha’ Shraddha Kapoor shines in Laxman Utekar's Lavani biopic | Post (Magzter)",
-      "EXCLUSIVE: Padmini Kolhapure feels niece Shraddha Kapoor surrendered to her character in Eetha: “She is growing as an actor; I will continue being her critic but…” (Bollywood Hungama)"
+      "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable (The Guardian)",
+      "‘Harry Potter’ Review: HBO Series Kills Whatever Magic Was Left in Wizarding Franchise (TheWrap)",
+      "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter' (USA Today)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Bollywood Hungama, Magzter, Telegraph India"
+     "hook": "Also covered by The Guardian, TheWrap, USA Today"
     },
     {
-     "h": "\"Felt like a proud parent\": Karan Johar is all praise for Suhana Khan's performance in 'King'",
-     "src": "ANI News",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUl82cXl4WHE0cnY3VExvbTR3b2JwQUdnVWRGTnpEYlBJaDhVY2pFVTNwOE1NWS11MXB1SVJhWlQzN1ZPby1Ja1JJVUNhWFVhbEZOVTB5MlAyWnBLc25LN3dVaDRPOUpGdjJDd0RhX3NxcjFWaWxXOTBHNU5UbkZNY1Zjd3BFZHA1ekFkZDlzYmtNc2g5Vnd6Q1d2a1NWZTdQelRvWktiYU9Rb3JOYXdwdTFQUUtBMWhmLVd1T0pRcnBXQVpPdkxZWmF3MThwdUFockd0VGJpT2pvMTFPUUtpcWxQV2ZBR2pyMkE?oc=5",
+     "h": "Shah Rukh Khan's King To Reportedly Lose 15-17 Minutes, New Prints Expected From Sunday",
+     "src": "IMDb",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBYU52QjhaSEZNcVBCcDJZVWhqaTd4T1pOU2ZSUE1aTWIyNlRPSmh0V2pyb1E0QUx4aXJ3Y3c3ZkR6eEhxZFUwd3hIM1phUkt2LVp3T3RsQjBjcTRMMzM0RXVYZ05FbHc?oc=5",
      "also": [
-      "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan (The Indian Express)",
-      "'She Went Full Beast Mode': Internet Reacts To Suhana Khan's Action Avatar In King (NDTV)",
-      "Karan Johar calls Suhana 'worthy successor' in King review | Tap to know more | Inshorts (Inshorts)"
+      "SRK's 'King' gets legal notice over fight scene featuring women dressed as Maa Durga (Rediff.com)",
+      "Updesh Rana demands removal of Shah Rukh Khan’s ‘King’ scene, seeks apology over alleged hurt to religious sentiments (ANI News)",
+      "Shah Rukh Khan’s 'King' faces backlash over Durga Puja fight scene (Deccan Herald)"
      ],
      "tag": "Entertainment",
-     "hook": "Also covered by Inshorts, NDTV, The Indian Express"
+     "hook": "Also covered by ANI News, Deccan Herald, Rediff.com"
+    },
+    {
+     "h": "Katrina Kaif skipped red for Christmas and wore cream maxi dress with statement earrings instead | Fashion Trends",
+     "src": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE52TDdWUzRJamNrSURSSEN6WTdPU28wYzVJaWNyQ0lvZTdJMmxoOERzbmpjdlliSFNVNGlDZGE4N1pwd2FySDNadVRJYy13RDVDWU84VXhxVEw0Y3BwNXotMkRhTHg2bS1JaElxZUF6cHowM0dSVlNPZ2tKZWZOS1FSWnhEWFRzdmNNNlh0R016WG5iY0l2T1Z2N0U3Y1lERmZJeDlWMmIyeUpzWFNpbU5oM1hXR2FxaDlYWDVvR3duMEdyaFpvdXcxdzlpbHhCLTlrYzdwajdwaDlYc2llRWEwOTlkTC1TZDU4RHU2UUc4R2ZFOHFJNThR0gH_AUFVX3lxTFB1Z2xseFNtMTFNbDQwTHdEYmF2UzVQOEZPOHVSaW9ySmdIUGhwVUtpWE9LYlFwRThZZVVMRmNYek10ZEczaXRxX01EUUV6TUVoc1FiMmNTcEJIUmxfaVdfQkdGeGVrNG5talNOMWtrUVZ6QXBIdjVmd2dpcGotUTBpaklITzZhYWNwUUd2c1hBQXBqT1gxa0Q4Q1ZGemQxRF95MUVuY1lHRnBOVGR3VS02T2lGUDJXZVhsTzJEbUtjNzBQSXJ0VHFPbERaeTVzdEc1eGh6eDVha25nV2NFdUNpOEg5UDVuY1FkZXEwczZSMFAtUFZLNW1xUnFDOW9pNA?oc=5",
+     "also": [
+      "Katrina Kaif Ditches Christmas Red For A Rs 1.5 Lakh White Lace Dress (NDTV)",
+      "Inside Katrina Kaif's low-key Christmas celebration without Vicky Kaushal; 'Love & War' preps for 'Mahavatar'- SEE PICS (The Times of India)",
+      "Katrina Kaif Ditches Christmas Red For An Elegant Cream Lace Gown, Vicky Kaushal Complements In White For (Free Press Journal)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Free Press Journal, NDTV, The Times of India"
+    },
+    {
+     "h": "Shah Rukh Khan's King crushes Avengers: Doomsday on day 1 in India as Marvel film crosses Rs 4.3 billion",
+     "src": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa2ZId3pMODVtRUEyazRVV1VLcUpIRVg3cFpCcVM3NlltdnNsR0NDUWdneV8tbzNsTGdiLV91N0NOYnV5M0xhZ2p3N3RadjlJenRRVXgzcXR1cWF2SmpxV0hIWUlpMkFwN1hnWkQ5MUg5R3RpaXdvckRIY3ZzWjlBcldvX1FoWmVWemVWSXVLc3NsVENPQW0xRGR1Y045MHVRdmhmOXNWb3V2amxlakFBRGVLdnZvUHhKTEt3aVdLUUpBYjN4bC1ScFZUcUo1bTdZaU40TnhFb3hBTl9MdHhlSHdn0gHyAUFVX3lxTE9TVHBCUHRZZWxOWGp6VnV4VUFHUGFCU0hYNVlyN1lkUnlySGNTXzloWlRpcl9oMFg3eWVGYmRPWjJSQTZadlI4aUhnWl92bkprN182aXhBTF85Rl9EcUhPSWVyOVkwWHNzWEMyV0ZHYmVrV3VIci1NSVprUGs5amZaekhlQXJjQXpCSmRTMllYVU1YcVFHeW1XaWU4X3M4UDNNeFpyU25hRl9PdG1RcER3NHZBNkRLdFVPX2J6SHdmc09FU2NGX0RfOWhHajJrNmVaZXJCSWkxS3VWTjJ3NFAzQnJxM1diOHo2N19WOHpPb2NB?oc=5",
+     "also": [
+      "SRK vs Marvel Box Office: King nears Rs 200 cr amid Avengers Doomsday’s 52% Christmas surge (Financial Express)",
+      "All India Box Office - 24 December: King collects Rs. 47.24 crores on Day 1; Avengers drops 39% while Dada and Athimanoharam create surprises (Bollywood Hungama)",
+      "Shah Rukh Khan’s King beats Avengers: Doomsday on Day 1; Gauri Khan shares film’s ₹102 crore global debut (Livemint)"
+     ],
+     "tag": "Entertainment",
+     "hook": "Also covered by Bollywood Hungama, Financial Express, Livemint"
     }
    ]
   },
@@ -404,19 +409,27 @@
    "color": "#a5711a",
    "cards": [
     {
+     "h": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+     "src": "Dezeen",
+     "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+     "also": [],
+     "what": "A spiralling tower of books sits at the heart of Ang Mo Kio Library in Singapore, created by architecture studio Scott Brownrigg within a shopping mall's old cinema. The post Scott Brownrigg transforms Singapore cinema into \"library-plex\" appeared first on…",
+     "tag": "Design"
+    },
+    {
+     "h": "Shenzhen Vital New Material Co. Ltd. Class A Market Cap – SZSE:301319",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0ySmJ2X2RLWjU4dDRoVnM2YmhtZ2llb0lwVGktTlJqWDhNNVZpUm9xRDZkaVA5WWE1dXg0cEJ1WEtMVTZITjNzMTN4TmVLSkJpYTNibGNQbEJhT01UYzFpTHpzVF94LWpOejF0WE85Sk9tUFctajktNDNn?oc=5",
+     "also": [],
+     "tag": "Materials"
+    },
+    {
      "h": "Merry Christmas from Dezeen!",
      "src": "Dezeen",
      "url": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
      "also": [],
      "what": "Merry Christmas! Dezeen will be back tomorrow with our usual coverage tomorrow – in the meantime, read our Review of 2026. The post Merry Christmas from Dezeen! appeared first on Dezeen",
      "tag": "Design"
-    },
-    {
-     "h": "Ganzhou Teng Yuan Cobalt New Material Co., Ltd. Class A Market Cap – SZSE:301219",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CUXN1YW1uclJxZlduNHhnSVFSNmJKek5SSlFfRUhTT2RrbjVOd0NzRmFEY0tzOURzTTBiNzlWR1JkV2RtMjN4THBxZWgyaTZwazlVb052SWwxYVBHOHhTYnM0T1k3NUsyRF91OFR3bFhjWDl3OVdkdzhn?oc=5",
-     "also": [],
-     "tag": "Materials"
     },
     {
      "h": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
@@ -435,80 +448,72 @@
      "tag": "Design"
     },
     {
-     "h": "The top 10 holiday homes and cabins of 2026",
-     "src": "Dezeen",
-     "url": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
-     "also": [],
-     "what": "Dreaming of getting away from it all next year? For inspiration, here are 10 of the most popular holiday homes published on Dezeen in 2026. The post The top 10 holiday homes and cabins of 2026 appeared first on Dezeen",
-     "tag": "Design"
-    },
-    {
      "tag": "Design 101",
-     "h": "Motion branding",
+     "h": "Kerning",
      "hook": "Today's design idea, in a minute.",
-     "what": "Brand identities designed to move: logos that animate, type that shifts, transitions with a recognisable rhythm.",
-     "why": "Where to spot it: Watch the logo animation at the start of streaming shows.",
+     "what": "The space between two specific letters, adjusted by hand so a word looks evenly spaced.",
+     "why": "Where to spot it: Look at big shop signs and logos: 'AV' and 'To' usually sit closer than other pairs.",
      "src": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Motion_graphic_design"
+     "url": "https://en.wikipedia.org/wiki/Kerning"
     }
    ]
   }
  ],
  "quiz": [
   {
-   "q": "Fill the gap: “Trump orders review of offshoring of _____ jobs through GCCs”",
+   "q": "Fill the gap: “Vaibhav _____ Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka”",
    "o": [
-    "American",
-    "State",
-    "Kangana",
-    "Station"
+    "Kaif",
+    "Sooryavanshi",
+    "Assam",
+    "Class"
+   ],
+   "a": 1,
+   "why": "The full headline: Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka (NDTV Sports)."
+  },
+  {
+   "q": "Fill the gap: “Katrina Kaif skipped red for _____ and wore cream maxi dress with statement earrings instead | Fashion Trends”",
+   "o": [
+    "After",
+    "Christmas",
+    "Test",
+    "Cops"
+   ],
+   "a": 1,
+   "why": "The full headline: Katrina Kaif skipped red for Christmas and wore cream maxi dress with statement earrings instead | Fashion Trends (Hindustan Times)."
+  },
+  {
+   "q": "Fill the gap: “Eisenkot to restore regular briefings for opposition head _____”",
+   "o": [
+    "Netanyahu",
+    "Series",
+    "Parth",
+    "Sunday"
    ],
    "a": 0,
-   "why": "The full headline: Trump orders review of offshoring of American jobs through GCCs (The Hindu)."
+   "why": "The full headline: Eisenkot to restore regular briefings for opposition head Netanyahu (Al Jazeera)."
   },
   {
-   "q": "Fill the gap: “'Contrary to Islamic faith': Maldives bans _____ celebrations; warns businesses and tourists”",
+   "q": "Fill the gap: “IT minister Ashwini _____ on growing cybersecurity threats: 'It's time to regulate AI...”",
    "o": [
-    "Biggest",
-    "Class",
-    "Christmas",
-    "Dado"
+    "Kishan",
+    "Khan",
+    "Vaishnaw",
+    "Call"
    ],
    "a": 2,
-   "why": "The full headline: 'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists (The Times of India)."
+   "why": "The full headline: IT minister Ashwini Vaishnaw on growing cybersecurity threats: 'It's time to regulate AI... (Moneycontrol.com)."
   },
   {
-   "q": "Fill the gap: “High Court Stays Punjab Govt's Women Financial _____ Scheme, Notes State Was Citing Financial Crunch ...”",
+   "q": "Fill the gap: “Scott _____ transforms Singapore cinema into \"library-plex\"”",
    "o": [
-    "Equals",
-    "Assistance",
-    "Yuan",
-    "Ramayana"
+    "Brownrigg",
+    "EXCLUSIVE",
+    "Jindal",
+    "Kolkata"
    ],
-   "a": 1,
-   "why": "The full headline: High Court Stays Punjab Govt's Women Financial Assistance Scheme, Notes State Was Citing Financial Crunch ... (Live Law)."
-  },
-  {
-   "q": "Fill the gap: “Pope Leo, on _____ Eve, appeals for unity in 'complicated' world”",
-   "o": [
-    "Standing",
-    "Crunch",
-    "Bank",
-    "Christmas"
-   ],
-   "a": 3,
-   "why": "The full headline: Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world (Reuters)."
-  },
-  {
-   "q": "Fill the gap: “Dado _____ Branco creates \"shared center for everyday life\" in São Paulo house”",
-   "o": [
-    "Dubai",
-    "Castello",
-    "Citing",
-    "Equals"
-   ],
-   "a": 1,
-   "why": "The full headline: Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house (Dezeen)."
+   "a": 0,
+   "why": "The full headline: Scott Brownrigg transforms Singapore cinema into \"library-plex\" (Dezeen)."
   }
  ]
 }
